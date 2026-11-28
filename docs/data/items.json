@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-28T08:01:01.304961+00:00",
+  "updated": "2026-11-28T20:17:10.773167+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-28T08:01:01.304961+00:00"
+      "last_success": "2026-11-28T20:17:10.773167+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,78 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=710766",
+      "title": "Hungary Weekly Briefing: EU budget showdown, Magyar’s historic Ukraine visit and sweeping tax reforms",
+      "link": "https://dailynewshungary.com/hungary-weekly-briefing-eu-budget-showdown-magyars-historic-ukraine-visit/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-11-28T16:30:00+00:00",
+      "summary": "Hungary is entering a new phase in its relations with Brussels and Kyiv, while major domestic reforms are reshaping the country’s economic landscape. In this week’s Hungary Weekly Briefing, our top story examines Péter Magyar’s opposition to the EU’s proposed 2028–2034 budget.…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710633",
+      "title": "The invisible hands keeping Budapest running",
+      "link": "https://dailynewshungary.com/the-invisible-hands-keeping-budapest-running/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-11-28T12:34:00+00:00",
+      "summary": "Five workers in Budapest share the skills, challenges, and unexpected encounters behind their everyday professions: Continue reading: https://dailynewshungary.com/the-invisible-hands-keeping-budapest-running/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710727",
+      "title": "Dubai-Hungary business ties strengthen as 22 Dubai companies visit Budapest",
+      "link": "https://dailynewshungary.com/dubai-hungary-business-ties-trade-investment/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-11-28T11:04:00+00:00",
+      "summary": "The number of Hungarian member companies in Dubai has surged by 720% in just five years. What new opportunities could closer economic cooperation bring? Continue reading: https://dailynewshungary.com/dubai-hungary-business-ties-trade-investment/"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37312",
+      "title": "Police raid Fidesz-linked NGO network that received HUF 1.5 billion in public funding",
+      "link": "https://english.atlatszo.hu/2026/11/28/police-raid-fidesz-linked-ngo-network-that-received-huf-1-5-billion-in-public-funding/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-11-28T10:23:23+00:00",
+      "summary": "The NGOs, which were previously investigated by Átlátszó, assisted the campaign of Fidesz politician Nóra Király. Source"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37305",
+      "title": "Hungarian university received HUF 100 million for childcare but built a gaming centre instead",
+      "link": "https://english.atlatszo.hu/2026/11/28/hungarian-university-received-huf-100-million-for-childcare-but-built-a-gaming-centre-instead/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-11-28T10:11:15+00:00",
+      "summary": "Police are investigating a case at University of Nyíregyháza, where the state subsidized a childcare center, on suspicion of embezzlement. Source"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89801",
+      "title": "Black Friday for Macronism: France Enters Recession, S&P Turns Negative",
+      "link": "https://www.hungarianconservative.com/articles/current/france-recession-macronism-credit-rating-public-debt-gdp/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-28T10:00:00+00:00",
+      "summary": "France’s Black Friday laid bare the fiscal legacy of Emmanuel Macron: a technical recession, a negative credit outlook from S&P Global and public debt equivalent to 119 per cent of GDP. The double setback on 27 November followed years of largely unfulfilled promises to cut…"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37299",
+      "title": "Former judge claims that olitically sensitive cases were blocked during Orbán’s 16 years in power",
+      "link": "https://english.atlatszo.hu/2026/11/28/former-judge-claims-that-olitically-sensitive-cases-were-blocked-during-orbans-16-years-in-power/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-11-28T09:28:57+00:00",
+      "summary": "Adrienn Laczó publicly resigned during Viktor Orbán’s time in power over concerns about the independence and integrity of the judiciary. The former criminal court judge spoke to Átlátszó about political interference in criminal investigations. Source"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89736",
+      "title": "EU Climate Policy Report: Emissions Continue to Decline",
+      "link": "https://www.hungarianconservative.com/articles/green/eu-climate-policy-report-emission-decline/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-28T09:00:00+00:00",
+      "summary": "‘The EU is demonstrably improving in decarbonization and is increasingly linking climate policy to energy security, industrial competitiveness, and strategic autonomy. At the same time, achieving the 2030 targets depends less on developing new plans and more on scaling up…"
+    },
     {
       "id": "https://hungarytoday.hu/?p=389937",
       "title": "Advent Programs and Guided Tours Await Visitors at Veszprém Castle",
