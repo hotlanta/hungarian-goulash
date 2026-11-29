@@ -1,53 +1,53 @@
 {
-  "updated": "2026-11-29T07:40:55.256525+00:00",
+  "updated": "2026-11-29T20:40:53.874762+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-11-29T07:40:55.256525+00:00"
+      "last_success": "2026-11-29T20:40:53.874762+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,69 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=89839",
+      "title": "Historic Turnout in Spain Driven by Conservative Strongholds Threatens Sánchez",
+      "link": "https://www.hungarianconservative.com/articles/current/spain-election-turnout-psoe-pp-vox-sanchez/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-29T18:52:14+00:00",
+      "summary": "Spain is recording historic voter mobilization in Sunday’s snap election, with turnout reaching 68.15 per cent by 6pm, around 15 percentage points higher than in 2023. Although high participation has traditionally favoured the Socialists, unprecedented mobilization in…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89829",
+      "title": "Antifa Attacks Conservative Banquet in France",
+      "link": "https://www.hungarianconservative.com/articles/current/antifa-attacks-conservative-banquet-france/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-29T17:18:40+00:00",
+      "summary": "Around 2,000 far-left activists protested a patriotic banquet in Biarritz, France on Saturday, with clashes leaving seven police officers and five attendees injured. National Rally leader Jordan Bardella condemned the violence and called for Antifa groups to be banned. The post…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710784",
+      "title": "Magyar government to scrap Orban-era teachers’ body",
+      "link": "https://dailynewshungary.com/hungarian-government-abolish-orban-era-teachers-body/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-11-29T16:04:00+00:00",
+      "summary": "Should teachers be free to choose who represents them? A major change is on the horizon for Hungary’s education system. Continue reading: https://dailynewshungary.com/hungarian-government-abolish-orban-era-teachers-body/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89440",
+      "title": "‘Letting Your Child onto Roblox Is Like Throwing Them among Crocodiles’",
+      "link": "https://www.hungarianconservative.com/articles/interview/eva-eberlein-gender-identity-coach/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-29T13:00:00+00:00",
+      "summary": "‘If [God] really existed, why had He created me this way? At the same time, I began to seek Him, and the closer I came to Him, the closer I also came to myself…When I was 24, a fellow “tomboy” at a camp told me that…whether I played football or threaded beads, I was always…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89810",
+      "title": "Spain Elects: The Madrid–Caracas–Brasília Political-Criminal Nexus Behind Sanchismo",
+      "link": "https://www.hungarianconservative.com/articles/current/spain-election-pedro-sanchez-venezuela-brazil-criminal-network/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-11-29T12:44:57+00:00",
+      "summary": "Behind the corruption scandals engulfing Pedro Sánchez’s Socialist government lies a web of political and criminal-financial networks stretching from Madrid to Caracas and Brasília. As Spain votes today, the stakes extend well beyond its borders: a PP–Vox victory could…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710781",
+      "title": "Mystery surrounds young woman’s fatal train accident as MÁV releases new details",
+      "link": "https://dailynewshungary.com/fatal-train-accident-hungary-new-details/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-11-29T11:34:00+00:00",
+      "summary": "Could this devastating tragedy have been prevented? Hungary's state railway company has shared the latest findings of its investigation. Continue reading: https://dailynewshungary.com/fatal-train-accident-hungary-new-details/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=389965",
+      "title": "New Exhibition Challenges Long-Held Views of the Jagiellonian Era",
+      "link": "https://hungarytoday.hu/new-exhibition-challenges-long-held-views-of-the-jagiellonian-era/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-11-29T08:00:38+00:00",
+      "summary": "Many view the Jagiellonian era in Hungary as a time of decline, disintegration, and incompetent rulers, and regard the tragedy of Mohács as an inevitable consequence of this. The Hungarian National Museum’s exhibition Light/Fracture—The Jagiellons Until Mohács seeks to challenge…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=710748",
       "title": "Michelin-recommended dining without the fuss: Zazie Bistro & Bar unveils its autumn menu – VIDEO",
