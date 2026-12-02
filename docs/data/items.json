@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:32:49.002894+00:00",
+  "updated": "2026-12-02T02:59:57.245727+00:00",
   "sources": [
     {
       "name": "Telex English",
@@ -12,43 +12,43 @@
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-01T02:32:49.002894+00:00"
+      "last_success": "2026-12-02T02:59:57.245727+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +112,141 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=90054",
+      "title": "German Hospital Staff Wanted to Deny AfD Lawmaker Surgery, Whistleblower Says",
+      "link": "https://www.hungarianconservative.com/articles/current/germany-afd-gelsenkirchen-hospital-deny-surgery-firewall/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-01T23:03:00+00:00",
+      "summary": "Doctors and nurses at a Catholic hospital in western Germany allegedly opposed treating AfD lawmaker Enxhi Seli-Zacharias because of her political affiliation. Alice Weidel, co-chair of the country’s most popular party, blamed the mainstream media and politicians for the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710976",
+      "title": "Bloomberg: Hungary’s new wealth tax could drive listed companies away from stock market",
+      "link": "https://dailynewshungary.com/bloomberg-wealth-tax-listed-companies/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-01T20:34:00+00:00",
+      "summary": "Hungary’s new wealth tax could push several listed companies to leave the Budapest Stock Exchange. Here’s why: Continue reading: https://dailynewshungary.com/bloomberg-wealth-tax-listed-companies/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710999",
+      "title": "Sziget Festival and Budapest district involved in police investigation into suspected mismanagement",
+      "link": "https://dailynewshungary.com/sziget-festival-in-police-investigation/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-01T19:14:00+00:00",
+      "summary": "Hungary’s iconic Sziget Festival is now linked to a police investigation involving its agreements with Budapest’s District III. Here’s what we know so far: Continue reading: https://dailynewshungary.com/sziget-festival-in-police-investigation/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711009",
+      "title": "Leaving the country? Hungarian Tesco up for sale: one serious local bidder seems to be left",
+      "link": "https://dailynewshungary.com/hungarian-tesco-up-for-sale-bidder/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-01T17:54:00+00:00",
+      "summary": "Tesco could leave Hungary, with a local business group reportedly the last serious bidder. Why has the sale proved so difficult? Continue reading: https://dailynewshungary.com/hungarian-tesco-up-for-sale-bidder/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90033",
+      "title": "Montenegro’s Bid to Join the EU without Replacing Its Own People Faces IMF Pressure",
+      "link": "https://www.hungarianconservative.com/articles/politics/montenegro-euro-model-wage-increase-reform-labour-migration-imf/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-01T17:08:04+00:00",
+      "summary": "Montenegro, a nation of barely 623,000, could lose 100,000 workers after EU accession, with devastating demographic consequences, Prime Minister Milojko Spajić warns. His ambitious wage reform seeks to avert an exodus by delivering European living standards before membership…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=710993",
+      "title": "Hungary to tender operation of new Budapest suburban railway and InterCity trains",
+      "link": "https://dailynewshungary.com/hungary-tender-budapest-railway-intercity/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-01T16:34:00+00:00",
+      "summary": "Hungary is preparing to bring new operators into three Budapest suburban railway lines and several major InterCity routes through open tenders. Continue reading: https://dailynewshungary.com/hungary-tender-budapest-railway-intercity/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390241",
+      "title": "Miskolc-based Company to Test Potential Lunar Construction Material Aboard the ISS",
+      "link": "https://hungarytoday.hu/miskolc-based-company-to-test-potential-lunar-construction-material-aboard-the-iss/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-01T14:30:35+00:00",
+      "summary": "A space materials technology experiment developed by Miskolc-based Admatis Ltd. has reached a major milestone. On Saturday, equipment designed to produce porous materials in microgravity was launched to the International Space Station aboard a Northrop Grumman CRS-25 cargo…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390244",
+      "title": "A New Dimension of Drought Shapes the Danube’s Water Balance in 2026",
+      "link": "https://hungarytoday.hu/a-new-dimension-of-drought-shapes-the-danubes-water-balance-in-2026/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-01T14:19:23+00:00",
+      "summary": "By the end of November 2026, the Danube’s discharge at Paks had fallen below 1,000 cubic meters per second on 136 days—almost as often as in the previous 45 years combined. A recent analysis reveals the dramatic extent of the drought. In 2026, the water level of the Danube was…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90010",
+      "title": "Illegal Migrants Leaving Ceuta in Record Numbers after Sánchez’s Election Defeat",
+      "link": "https://www.hungarianconservative.com/articles/current/ceuta-illegal-migrants-voluntary-return-morocco-election-remigration/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-01T14:00:00+00:00",
+      "summary": "Elections have consequences, and the first signs of Spain’s political shift are already visible in Ceuta, where more than 155 Moroccan migrants returned voluntarily by 7pm on Monday. Returns surged to five to 15 times the daily figures recorded before the election, even though…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390195",
+      "title": "President Refers Sports Conflict-of-Interest Law to Constitutional Court, Signs Wealth Tax",
+      "link": "https://hungarytoday.hu/president-refers-sports-conflict-of-interest-law-to-constitutional-court-signs-wealth-tax/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-01T13:50:45+00:00",
+      "summary": "President András Baka did not sign the law establishing certain conflict-of-interest rules regarding participation in sports organizations, instead referring it to the Constitutional Court for a review of its conformity with the Fundamental Law. The head of state did, however,…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390221",
+      "title": "Italian Composer Wins the 2026 Bartók World Competition",
+      "link": "https://hungarytoday.hu/italian-composer-wins-the-2026-bartok-world-competition/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-01T13:10:50+00:00",
+      "summary": "Italian composer Daniele Di Virgilio has won the 2026 Bartók World Competition for composers, organized by the Liszt Academy of Music in Budapest. Hyunmin Kim of South Korea took second place, while Hungarian composer Boglárka Erdős won third prize, the institution announced.…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89971",
+      "title": "Hungary Authorizes One and SpaceX to Test Satellite-to-Smartphone Connectivity",
+      "link": "https://www.hungarianconservative.com/articles/current/hungary-one-spacex-satellite-connectivity-trials/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-01T13:00:00+00:00",
+      "summary": "Hungary’s media and communications regulator has granted One Hungary an experimental licence to test a satellite-to-device system developed in cooperation with SpaceX. The post Hungary Authorizes One and SpaceX to Test Satellite-to-Smartphone Connectivity appeared first on…"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42532",
+      "title": "The referee blows the whistle: president red-cards sports cronyism law",
+      "link": "https://www.budapesttimes.hu/sports/the-referee-blows-the-whistle-president-red-cards-sports-cronyism-law/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-01T04:20:56+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42530",
+      "title": "EU trade generates €1.2 billion surplus, offset by €1.4 billion deficit beyond the bloc",
+      "link": "https://www.budapesttimes.hu/economy/eu-trade-generates-e1-2-billion-surplus-offset-by-e1-4-billion-deficit-beyond-the-bloc/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-01T04:19:03+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42534",
+      "title": "Energy prices drive producer inflation, while consumer goods prices decline",
+      "link": "https://www.budapesttimes.hu/economy/energy-prices-drive-producer-inflation-while-consumer-goods-prices-decline/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-01T04:18:17+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=89950",
       "title": "Western Media Seethe as Spain Vote the ‘Wrong’ Way, Cry End of Democracy",
