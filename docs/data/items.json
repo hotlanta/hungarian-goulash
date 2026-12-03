@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-02T02:59:57.245727+00:00",
+  "updated": "2026-12-03T07:47:12.186833+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 23,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-11-30T08:40:50.556392+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-02T02:59:57.245727+00:00"
+      "last_success": "2026-12-03T07:47:12.186833+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +111,177 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711051",
+      "title": "Europe’s most beautiful Christmas market is just across Hungary’s border – and one Hungarian town makes the top 10",
+      "link": "https://dailynewshungary.com/beautiful-christmas-market-romania-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-03T07:14:00+00:00",
+      "summary": "Debrecen has made Europe’s top 10 Christmas markets – but which city claimed the number one spot? Continue reading: https://dailynewshungary.com/beautiful-christmas-market-romania-hungary/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711059",
+      "title": "Hungary sets out detailed rules for 2027 pension rise: who will receive extra payments?",
+      "link": "https://dailynewshungary.com/detailed-rules-2027-pension-rise/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-03T05:34:00+00:00",
+      "summary": "Hungary has confirmed the detailed rules for its 2027 pension rise, including extra increases for people on the lowest payments: Continue reading: https://dailynewshungary.com/detailed-rules-2027-pension-rise/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90168",
+      "title": "Spanish Police Implicate Sánchez in Running Criminal Network within PSOE",
+      "link": "https://www.hungarianconservative.com/articles/current/pedro-sanchez-psoe-criminal-network-civil-guard-investigation/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-02T20:46:15+00:00",
+      "summary": "Three days after Pedro Sánchez’s electoral defeat, Spain’s Civil Guard has called for an investigation into the outgoing prime minister’s role in an alleged criminal network within the PSOE targeting judges, prosecutors and police officers. Investigators cite 22 episodes…"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37320",
+      "title": "Severe soil contamination in Hungary: toxic industrial wastewater allegedly dumped on ground for years",
+      "link": "https://english.atlatszo.hu/2026/12/02/severe-soil-contamination-in-hungary-toxic-industrial-wastewater-allegedly-dumped-on-ground-for-years/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-12-02T20:35:27+00:00",
+      "summary": "Laboratory tests revealed high concentrations of heavy metals in the ground a metalworking facility, but the authorities have refused to disclose documents about the cleanup they ordered. Source"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37324",
+      "title": "Battery industry plants across Hungary operate without comprehensive environmental permits",
+      "link": "https://english.atlatszo.hu/2026/12/02/battery-industry-plants-across-hungary-operate-without-comprehensive-environmental-permits/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-12-02T20:35:25+00:00",
+      "summary": "We identified a total of 17 battery industry facilities across Hungary operating without integrated environmental permits due to a gap in regulations. Source"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711046",
+      "title": "German pensioner sexually assaults 10-year-old Hungarian girl, flees back to Germany, leaves house full of disturbing footage",
+      "link": "https://dailynewshungary.com/german-man-sexually-assault-hungarian-girl/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-02T20:34:00+00:00",
+      "summary": "A woman in Hungary reported her German employer to the police after he sexually assaulted her daughter. Police search at the man's property found very disturbing things. Continue reading: https://dailynewshungary.com/german-man-sexually-assault-hungarian-girl/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711030",
+      "title": "Exclusive: Could the West have saved Hungary in 1956? Harvard historian revisits the unanswered questions",
+      "link": "https://dailynewshungary.com/could-the-west-have-saved-hungary-in-1956/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-02T19:14:00+00:00",
+      "summary": "Could the West have saved Hungary in 1956? Harvard historian Mark Kramer discusses the unanswered questions and lessons for Ukraine today: Continue reading: https://dailynewshungary.com/could-the-west-have-saved-hungary-in-1956/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90136",
+      "title": "Far-Left Party Celebrating Native Replacement Gets Less Than 1% in Spanish Election",
+      "link": "https://www.hungarianconservative.com/articles/current/podemos-far-left-pro-migration-spain-election-2026/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-02T16:55:59+00:00",
+      "summary": "Spain’s far-left Podemos party suffered a crushing defeat in the 2026 general election, receiving just 0.32 per cent of the popular vote and losing its parliamentary representation. The pro-immigration party, whose leader Irene Montero openly advocated granting illegal migrants…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390359",
+      "title": "Hundreds of World War II Explosives Unearthed in a Family’s Backyard",
+      "link": "https://hungarytoday.hu/hundreds-of-world-war-ii-explosives-unearthed-in-a-familys-backyard/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-02T15:34:44+00:00",
+      "summary": "Hundreds of World War II explosives have been unearthed in the backyard of a family home in Zámoly, Fejér County. The property was not owned by the family during the war, suggesting the munitions may have been buried there by its previous owners, about three to five feet…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90132",
+      "title": "Welfare Fraud, Moroccan Interference: Inside PSOE’s ‘Historic’ Victory in Melilla",
+      "link": "https://www.hungarianconservative.com/articles/current/melilla-foreign-interference-welfare-fraud-psoe-sanchez-election/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-02T15:12:26+00:00",
+      "summary": "While Spaniards voted to end eight years of Socialist rule under Pedro Sánchez, his party nearly tripled its votes in the North African enclave of Melilla, securing 50.01 per cent. The unexpected victory is now raising serious questions as reports of suspected Moroccan…"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42550",
+      "title": "Austrian business elite in Budapest for high-level talks",
+      "link": "https://www.budapesttimes.hu/economy/austrian-business-elite-in-budapest-for-high-level-talks/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-02T14:57:07+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42545",
+      "title": "Asbestos fund flop: second call for applications on the way",
+      "link": "https://www.budapesttimes.hu/hungary/asbestos-fund-flop-second-call-for-applications-on-the-way/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-02T14:46:58+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390318",
+      "title": "New USAID Documents Spark Debate Over U.S. Funding for Hungarian Media",
+      "link": "https://hungarytoday.hu/new-usaid-documents-spark-debate-over-u-s-funding-for-hungarian-media/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-02T14:30:05+00:00",
+      "summary": "Recently released internal documents from the U.S. Agency for International Development (USAID) are sparking heated political debates in Hungary and the United States. According to Hungarian-American commentator Virág Gulyás, the documents not only prove that American taxpayer…"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42542",
+      "title": "Magyar stands by embattled state secretary",
+      "link": "https://www.budapesttimes.hu/hungary/magyar-stands-by-embattled-state-secretary/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-02T14:23:35+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390335",
+      "title": "Government’s Plan Could Put Independent Bookstores at Risk",
+      "link": "https://hungarytoday.hu/governments-plan-could-put-independent-bookstores-at-risk/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-02T14:00:19+00:00",
+      "summary": "The Hungarian government expects the abolition of fixed book prices to boost price competition in the book market and improve the position of independent publishers. However, the move could put many smaller bookstores at risk, a potential consequence the government does not…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390330",
+      "title": "Hubert Kós Wins Second Silver at Short-Course Swimming Worlds",
+      "link": "https://hungarytoday.hu/hubert-kos-wins-second-silver-at-short-course-swimming-worlds/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-02T13:30:53+00:00",
+      "summary": "Hungarian swimmer Hubert Kós won his second silver medal at the Short Course World Championships in Beijing, adding a runner-up finish in the 100-meter backstroke on Wednesday to his historic performance in the 200-meter individual medley a day earlier. The 23-year-old Olympic…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90091",
+      "title": "FSI Europe Presents: The EU Deep State",
+      "link": "https://www.hungarianconservative.com/articles/politics/fsi-europe-presents-the-eu-deep-state/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-02T13:00:00+00:00",
+      "summary": "‘The only path to genuine democratic accountability is not institutional reform but the replacement of the EU’s supranational model with intergovernmental cooperation rooted in national sovereignty and democratic accountability.’ The post FSI Europe Presents: The EU Deep State…"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
+      "title": "Public funds used to have Orbán's powerful minister removed from U.S. sanctions list, Hungarian...",
+      "link": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/02/kapitany",
+      "title": "Kapitány to Orbán: I understand that this hurts",
+      "link": "https://telex.hu/english/2026/12/02/kapitany",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": ""
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=90054",
       "title": "German Hospital Staff Wanted to Deny AfD Lawmaker Surgery, Whistleblower Says",
@@ -834,7 +1004,7 @@
     },
     {
       "id": "https://insighthungary.444.hu/2026/11/27/orban-starts-new-foundation-to-expand-his-influence-in-europe",
-      "title": "Orbán starts new foundation to expand his influence in Europe",
+      "title": "Orbán starts new foundation to expand his influence in Europe According to Balázs Orbán, the new organization would seek to organize and support resistance to what he called Hungary's…",
       "link": "https://insighthungary.444.hu/2026/11/27/orban-starts-new-foundation-to-expand-his-influence-in-europe",
       "source": "Insight Hungary (444)",
       "topic": "News",
@@ -1499,22 +1669,13 @@
       "summary": "You must be logged into the site to view this content."
     },
     {
-      "id": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
-      "title": "Magyar: From a logistical standpoint, Hungary will play a key role in rebuilding Ukraine",
-      "link": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/24/zelensky-and-magyar-lay-wreaths-together-in-uzhhorod-magyar-says-it-is-a-historic-day",
       "title": "Zelensky and Magyar lay wreaths in Uzhhorod, Magyar speaks of historic day",
       "link": "https://telex.hu/english/2026/11/24/zelensky-and-magyar-lay-wreaths-together-in-uzhhorod-magyar-says-it-is-a-historic-day",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": ""
+      "summary": "The Ukrainian President said that today truly marks the beginning of a new chapter in the history of the two countries."
     },
     {
       "id": "https://telex.hu/english/2026/11/24/current-eu-presidency-suggests-article-7-proceedings-against-hungary-may-soon-be-terminated",
@@ -1523,12 +1684,21 @@
       "source": "Telex English",
       "topic": "News",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": ""
+      "summary": "If the European Parliament finds that terminating the Article 7 procedure is justified and withdraws its 2018 proposal initiating it, the EU Council of Ministers will, of course, “take note” of this."
     },
     {
       "id": "https://telex.hu/english/2026/11/24/magyar-on-eu-budget-i-do-not-consider-this-a-basis-for-negotiation-by-any-means",
       "title": "Magyar on EU budget proposal: I do not consider this a basis for negotiation in any way",
       "link": "https://telex.hu/english/2026/11/24/magyar-on-eu-budget-i-do-not-consider-this-a-basis-for-negotiation-by-any-means",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "Speaking after the V4 summit in Bratislava, the Hungarian PM likened the proposal to \"a bazaar scene reminiscent of Cairo, Tunis, or Marrakesh”."
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
+      "title": "Magyar: From a logistical standpoint, Hungary will play a key role in rebuilding Ukraine",
+      "link": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-11-24T00:00:00+00:00",
@@ -1739,7 +1909,7 @@
       "source": "Telex English",
       "topic": "News",
       "published": "2026-11-23T00:00:00+00:00",
-      "summary": ""
+      "summary": "During his speech in Parliament, the Hungarian PM also announced that he would soon be visiting Transcarpathia himself, but did not specify whether he would be meeting with the Ukrainian president..."
     },
     {
       "id": "https://www.budapesttimes.hu/?p=42467",
@@ -1941,7 +2111,7 @@
     },
     {
       "id": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
-      "title": "Hungarian authorities discover millions in hidden cash in corruption probe",
+      "title": "Hungarian authorities discover millions in hidden cash in corruption probe 17.6 million euros hidden in forests, warehouses and residential properties was recovered during searches linked to a…",
       "link": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
       "source": "Insight Hungary (444)",
       "topic": "News",
@@ -2112,6 +2282,15 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
+      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
+      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": ""
+    },
+    {
       "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
       "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
       "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
@@ -2119,15 +2298,6 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
@@ -2221,7 +2391,7 @@
     },
     {
       "id": "https://insighthungary.444.hu/2026/11/06/orban-says-he-rejected-recruitment-during-communist-era-former-hungarian-pm-claims-he-saw-informant-reports-from-him",
-      "title": "Orban says he rejected recruitment during communist era, former Hungarian PM claims he saw informant reports from him",
+      "title": "Orban says he rejected recruitment during communist era, former Hungarian PM claims he saw informant reports from him Former Hungarian PM Viktor Orbán claims Hungary’s communist-era secret services…",
       "link": "https://insighthungary.444.hu/2026/11/06/orban-says-he-rejected-recruitment-during-communist-era-former-hungarian-pm-claims-he-saw-informant-reports-from-him",
       "source": "Insight Hungary (444)",
       "topic": "News",
