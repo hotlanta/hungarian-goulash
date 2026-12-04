@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-04T08:02:18.563233+00:00",
+  "updated": "2026-12-04T20:58:58.862678+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T08:02:18.563233+00:00"
+      "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +112,123 @@
   ],
   "items": [
     {
+      "id": "https://dailynewshungary.com/?p=711160",
+      "title": "Hungary and Austria set for closer ties as President Baka calls for border crossings to reopen",
+      "link": "https://dailynewshungary.com/hungary-austria-closer-ties-border-crossings/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-04T20:34:00+00:00",
+      "summary": "Hungary and Austria could be entering a new chapter in their relationship: President András Baka has called for closer cooperation, better transport links and the reopening of border crossings. Here's what the two leaders also discussed: Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711132",
+      "title": "Hungarian village one step away from switching counties after residents vote for change",
+      "link": "https://dailynewshungary.com/hungarian-village-county-switch/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-04T19:14:00+00:00",
+      "summary": "A Hungarian village is preparing to switch counties after residents voted for change. Parliament now has the final say: Continue reading: https://dailynewshungary.com/hungarian-village-county-switch/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711139",
+      "title": "PM Magyar accuses former PM Orbán of using intelligence service for systematic political surveillance",
+      "link": "https://dailynewshungary.com/magyar-accuses-orban-intelligence/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-04T17:54:00+00:00",
+      "summary": "A government review has uncovered 40 cases potentially involving criminal offences at Hungary’s intelligence agency, Péter Magyar says: Continue reading: https://dailynewshungary.com/magyar-accuses-orban-intelligence/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90303",
+      "title": "Le Pen Plans to Invite Putin to Paris Peace Summit to End Ukraine War if Elected",
+      "link": "https://www.hungarianconservative.com/articles/current/le-pen-invite-putin-paris-peace-summit-end-ukraine-war/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T17:21:42+00:00",
+      "summary": "Marine Le Pen has proposed inviting Presdient Vladimir Putin of Russia to Paris, France for an international peace summit if elected president in 2027. The candidate for the right-wing populist Rassemblement National party has also reiterated her pledge to end French aid to…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711130",
+      "title": "“He served his country”: Hungary launches review of controversial Chad mission involving former PM Orbán’s son",
+      "link": "https://dailynewshungary.com/hungary-review-orban-chad-mission/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-04T16:34:00+00:00",
+      "summary": "Gáspár Orbán, the son of former Hungarian prime minister Viktor Orbán, is again in the limelight over Hungary's controversial plan to deploy a military contingent to Chad, after Prime Minister Péter Magyar announced that the mission would be investigated, which the African…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90291",
+      "title": "Over 65,000 Migrants Stranded in Mexico Awaiting Democrats’ Softer Border Regime",
+      "link": "https://www.hungarianconservative.com/articles/current/migrant-caravans-mexico-us-border-trump-midterm/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T16:30:00+00:00",
+      "summary": "Tens of thousands of illegal migrants are waiting in Mexico for an anticipated change in US immigration policy following the Democrats’ midterm victory, with more than 65,000 in the historic migration transit hub of Tapachula alone. According to estimates, around 70 per cent of…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90273",
+      "title": "How Spain Could Make Remigration an Engine of Economic Modernization",
+      "link": "https://www.hungarianconservative.com/articles/politics/remigration-spain-labour-immigration-automation-economy/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T14:39:16+00:00",
+      "summary": "Spain’s incoming government faces an opportunity that extends far beyond reversing Pedro Sánchez’s immigration policies: testing the assumption that mass labour immigration is economically indispensable. With businesses already demanding the importation of immigrant workers, PP…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390594",
+      "title": "Stühmer Chocolate Factory’s 150-Year History Celebrated in New Exhibition",
+      "link": "https://hungarytoday.hu/stuhmer-chocolate-factorys-150-year-history-celebrated-in-new-exhibition/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-04T14:26:34+00:00",
+      "summary": "On Thursday, a new special exhibition opened at the Museum of Trade and Hospitality (MKVM) in Budapest, showcasing the one-and-a-half-century history of the Stühmer chocolate factory and its legendary advertising graphics. At the opening, Róbert Török, Director General of the…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390556",
+      "title": "Step Into a Frozen Fairytale: Recirquel’s “Kristály” Returns to Budapest for its Ninth Season",
+      "link": "https://hungarytoday.hu/step-into-a-frozen-fairytale-recirquels-kristaly-returns-to-budapest-for-its-ninth-season/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-04T14:01:26+00:00",
+      "summary": "Kristály, Recirquel’s immersive circus production, returns to Millenáris with revamped choreography and artists from six countries. Featuring new performers and revamped choreography, Recirquel’s highly successful winter circus tale, Kristály, returns for its ninth season this…"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37335",
+      "title": "Hungary reopens investigation into street lighting scandal involving Orbán’s son-in-law",
+      "link": "https://english.atlatszo.hu/2026/12/04/hungary-reopens-investigation-into-street-lighting-scandal-involving-orbans-son-in-law/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-12-04T13:47:10+00:00",
+      "summary": "Prosecutors have reopened the investigation into the Elios affair, one of the most notorious public procurement scandals of the Orbán era. Source"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390530",
+      "title": "FIDESZ Warns TISZA’s Economic Policies Give Multinationals an Advantage Over Hungarian Businesses",
+      "link": "https://hungarytoday.hu/fidesz-warns-tiszas-economic-policies-give-multinationals-an-advantage-over-hungarian-businesses/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-04T12:15:37+00:00",
+      "summary": "“Benefits for Multinational Corporations, Burdens for Hungarians” was the title of a press conference held by FIDESZ economic policy expert André Palóc on Thursday, during which he criticised the TISZA government’s economic measures, arguing that its tax policies and decisions…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90261",
+      "title": "Ilhan Omar Slammed over Dismissive Remarks on Late Warren Buffett",
+      "link": "https://www.hungarianconservative.com/articles/current/ilhan-omar-warren-buffett-backlash-riley-gaines-federal-investigation/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T12:00:00+00:00",
+      "summary": "Ilhan Omar has sparked outrage with her recent remarks denouncing Warren Buffett’s legacy, stating that the legendary investor, who died this week at 96, was not an American icon. Conservative activist Riley Gaines hit back by questioning Omar’s American citizenship and…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390523",
+      "title": "2Connect to Bring High-Speed Internet to 240,000 Households",
+      "link": "https://hungarytoday.hu/2connect-to-bring-high-speed-internet-to-240000-households/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-04T11:45:57+00:00",
+      "summary": "2Connect Telecommunications Infrastructure and Network Services Ltd., the telecommunications infrastructure provider of the 4iG Group, is building a high-capacity, high-speed fiber-optic network across 40 districts in Hungary, 4iG announced on Thursday. The project is being…"
+    },
+    {
       "id": "https://dailynewshungary.com/?p=711100",
       "title": "Budapest announces largest housing programme in decades – what will it deliver?",
       "link": "https://dailynewshungary.com/budapest-announces-housing-programme/",
@@ -128,6 +245,33 @@
       "topic": "News",
       "published": "2026-12-04T05:34:00+00:00",
       "summary": "Four Hungarian nationals have died in a car accident on the A4 motorway in northern Italy. Continue reading: https://dailynewshungary.com/four-hungarians-die-car-crash-italy-motorway/"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "title": "Magyar says Orbán used intelligence agency for political purposes",
+      "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
+      "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing Magyar announced plans to launch a development fund in 2027. Insight Hungary · politics · 2026. december 4. 17:19 ·",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://dailynewshungary.com/?p=711096",
@@ -1390,18 +1534,18 @@
       "summary": "You must be logged into the site to view this content."
     },
     {
-      "id": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
-      "title": "Why Ukrainian corn could keep the Hungarian agricultural sector running smoothly",
-      "link": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-26T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
       "title": "Arte: Gender-based violence in the military – a systemic problem?",
       "link": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-26T00:00:00+00:00",
+      "summary": "Recent reports suggest that female and LGBTQ+ service personnel regularly face misogyny, harassment and sexual abuse."
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
+      "title": "Why Ukrainian corn could keep the Hungarian agricultural sector running smoothly",
+      "link": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-11-26T00:00:00+00:00",
@@ -1606,6 +1750,15 @@
       "summary": "You must be logged into the site to view this content."
     },
     {
+      "id": "https://telex.hu/english/2026/11/25/we-must-survive-we-continue-to-hope-the-day-of-the-historic-meeting-in-transcarpathia",
+      "title": "We must survive, we continue to hope – the day of the historic meeting in Transcarpathia",
+      "link": "https://telex.hu/english/2026/11/25/we-must-survive-we-continue-to-hope-the-day-of-the-historic-meeting-in-transcarpathia",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-25T00:00:00+00:00",
+      "summary": "The Hungarian PM would like to start a new chapter in relations with Ukraine and even played a game of volleyball with Zelensky – but beyond providing humanitarian aid, Hungary still doesn't support..."
+    },
+    {
       "id": "https://telex.hu/english/2026/11/25/magyar-reconciliation-means-not-allowing-the-wounds-of-the-past-to-generate-further-hostility",
       "title": "Magyar: Reconciliation means not allowing the wounds of the past to generate further hostility",
       "link": "https://telex.hu/english/2026/11/25/magyar-reconciliation-means-not-allowing-the-wounds-of-the-past-to-generate-further-hostility",
@@ -1613,15 +1766,6 @@
       "topic": "News",
       "published": "2026-11-25T00:00:00+00:00",
       "summary": "The Hungarian PM spoke about the legacy of the 20th century and reconciliation at the annual commemoration for Hungarian political prisoners and forced laborers deported to the Soviet Union."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/25/we-must-survive-we-continue-to-hope-the-day-of-the-historic-meeting-in-transcarpathia",
-      "title": "We must survive, we continue to hope – the day of the historic meeting in Transcarpathia",
-      "link": "https://telex.hu/english/2026/11/25/we-must-survive-we-continue-to-hope-the-day-of-the-historic-meeting-in-transcarpathia",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-25T00:00:00+00:00",
-      "summary": ""
     },
     {
       "id": "https://www.hungarianconservative.com/?p=89496",
