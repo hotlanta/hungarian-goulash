@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-05T08:00:21.416026+00:00",
+  "updated": "2026-12-05T20:41:02.698342+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 29,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-05T08:00:21.416026+00:00"
+      "last_success": "2026-12-05T20:41:02.698342+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +111,33 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=90330",
+      "title": "Has Rome Made Its Case Against the SSPX? Not Really",
+      "link": "https://www.hungarianconservative.com/articles/opinion/rome-sspx-gravis-vulnaris/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-05T17:00:00+00:00",
+      "summary": "‘Whatever pronouncement the Holy See may ultimately make, it must rest on a clear and demonstrable case of schism. That case, this analysis suggests, has yet to be established. The very credibility of the Church’s use of canon law is at stake.’ The post Has Rome Made Its Case…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711161",
+      "title": "Hungary Weekly Briefing: Is Hungary being sold off? Constitutional reform and Tesco’s potential exit",
+      "link": "https://dailynewshungary.com/hungary-weekly-briefing-5-december-2026/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-05T16:20:00+00:00",
+      "summary": "Read the latest edition of Hungary Weekly Briefing on Substack and subscribe: Continue reading: https://dailynewshungary.com/hungary-weekly-briefing-5-december-2026/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90008",
+      "title": "After Orbán: Who Will Make Hungary’s Case in Washington?",
+      "link": "https://www.hungarianconservative.com/articles/politics/orban-tisza-hungary-usa-washington/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "‘For a decade, Hungary showed that a small state could hedge, diversify, and absorb costs in defence of its own room for manoeuvre. Whether that amounted to a national strategy or merely a governing party’s preferences will now be revealed by what its successors choose to keep.’…"
+    },
     {
       "id": "https://hungarytoday.hu/?p=390550",
       "title": "Illuminated Vehicles Bring Christmas Magic to the Railways",
@@ -2634,15 +2660,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
-      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
-    },
-    {
       "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
       "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
       "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
@@ -2650,6 +2667,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
+      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
