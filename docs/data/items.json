@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-04T20:58:58.862678+00:00",
+  "updated": "2026-12-05T08:00:21.416026+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 29,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-04T20:58:58.862678+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-04T20:58:58.862678+00:00"
+      "last_success": "2026-12-05T08:00:21.416026+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,42 @@
     }
   ],
   "items": [
+    {
+      "id": "https://hungarytoday.hu/?p=390550",
+      "title": "Illuminated Vehicles Bring Christmas Magic to the Railways",
+      "link": "https://hungarytoday.hu/illuminated-vehicles-bring-christmas-magic-to-the-railways/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-05T07:00:10+00:00",
+      "summary": "MÁV Group is once again celebrating the holiday season with a fleet of vehicles decorated with thousands of festive lights. This year’s attractions include the Light Szili locomotive, the Light Bz train, the Light HÉV suburban train, several illuminated buses, and the Santa Bus.…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711144",
+      "title": "Lake Balaton is freezing over: Police issue warning about dangers",
+      "link": "https://dailynewshungary.com/lake-balaton-freezing-over-police/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-05T06:34:00+00:00",
+      "summary": "Lake Balaton is beginning to freeze over, and police are warning people about the potentially life-threatening dangers of icy waters. What should you know before heading out? Continue reading: https://dailynewshungary.com/lake-balaton-freezing-over-police/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90320",
+      "title": "Sánchez Joins Orbán, Vučić as Polymarket Opens Bets on His Jail Time",
+      "link": "https://www.hungarianconservative.com/articles/current/polymarket-sanchez-arrest-jail-orban-vucic/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T23:14:00+00:00",
+      "summary": "Polymarket traders are now betting on whether Pedro Sánchez will go to prison, days after Spaniards voted him out of power and police called for an investigation into his alleged role in a criminal network within the PSOE. Similar markets concerning Viktor Orbán and Aleksandar…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90311",
+      "title": "Tisza MP Under Fire for Calling Developmentally Delayed Pre-Scholers ‘Little Mowglis’",
+      "link": "https://www.hungarianconservative.com/articles/current/tisza-mp-called-developmentally-delayed-pre-scholers-little-mowglis/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-04T21:29:24+00:00",
+      "summary": "Tisza Party MP Éva Göröghné Bocskai has sparked controversy after describing more than half of the children starting kindergarten in Hungary as ‘little Mowglis’ who cannot feed themselves, use the toilet, or speak properly. The former kindergarten director later insisted the…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711160",
       "title": "Hungary and Austria set for closer ties as President Baka calls for border crossings to reopen",
@@ -2597,15 +2634,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
       "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
       "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
@@ -2613,6 +2641,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
+      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
