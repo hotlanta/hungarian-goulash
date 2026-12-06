@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-06T07:47:39.311480+00:00",
+  "updated": "2026-12-06T20:41:55.589559+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-06T07:47:39.311480+00:00"
+      "last_success": "2026-12-06T20:41:55.589559+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,33 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=90347",
+      "title": "Catholic Weddings Fall Below Half of All Polish Marriages for First Time",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/catholic-wedding-church-poland-secularization-donald-tusk/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-06T12:02:10+00:00",
+      "summary": "For the first time since records began, Catholic weddings accounted for less than half of all marriages in Poland in 2025, while the country’s fertility rate fell to an unprecedented 1.07 children per woman. The figures come as Prime Minister Donald Tusk’s government presses…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711168",
+      "title": "Budapest gathering celebrates thriving Indonesia–Hungary business ties and looks ahead to 2027",
+      "link": "https://dailynewshungary.com/indonesia-hungary-business-gathering-2027-outlook/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-06T11:05:31+00:00",
+      "summary": "What’s next for Indonesian–Hungarian business relations? An end-of-year gathering in Budapest brought together business leaders to celebrate a successful year and explore new opportunities for 2027. Continue reading:…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89382",
+      "title": "‘My Little Darlings!’ — The Story of a Father Executed after the 1956 Revolution in Sorsfordítók",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/story-after-1956-revolution-sorsforditok/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-06T09:00:00+00:00",
+      "summary": "Sorsfordítók (Turning Points) premiered at Corvin Cinema on 7 October, commemorating the 70th anniversary of the 1956 Revolution. The episodes bring to life the stories of individuals who stood against communist oppression. The screening was accompanied by a professional…"
+    },
     {
       "id": "https://hungarytoday.hu/?p=390588",
       "title": "New Exhibition Showcases Recovered Stolen Artifacts",
