@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-07T08:31:44.627260+00:00",
+  "updated": "2026-12-08T02:16:38.576157+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 29,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-07T08:31:44.627260+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "last_success": "2026-12-08T02:16:38.576157+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,123 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=90424",
+      "title": "Leaked Poll Shows David Lisnard Defeating Marine Le Pen in Presidential Run-Off",
+      "link": "https://www.hungarianconservative.com/articles/current/lisnard-le-pen-leaked-odoxa-poll-france-presidential-election/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-07T21:10:19+00:00",
+      "summary": "A leaked bombshell poll by Odoxa, scheduled for publication on Tuesday, 8 December, reportedly puts David Lisnard ahead of Marine Le Pen by 53 to 47 per cent in a hypothetical run-off. If confirmed, the Cannes mayor, running on an anti-statist and hardline immigration platform,…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711219",
+      "title": "When will Hungary decide the fate of Paks II? Russian agency reports new timeline",
+      "link": "https://dailynewshungary.com/russian-agency-date-paks-ii-fate/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-07T20:34:00+00:00",
+      "summary": "A Russian agency has revealed when Hungary could decide the fate of the Paks II nuclear project – but the review is still ongoing. Continue reading: https://dailynewshungary.com/russian-agency-date-paks-ii-fate/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711230",
+      "title": "Hungary strengthening its partnership with Morocco and supporting autonomy under Moroccan sovereignty",
+      "link": "https://dailynewshungary.com/hungary-partnership-morocco-autonomy/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-07T20:19:09+00:00",
+      "summary": "Hungary and Morocco are looking to elevate their bilateral ties to a Strategic Partnership, with Budapest reaffirming its support for Morocco’s autonomy proposal for the Sahara: Continue reading: https://dailynewshungary.com/hungary-partnership-morocco-autonomy/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711218",
+      "title": "What did the Orbán government hope to achieve with its controversial Chad mission?",
+      "link": "https://dailynewshungary.com/orban-government-hope-chad-mission/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-07T19:14:00+00:00",
+      "summary": "The controversial mission planned under Viktor Orbán’s government has prompted questions about its preparation, costs and the role of his son, Gáspár Orbán. So what was Hungary hoping to achieve by sending soldiers to Chad? And is anybody involved from the current government?…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711224",
+      "title": "CEOs remain confident in their own businesses as trust in global economy hits lowest level since 2021",
+      "link": "https://dailynewshungary.com/ceos-confident-businesses-global-economy/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-07T18:18:04+00:00",
+      "summary": "CEOs still believe in their own companies, but confidence in the global economy is at its lowest since 2021. KPMG reveals what businesses are prioritising next: Continue reading: https://dailynewshungary.com/ceos-confident-businesses-global-economy/"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2188",
+      "title": "Hungary’s 2027 Tax Changes Won’t Apply Themselves",
+      "link": "https://howtohungary.com/2026/12/07/hungary-tax-changes-2027/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-07T16:35:08+00:00",
+      "summary": "Tax on the minimum wage drops to 9% in January, but only if you ask your employer. What Hungary's 2027 tax changes mean for your payslip, your wealth and KATA. The post Hungary’s 2027 Tax Changes Won’t Apply Themselves appeared first on How to Hungary ."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390680",
+      "title": "Hungarian Merlot Named World’s Best Wine at Prestigious International Competition",
+      "link": "https://hungarytoday.hu/hungarian-merlot-named-worlds-best-wine-at-prestigious-international-competition/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-07T14:43:58+00:00",
+      "summary": "At the annual awards gala of the renowned Concours Mondial de Bruxelles (CMB) in San Miguel de Allende, Mexico, on November 30, 2026, the 2018 Koh-I-Noor Merlot from the Jammertal Borbirtok (JBB) winery was named “Wine of the Year.” The wine from the Villány (Wieland) wine…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90410",
+      "title": "Boris Johnson ‘Tackles’ the Great Replacement Theory in Daily Mail Column",
+      "link": "https://www.hungarianconservative.com/articles/current/boris-johnson-great-replacement-theory-daily-mail-column/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-07T14:20:34+00:00",
+      "summary": "Prime Minister Boris Johnson of the United Kingdom has written an opinion piece on the Great Replacement Theory, dismissing it as a conspiracy. However, he also acknowledges Britain's dramatic demographic changes and calls for a pause in immigration. His remarks have raised…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90406",
+      "title": "Russia Says Next Round of Ukraine Negotiations Remains Unscheduled",
+      "link": "https://www.hungarianconservative.com/articles/current/kremlin-says-no-new-ukraine-talks-agreement-before-year-end/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-07T14:03:24+00:00",
+      "summary": "The Kremlin says there are no concrete arrangements for another round of trilateral talks on Ukraine before the end of the year. The post Russia Says Next Round of Ukraine Negotiations Remains Unscheduled appeared first on Hungarian Conservative ."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390671",
+      "title": "MCC: Leading Conservative Private Education Institution Faces Mass Layoffs",
+      "link": "https://hungarytoday.hu/mcc-leading-conservative-private-education-institution-faces-mass-layoffs/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-07T12:56:31+00:00",
+      "summary": "According to sources at Magyar Nemzet who have insight into the internal affairs of the Mathias Corvinus Collegium (MCC), the institution is preparing for a massive round of layoffs that could result in the dismissal of approximately 350 employees. The scale of the staff cuts…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390658",
+      "title": "Hubert Kós Breaks World Record to Close Beijing Swimming Championships in Style",
+      "link": "https://hungarytoday.hu/hubert-kos-breaks-world-record-to-close-beijing-swimming-championships-in-style/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-07T12:00:29+00:00",
+      "summary": "Hubert Kós bid farewell to the Short Course World Championships in Beijing with a bang. On the final day on Sunday, the Hungarian swimmer defended his title in the 200-meter backstroke with a new world-record time of 1:44.40, capping off an impressive medal haul. For Kós, the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90388",
+      "title": "Hungary to Battle Greece, Ukraine for Euro 2028",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/hungary-euro-2028-greece-ukraine/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-07T11:21:40+00:00",
+      "summary": "The qualifying groups for Euro 2028 have been drawn. Hungary will have to fight Greece, Ukraine, Kazakhstan, and Liechtenstein to make it to their fourth consecutive European Championship. The post Hungary to Battle Greece, Ukraine for Euro 2028 appeared first on Hungarian…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390650",
+      "title": "Police Warn of Dangerous Ice Conditions on Lake Balaton as Winter Freeze Continues",
+      "link": "https://hungarytoday.hu/police-warn-of-dangerous-ice-conditions-on-lake-balaton-as-winter-freeze-continues/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-07T10:38:20+00:00",
+      "summary": "The Somogy County Police Headquarters issued a warning on Friday about the dangers of Lake Balaton freezing over. As a result of the past two or three cold nights and days, a layer of ice—often nearly impenetrable—has formed primarily in the southern shore marinas and shallow…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711181",
       "title": "Snow, freezing rain and strong winds expected in Hungary this week as temperatures drop again",
@@ -433,7 +551,7 @@
       "source": "How To Hungary",
       "topic": "Expat life",
       "published": "2026-12-03T17:14:33+00:00",
-      "summary": "Checked December 2026 for the 2026/27 winter season. My husband, Andrew, stepped onto our balcony, looked at the snow on the Danube Bend hills and said, “This is exactly why we moved to Hungary.” By Sunday he had said it again at the pool and over dinner. Thermal Hotel Visegrád…"
+      "summary": "Thermal Hotel Visegrád is a four-star superior spa hotel in the forested Lepence valley, an hour north of Budapest. Seven pools are fed by a 39.5°C spring, the spa has just been renovated, and across the road stand the ruins of a Roman watchtower from the 370s. In winter, it is…"
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90225",
@@ -901,7 +1019,7 @@
       "source": "How To Hungary",
       "topic": "Expat life",
       "published": "2026-11-30T18:21:34+00:00",
-      "summary": "Checked 30 November 2026, after the wealth tax law was signed and published. Hungary’s new wealth tax was the talk of a birthday party I went to last week. Two guests were worried about it, and one, who has lived in Budapest for more than ten years, said it was moving too fast…"
+      "summary": "Hungary’s new wealth tax has raised a lot of questions, especially from dual citizens living abroad. Who actually has to pay it, what counts towards the HUF 1 billion threshold, and when is the first payment due? I’ve broken down the rules, with the details reviewed by Budapest…"
     },
     {
       "id": "https://dailynewshungary.com/?p=710948",
@@ -1810,7 +1928,7 @@
       "source": "How To Hungary",
       "topic": "Expat life",
       "published": "2026-11-25T12:44:05+00:00",
-      "summary": "Checked 24 November 2026. Parliament has passed the new KATA law, but it is not yet published in the Magyar Közlöny, the official gazette. Check the published text before you act on any detail. Andrew and I registered for KATA in 2018, a year after we moved here. For two years…"
+      "summary": "Checked 7 December 2026. The new KATA law (2026. évi LXXVI. törvény) was published in Magyar Közlöny No. 183 on 30 November 2026 and takes effect on 1 January 2027. Andrew and I registered for KATA in 2018, a year after we moved here. For two years it was the one part of…"
     },
     {
       "id": "https://dailynewshungary.com/?p=710549",
@@ -2732,15 +2850,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
       "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
       "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
@@ -2748,6 +2857,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
+      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
