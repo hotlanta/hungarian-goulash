@@ -1,81 +1,77 @@
 {
-  "updated": "2026-12-08T02:16:38.576157+00:00",
+  "updated": "2026-12-08T18:45:27.930755+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 29,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-07T08:31:44.627260+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-11-23T19:22:33.122661+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
+      "ok": true,
       "count": 4,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-11-23T19:22:33.122661+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
+      "ok": true,
       "count": 4,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-11-23T19:22:33.122661+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T02:16:38.576157+00:00"
+      "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +108,141 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711313",
+      "title": "Chinese automotive supplier cancels EUR 58 million deal in Hungary and cites the government as reason",
+      "link": "https://dailynewshungary.com/chinese-company-cancel-eur-58-mil-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-08T17:54:00+00:00",
+      "summary": "Chinese manufacturer Zhenyu Technology has abandoned plans to build a EUR 58.7 million factory in Debrecen after it has been announced in 2023, with Chinese media linking the decision partly to Hungary’s change of government. Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711283",
+      "title": "Budapest districts tighten Airbnb rules: What tourists need to know before booking",
+      "link": "https://dailynewshungary.com/budapest-districts-tighten-airbnb-rules/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-08T16:34:00+00:00",
+      "summary": "Budapest is tightening its Airbnb rules, with more districts considering restrictions. Here is what tourists should know before booking accommodation: Continue reading: https://dailynewshungary.com/budapest-districts-tighten-airbnb-rules/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90501",
+      "title": "AOC Announces 2028 Senate Run",
+      "link": "https://www.hungarianconservative.com/articles/current/aoc-announces-2028-senate-run/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T15:14:15+00:00",
+      "summary": "US Congresswoman Alexandra Ocasio-Cortez of New York has announced she will seek Senator Chuck Schumer's Senate seat in the state after the Senate Minority Leader announced he will retire in 2028. With that, it also became clear that she will not be seeking the Democratic…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711286",
+      "title": "Hungarian pensioner arrested after threatening to storm prison with 30 armed men",
+      "link": "https://dailynewshungary.com/hungarian-pensioner-threat-prison-with-30-men/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-08T15:14:00+00:00",
+      "summary": "“We won't arrive with water guns”, said a Hungarian pensioner who has been arrested after threatening to send a group of 30 armed men to a prison in Kiskunhalas to free an inmate he considered innocent. Continue reading:…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390794",
+      "title": "Chinese CATL Supplier Scraps EUR 58.7 Million Investment",
+      "link": "https://hungarytoday.hu/chinese-catl-supplier-scraps-eur-58-7-million-investment/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-08T14:50:59+00:00",
+      "summary": "A major supplier to Chinese battery giant CATL is canceling a planned 58.7-million-euro investment in Hungary and winding up its local subsidiary. Chinese trade media see a connection to the political shift following the Hungarian parliamentary elections this spring. Three years…"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2196",
+      "title": "Budapest Property Prices: A Correction, Not a Crash",
+      "link": "https://howtohungary.com/2026/12/08/budapest-property-prices/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-08T14:38:44+00:00",
+      "summary": "Budapest prices have slipped four months running and sales fell nearly 30%. Why I call it a correction, and why a grey January viewing beats a sunny May one. The post Budapest Property Prices: A Correction, Not a Crash appeared first on How to Hungary ."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390768",
+      "title": "Protest Held in Budapest in Support of Detained Former State Secretary",
+      "link": "https://hungarytoday.hu/protest-held-in-budapest-in-support-of-detained-former-state-secretary/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-08T14:00:59+00:00",
+      "summary": "A demonstration was held this morning in Budapest in support of former State Secretary Veronika Varga-Bajusz. In her most recent letter, sent from prison, the mother of three wrote that she considers herself a political prisoner and fears she will have to spend Christmas away…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711259",
+      "title": "Wizz Air to launch seven new routes from Budapest and add a 20th aircraft to its base!",
+      "link": "https://dailynewshungary.com/wizz-air-launch-7-new-routes-from-budapest/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-08T13:54:00+00:00",
+      "summary": "Wizz Air is adding seven routes from Budapest in 2027 and bringing another aircraft to its Hungarian base. Here are the new destinations. Continue reading: https://dailynewshungary.com/wizz-air-launch-7-new-routes-from-budapest/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90492",
+      "title": "IKEA Hungary Agrees Pay Rise Package Covering Nearly 95% of Staff",
+      "link": "https://www.hungarianconservative.com/articles/current/ikea-hungary-agrees-new-wage-package-with-trade-union/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T13:30:00+00:00",
+      "summary": "IKEA Hungary and the Trade Union of Commercial Employees (KASZ) have reached an agreement on wage increases and the company's overall remuneration system. The post IKEA Hungary Agrees Pay Rise Package Covering Nearly 95% of Staff appeared first on Hungarian Conservative ."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390746",
+      "title": "What Shoppers Can Expect as Retail Price Caps End Today",
+      "link": "https://hungarytoday.hu/what-shoppers-can-expect-as-retail-price-caps-end-today/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-08T13:00:39+00:00",
+      "summary": "The removal of the retail margin cap on food and drugstore products took effect today, on December 8, the same day the November inflation figures were released. The latest data still reflect prices from before the measure was lifted, therefore its impact is not yet visible. Data…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390737",
+      "title": "Public Media Gets New Funding Rules as Conservative Outlets Face Uncertain Future",
+      "link": "https://hungarytoday.hu/public-media-gets-new-funding-rules-as-conservative-outlets-face-uncertain-future/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-08T12:35:08+00:00",
+      "summary": "Hungary’s National Assembly has approved new financing rules for public service media as the country undergoes a sweeping transformation of its media landscape. While the amendment introduces a multi-year funding model intended to ensure the predictable operation of public…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90466",
+      "title": "Jacky Liang Murder in NYC: President Trump Weighs In",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/jacky-liang-murder-nyc-president-trump/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T12:00:00+00:00",
+      "summary": "The case of Jacky Liang, a 42-year-old Chinese immigrant chef who was beaten to death by two young black boys and one black girl on his way from work on a New York City subway platform, has sparked national outrage and protests across NYC. Even President Trump commented on the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90463",
+      "title": "Ulrich Siegmund Elected Germany’s First AfD Minister-President in Saxony-Anhalt",
+      "link": "https://www.hungarianconservative.com/articles/current/ulrich-siegmund-afd-germany-saxony-anhalt/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T10:56:59+00:00",
+      "summary": "Germany has elected its first AfD minister-president, with Ulrich Siegmund securing the required majority in Saxony-Anhalt on Tuesday after falling just one vote short in the first ballot. The election marks the most significant breach to date of the political firewall…"
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-9e6",
+      "title": "Send in Your Questions for our Next Q&A!",
+      "link": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-9e6",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-08T05:01:04+00:00",
+      "summary": "Paid subscribers can send their questions for our December Q&A below:"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/why-cant-fidesz-get-back-on-its-feet",
+      "title": "Why can’t Fidesz get back on its feet, no matter how many mistakes the Tisza government makes?",
+      "link": "https://hungaryinsider.substack.com/p/why-cant-fidesz-get-back-on-its-feet",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-08T04:43:26+00:00",
+      "summary": "Péter Magyar’s government keeps handing its political opponents opportunities to attack."
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=90424",
       "title": "Leaked Poll Shows David Lisnard Defeating Marine Le Pen in Presidential Run-Off",
@@ -230,6 +361,15 @@
       "summary": "The Somogy County Police Headquarters issued a warning on Friday about the dangers of Lake Balaton freezing over. As a result of the past two or three cold nights and days, a layer of ice—often nearly impenetrable—has formed primarily in the southern shore marinas and shallow…"
     },
     {
+      "id": "https://hungaryinsider.substack.com/p/how-easy-is-it-for-international",
+      "title": "How easy is it for international graduates to stay and work in Hungary?",
+      "link": "https://hungaryinsider.substack.com/p/how-easy-is-it-for-international",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-07T09:01:33+00:00",
+      "summary": "Hungary's growing international student population faces immigration and labour market barriers to employment after graduation."
+    },
+    {
       "id": "https://dailynewshungary.com/?p=711181",
       "title": "Snow, freezing rain and strong winds expected in Hungary this week as temperatures drop again",
       "link": "https://dailynewshungary.com/snow-freezing-rain-strong-winds-hungary/",
@@ -255,6 +395,15 @@
       "topic": "Analysis",
       "published": "2026-12-06T21:41:58+00:00",
       "summary": "Seeking to move beyond the Franco-German axis that has shaped European integration for decades, Marine Le Pen proposed a strategic alliance between France, Italy and Spain during her visit to Giorgia Meloni in Rome. The proposed alliance, potentially extending to Poland, could…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/is-prostitution-legal-in-hungary",
+      "title": "Is prostitution legal in Hungary? Police operation exposes a complex legal landscape",
+      "link": "https://hungaryinsider.substack.com/p/is-prostitution-legal-in-hungary",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-06T15:31:06+00:00",
+      "summary": "Did you know that sex work is legal under certain conditions in Hungary? A recent police operation reveals where the law draws the line:"
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90347",
@@ -318,6 +467,15 @@
       "topic": "News",
       "published": "2026-12-05T16:20:00+00:00",
       "summary": "Read the latest edition of Hungary Weekly Briefing on Substack and subscribe: Continue reading: https://dailynewshungary.com/hungary-weekly-briefing-5-december-2026/"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-orbans-sell",
+      "title": "Hungary Weekly Briefing: Orbán’s sell-off accusations, constitutional reform and Tesco’s potential exit – 5 December 2026",
+      "link": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-orbans-sell",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-05T16:02:16+00:00",
+      "summary": "Your weekly guide to Hungary’s political, economic and diplomatic developments | 29 November- 5 December 2027"
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90008",
@@ -498,6 +656,15 @@
       "topic": "News",
       "published": "2026-12-04T05:34:00+00:00",
       "summary": "Four Hungarian nationals have died in a car accident on the A4 motorway in northern Italy. Continue reading: https://dailynewshungary.com/four-hungarians-die-car-crash-italy-motorway/"
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/on-the-statist-temptations-of-post",
+      "title": "On The Statist Temptations of Post-Orbán Hungary",
+      "link": "https://hungarianobserver.substack.com/p/on-the-statist-temptations-of-post",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-04T05:01:06+00:00",
+      "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
       "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
@@ -959,6 +1126,15 @@
       "summary": "Hungary’s media and communications regulator has granted One Hungary an experimental licence to test a satellite-to-device system developed in cooperation with SpaceX. The post Hungary Authorizes One and SpaceX to Test Satellite-to-Smartphone Connectivity appeared first on…"
     },
     {
+      "id": "https://hungarianobserver.substack.com/p/after-mcc-orban-builds-a-new-think",
+      "title": "After MCC, Orbán Builds a New Think Tank of His Own",
+      "link": "https://hungarianobserver.substack.com/p/after-mcc-orban-builds-a-new-think",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-01T05:01:13+00:00",
+      "summary": "Hungary’s former Prime Minister has a new quest: retain international relevance and influence - writes Gabriela Greilinger"
+    },
+    {
       "id": "https://www.budapesttimes.hu/?p=42532",
       "title": "The referee blows the whistle: president red-cards sports cronyism law",
       "link": "https://www.budapesttimes.hu/sports/the-referee-blows-the-whistle-president-red-cards-sports-cronyism-law/",
@@ -1380,6 +1556,15 @@
       "topic": "News",
       "published": "2026-11-28T04:02:06+00:00",
       "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/magyar-and-zelensky-a-thaw-in-hungarian",
+      "title": "Magyar and Zelensky: A Thaw in Hungarian-Ukrainian Relations",
+      "link": "https://hungarianobserver.substack.com/p/magyar-and-zelensky-a-thaw-in-hungarian",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-11-28T02:57:54+00:00",
+      "summary": "After years of confrontation under Orbán, Péter Magyar’s meeting with Volodymyr Zelensky marks a significant step toward normalizing Hungarian-Ukrainian relations."
     },
     {
       "id": "https://dailynewshungary.com/?p=710746",
@@ -2850,15 +3035,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
-      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
-    },
-    {
       "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
       "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
       "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
@@ -2866,6 +3042,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
+      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
