@@ -1,77 +1,80 @@
 {
-  "updated": "2026-12-08T18:45:27.930755+00:00",
+  "updated": "2026-12-09T11:40:56.846633+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 8,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 8,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-08T18:45:27.930755+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -109,6 +112,105 @@
   ],
   "items": [
     {
+      "id": "https://hungarytoday.hu/?p=390853",
+      "title": "Ski Season Kicks Off in the Mátra Mountains on Thursday",
+      "link": "https://hungarytoday.hu/ski-season-kicks-off-in-the-matra-mountains-on-thursday/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-09T11:15:00+00:00",
+      "summary": "Mátraszentistván Ski Park will open on Thursday at 9:30 a.m., officially kicking off the 2026/2027 ski season in the Mátra Mountains. The ski resort awaits visitors with discounted lift passes, upgraded facilities and new covered moving walkways for beginners. Special discounted…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711348",
+      "title": "Hungarian company misused almost EUR 2 million of social catering funds",
+      "link": "https://dailynewshungary.com/hungarian-company-eur-2-mil-social-catering/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T11:14:00+00:00",
+      "summary": "Hungary’s tax authority is investigating a company suspected of defrauding more than HUF 700 million in state support intended for social catering. Continue reading: https://dailynewshungary.com/hungarian-company-eur-2-mil-social-catering/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90539",
+      "title": "Brussels Steps Up Humanitarian Aid and Shelter Funding for Ukraine",
+      "link": "https://www.hungarianconservative.com/articles/current/eu-winter-aid-shelter-funding-ukraine/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T10:29:01+00:00",
+      "summary": "The European Union has allocated €12 million in humanitarian assistance to help vulnerable Ukrainians cope with winter, while the European Investment Bank is providing a further €25 million for shelters in public buildings. The post Brussels Steps Up Humanitarian Aid and Shelter…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711339",
+      "title": "Hungary and UK take a fresh step towards closer ties – what have they agreed?",
+      "link": "https://dailynewshungary.com/hungary-uk-closer-ties-cooperation-memorandum/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T09:54:00+00:00",
+      "summary": "Hungary and the UK have signed a new cooperation memorandum. Foreign Minister Anita Orbán also gave a distinctly Hungarian gift to her British counterpart, Ed Miliband: Continue reading: https://dailynewshungary.com/hungary-uk-closer-ties-cooperation-memorandum/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390836",
+      "title": "NATO Conference Brings International Military Experts to Budapest",
+      "link": "https://hungarytoday.hu/nato-conference-brings-international-military-experts-to-budapest/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-09T09:30:04+00:00",
+      "summary": "Military specialists have gathered in Budapest for a four-day international NATO conference aimed at strengthening cooperation between special operations air and land forces. The NATO SOALI Exchange, hosted by the Hungarian Defense Forces Special Operations Command from December…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711333",
+      "title": "Buying property in Budapest getting easier: prices and asking prices fall",
+      "link": "https://dailynewshungary.com/buying-property-in-budapest-easier/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T08:34:00+00:00",
+      "summary": "Second-hand property prices in Budapest have fallen, while selling times and buyer discounts are rising: Continue reading: https://dailynewshungary.com/buying-property-in-budapest-easier/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90536",
+      "title": "US Opposition Delays Croatia’s Bid to Join OECD",
+      "link": "https://www.hungarianconservative.com/articles/current/us-eu-trade-dispute-holds-up-croatia-oecd-accession/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T08:13:04+00:00",
+      "summary": "Croatia’s bid to join the OECD has been held up by US opposition in the organization’s Trade Committee, according to Croatian media. Zagreb says the delay is linked to trade tensions between Washington and the European Union rather than concerns about Croatia’s readiness for…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390825",
+      "title": "Péter Magyar Announces Béla Merkely’s Immediate Removal as Semmelweis University Rector",
+      "link": "https://hungarytoday.hu/peter-magyar-announces-bela-merkelys-immediate-removal-as-semmelweis-university-rector/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-09T08:12:37+00:00",
+      "summary": "The Board of Trustees of Semmelweis University has removed Béla Merkely from his position as rector with immediate effect. The decision by the Board of Trustees, which is supposedly independent of political influence, was announced by Prime Minister Péter Magyar. The prime…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711330",
+      "title": "Hungarian man, 35, missing in Caribbean after not returning to cruise ship",
+      "link": "https://dailynewshungary.com/hungarian-man-missing-caribbean-ship/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T07:14:00+00:00",
+      "summary": "A 35-year-old Hungarian man has gone missing in Saint Kitts and Nevis. He left the cruise ship during a stop in on 4 December, but did not return before the vessel continued its journey. Continue reading: https://dailynewshungary.com/hungarian-man-missing-caribbean-ship/"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/09/eurobarometer-perception-of-eu-measures-in-hungary-significantly-improved",
+      "title": "Eurobarometer: Perception of EU measures in Hungary significantly improved",
+      "link": "https://telex.hu/english/2026/12/09/eurobarometer-perception-of-eu-measures-in-hungary-significantly-improved",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90522",
+      "title": "Green MEP to ‘Monitor’ AfD Government in Saxony-Anhalt, Seeks EU Funding Freeze",
+      "link": "https://www.hungarianconservative.com/articles/current/afd-saxony-anhalt-daniel-freund-rule-of-law-eu-funding/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T23:13:00+00:00",
+      "summary": "Less than three hours after Germany elected its first AfD minister-president, Green MEP Daniel Freund renewed his threat to seek the suspension of EU funding for Saxony-Anhalt. Having previously pushed for financial sanctions against Viktor Orbán’s Hungary, Freund plans to…"
+    },
+    {
       "id": "https://dailynewshungary.com/?p=711313",
       "title": "Chinese automotive supplier cancels EUR 58 million deal in Hungary and cites the government as reason",
       "link": "https://dailynewshungary.com/chinese-company-cancel-eur-58-mil-hungary/",
@@ -125,6 +227,15 @@
       "topic": "News",
       "published": "2026-12-08T16:34:00+00:00",
       "summary": "Budapest is tightening its Airbnb rules, with more districts considering restrictions. Here is what tourists should know before booking accommodation: Continue reading: https://dailynewshungary.com/budapest-districts-tighten-airbnb-rules/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90499",
+      "title": "Christmas Markets Become Latest Target of France’s Islamist Far Left",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/christmas-market-france-far-left-islamist-melenchon/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-08T16:30:00+00:00",
+      "summary": "Less than two months after far-left and immigrant-background riots and looting swept across France, the same network, backed by Jean-Luc Mélenchon, is targeting Christmas markets, a cornerstone of Europe’s Christian heritage. The movement is intertwined with Islamist and…"
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90501",
@@ -676,19 +787,19 @@
       "summary": ""
     },
     {
-      "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
-      "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
-      "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
-      "source": "Telex English",
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing Magyar announced plans to launch a development fund in 2027. Insight Hungary · politics · 2026. december 4. 17:19 ·",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing Magyar announced plans to launch a development fund in 2027. Insight Hungary · politics · 2026. december 4. 17:19 ·",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
+      "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
+      "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "source": "Telex English",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -1972,6 +2083,15 @@
       "summary": "You must be logged into the site to view this content."
     },
     {
+      "id": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
+      "title": "Why Ukrainian corn could keep the Hungarian agricultural sector running smoothly",
+      "link": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-26T00:00:00+00:00",
+      "summary": "Importing grains from Ukraine to Hungary was banned by the Fidesz government in 2023. Meanwhile, livestock farmers, feed producers, and processors are struggling with a shortage of feed and raw..."
+    },
+    {
       "id": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
       "title": "Arte: Gender-based violence in the military – a systemic problem?",
       "link": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
@@ -1979,15 +2099,6 @@
       "topic": "News",
       "published": "2026-11-26T00:00:00+00:00",
       "summary": "Recent reports suggest that female and LGBTQ+ service personnel regularly face misogyny, harassment and sexual abuse."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
-      "title": "Why Ukrainian corn could keep the Hungarian agricultural sector running smoothly",
-      "link": "https://telex.hu/english/2026/11/26/why-ukrainian-corn-could-keep-the-hungarian-agricultural-sector-running-smoothly",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-26T00:00:00+00:00",
-      "summary": ""
     },
     {
       "id": "https://www.hungarianconservative.com/?p=89616",
