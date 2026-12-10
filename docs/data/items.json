@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-10T03:19:32.705201+00:00",
+  "updated": "2026-12-10T23:04:27.363498+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 30,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T03:19:32.705201+00:00"
+      "last_success": "2026-12-10T23:04:27.363498+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +111,150 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711483",
+      "title": "Hungary to close 15 diplomatic missions worldwide, including embassy in Chad",
+      "link": "https://dailynewshungary.com/hungary-to-close-15-diplomatic-missions/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-10T20:34:00+00:00",
+      "summary": "Hungary is closing 15 diplomatic missions worldwide, including two independent posts. The Foreign Ministry explains why: Continue reading: https://dailynewshungary.com/hungary-to-close-15-diplomatic-missions/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711475",
+      "title": "Péter Magyar accuses Viktor Orbán of losing his mind as Fidesz publishes names of investigators and prosecutors",
+      "link": "https://dailynewshungary.com/magyar-accuses-orban-of-losing-his-mind/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-10T19:14:00+00:00",
+      "summary": "Fidesz has taken its online campaign against investigators a step further – and Péter Magyar has delivered a furious response. Continue reading: https://dailynewshungary.com/magyar-accuses-orban-of-losing-his-mind/"
+    },
+    {
+      "id": "https://vsquare.org/?p=32024",
+      "title": "Goulash: Orbán’s Party and Empire Going Down; Pro-Kremlin AI Propaganda Reaching Millions",
+      "link": "https://vsquare.org/goulash-orbans-party-going-down-pro-kremlin-ai-propaganda-reaching-millions/",
+      "source": "VSquare",
+      "topic": "Investigative",
+      "published": "2026-12-10T18:26:57+00:00",
+      "summary": "This is our last proper serving of 2026 before the holidays kick in. In the scoops section, we bring you a healthy portion of news on how Viktor Orbán’s empire is coming apart. Also on the menu: an AI-generated clip of a Latvian MP removing a Ukrainian flag racked up 4.5 million…"
+    },
+    {
+      "id": "https://vsquare.org/?p=32015",
+      "title": "Battery Industry Plants Operate Without Comprehensive Environmental Permits in Hungary",
+      "link": "https://vsquare.org/battery-industry-plants-across-hungary-operate-without-comprehensive-environmental-permits/",
+      "source": "VSquare",
+      "topic": "Investigative",
+      "published": "2026-12-10T18:10:30+00:00",
+      "summary": "Numerous battery industry facilities across Hungary continue to operate without comprehensive environmental permits despite documented incidents of pollution, hazardous waste management violations and workplace safety breaches. Although the previous Orbán government tightened…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711427",
+      "title": "Hungary and Africa: What is next for Budapest’s relations with the continent?",
+      "link": "https://dailynewshungary.com/hungary-africa-future-relations-five-key-countries/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-10T17:54:00+00:00",
+      "summary": "Could Africa become one of Hungary’s next major economic opportunities? We explore five countries where Budapest could build stronger partnerships – and why they matter. Continue reading: https://dailynewshungary.com/hungary-africa-future-relations-five-key-countries/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711468",
+      "title": "Marine Le Pen accuses Péter Magyar of breaking rule of law, calls him Brussels’ ‘darling’",
+      "link": "https://dailynewshungary.com/le-pen-accuses-magyar-of-breaking-rule-of-law/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-10T16:34:00+00:00",
+      "summary": "Marine Le Pen has accused Péter Magyar of violating the rule of law, but her criticism has raised questions about her own political ally, Viktor Orbán: Continue reading: https://dailynewshungary.com/le-pen-accuses-magyar-of-breaking-rule-of-law/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90681",
+      "title": "Ceuta Resident Stumbles Upon ‘Hidden’ Migrant Camp",
+      "link": "https://www.hungarianconservative.com/articles/current/ceuta-resident-stumbles-upon-hidden-migrant-camp/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-10T16:00:00+00:00",
+      "summary": "A local man in the enclave city of Ceuta, Spain, which was overrun by illegal migrants in the summer, has reported finding a hidden makeshift migrant camp in the woods to the paper El Faro de Ceuta. The post Ceuta Resident Stumbles Upon ‘Hidden’ Migrant Camp appeared first on…"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37341",
+      "title": "Surgical clamp left inside patient for 108 days: Átlátszó investigation prompts health minister’s response",
+      "link": "https://english.atlatszo.hu/2026/12/10/surgical-clamp-left-inside-patient-for-108-days-atlatszo-investigation-prompts-health-ministers-response/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-12-10T14:39:20+00:00",
+      "summary": "A 22-centimetre surgical clamp was left inside a cancer patient’s abdomen during an operation at Hungary’s National Institute of Oncology and was only removed 108 days later. Source"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90676",
+      "title": "How Hungary’s Central Bank Scandal Could Become Putin’s Bargaining Chip",
+      "link": "https://www.hungarianconservative.com/articles/current/russia-arrest-stofa-central-bank-hungary-extradition-diplomacy/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-10T14:30:00+00:00",
+      "summary": "Russian authorities have arrested György Stofa, a key suspect in Hungary’s central bank corruption scandal and an associate of the internationally wanted Ádám Matolcsy, son of a former Orbán minister and central bank governor. Moscow’s unexpected cooperation with Hungarian…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390946",
+      "title": "Hungarian Costume Designers Earn Critics Choice Award Nomination",
+      "link": "https://hungarytoday.hu/hungarian-costume-designers-earn-critics-choice-award-nomination/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-10T14:25:33+00:00",
+      "summary": "Wicker costume designers András Dániel Tóth and Attila Godena-Juhász with actress Olivia Colman The Critics Choice Association (CCA), the largest organization of American film and television critics, has announced the results of the voting that concluded on Wednesday.…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390927",
+      "title": "10th-Century Graves Reveal the Transition from Paganism to Christianity",
+      "link": "https://hungarytoday.hu/10th-century-graves-reveal-the-transition-from-paganism-to-christianity/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-10T13:30:46+00:00",
+      "summary": "Graves dating from the 10th and 11th centuries were uncovered in Paloznak, Veszprém County, where the finds included the final resting places of a noblewoman and a child buried with pagan ritual elements, archaeologist Zsombor Felber announced during his Tuesday lecture in…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90636",
+      "title": "Jacky Liang Fundraiser Closing In On George Floyd’s Record, Topping $10.6 Million",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/jacky-liang-fundraiser-closing-george-floyds-record/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-10T13:30:00+00:00",
+      "summary": "The fundraising campaign for Jacky Liang, the Chinese immigrant chef who was beaten to death by a group of black youth, has raised over $10.6 million on GoFundMe. By comparison, the campaign for George Floyd raised $14.7 million in 2020 from an all-time record 500,000 individual…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390917",
+      "title": "More Equal Than Others: Public Prosecutor Drops Péter Magyar “Phone Theft” Case",
+      "link": "https://hungarytoday.hu/more-equal-than-others-public-prosecutor-drops-peter-magyar-phone-theft-case/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-10T12:30:08+00:00",
+      "summary": "A relatively clear-cut case of theft and vandalism against Prime Minister Magyar has just been dropped after public prosecutors found no incriminating evidence against the politician. The development not only raises questions with regards to the independence of the Public…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90639",
+      "title": "FBI Breach Exposed Sensitive Records on Officials across US Government",
+      "link": "https://www.hungarianconservative.com/articles/current/shinyhunters-fbi-hack-exposed-data-on-over-100000-people/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-10T12:30:00+00:00",
+      "summary": "A cyberattack on the FBI by the ShinyHunters hacking group exposed data on more than 100,000 people, including sensitive security clearance records involving White House employees, judges and congressional staff, according to Democratic Representative Jamie Raskin. The post FBI…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390925",
+      "title": "ATM Rules Change as Revolut Prepares to Enter the Market",
+      "link": "https://hungarytoday.hu/atm-rules-change-as-revolut-prepares-to-enter-the-market/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-10T11:30:07+00:00",
+      "summary": "The central bank (MNB) is revising its rules governing ATM installations following the establishment of Revolut’s Hungarian branch. The new regulation both reduces the minimum number of ATMs banks are required to operate and extends the deadlines for larger network expansions.…"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/10/arte-pedro-sanchez-elections-right-shift-eu-people-party-alberto-nunez-feijoo",
+      "title": "Arte: Spain veers right – Is the EU on the same road?",
+      "link": "https://telex.hu/english/2026/12/10/arte-pedro-sanchez-elections-right-shift-eu-people-party-alberto-nunez-feijoo",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-10T00:00:00+00:00",
+      "summary": ""
+    },
     {
       "id": "https://dailynewshungary.com/?p=711413",
       "title": "‘Crime of the century’ over? Hungarian PM Magyar escapes charges in phone-throwing case",
@@ -300,6 +443,15 @@
       "topic": "News",
       "published": "2026-12-09T07:14:00+00:00",
       "summary": "A 35-year-old Hungarian man has gone missing in Saint Kitts and Nevis. He left the cruise ship during a stop in on 4 December, but did not return before the vessel continued its journey. Continue reading: https://dailynewshungary.com/hungarian-man-missing-caribbean-ship/"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
+      "title": "Suspect in missing Hungarian Central Bank funds captured in Moscow",
+      "link": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://telex.hu/english/2026/12/09/eurobarometer-perception-of-eu-measures-in-hungary-significantly-improved",
@@ -887,6 +1039,15 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
       "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
       "title": "Magyar says Orbán used intelligence agency for political purposes",
       "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
@@ -900,15 +1061,6 @@
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -1382,6 +1534,15 @@
       "summary": "You must be logged into the site to view this content."
     },
     {
+      "id": "https://telex.hu/english/2026/12/01/orban-placed-11-percent-of-his-last-official-savings-in-his-new-foundation-as-founding-assets",
+      "title": "Orbán uses 11 percent of his last declared savings as founding assets in his new foundation",
+      "link": "https://telex.hu/english/2026/12/01/orban-placed-11-percent-of-his-last-official-savings-in-his-new-foundation-as-founding-assets",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-01T00:00:00+00:00",
+      "summary": "One of the goals of the organization is to help stimulate debate on EU institutional reform."
+    },
+    {
       "id": "https://www.hungarianconservative.com/?p=89950",
       "title": "Western Media Seethe as Spain Vote the ‘Wrong’ Way, Cry End of Democracy",
       "link": "https://www.hungarianconservative.com/articles/current/western-mainstream-media-spain-election-sanchez-far-right-fearmongering/",
@@ -1560,6 +1721,15 @@
       "topic": "News",
       "published": "2026-11-30T04:51:28+00:00",
       "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/30/rosatom-on-paks-ii-switching-horses-midstream-is-not-prudent",
+      "title": "Rosatom on Paks II: One shouldn't change horses in midstream",
+      "link": "https://telex.hu/english/2026/11/30/rosatom-on-paks-ii-switching-horses-midstream-is-not-prudent",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "The Senior VP of the Russian company building Hungary's second nuclear power plant told Telex in writing that the Hungarian government has no legal basis for terminating the contract for the..."
     },
     {
       "id": "https://www.hungarianconservative.com/?p=89856",
@@ -3255,15 +3425,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
-      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
-    },
-    {
       "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
       "title": "Hungary to introduce women's rights reforms",
       "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
@@ -3271,6 +3432,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
+      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
