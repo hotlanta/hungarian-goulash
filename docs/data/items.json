@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-09T11:40:56.846633+00:00",
+  "updated": "2026-12-10T03:19:32.705201+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 30,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-09T11:40:56.846633+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-09T11:40:56.846633+00:00"
+      "last_success": "2026-12-10T03:19:32.705201+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,114 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711413",
+      "title": "‘Crime of the century’ over? Hungarian PM Magyar escapes charges in phone-throwing case",
+      "link": "https://dailynewshungary.com/pm-magyar-escapes-charges-phone-throw/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T20:34:00+00:00",
+      "summary": "Hungary's ‘crime of the century’ is over, Péter Magyar says, after prosecutors dropped the phone case against him without filing charges: Continue reading: https://dailynewshungary.com/pm-magyar-escapes-charges-phone-throw/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711411",
+      "title": "Russia could decide the fate of Hungarian fugitive arrested in Moscow over national bank scandal",
+      "link": "https://dailynewshungary.com/russia-could-decide-the-fate-of-stofa/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T19:04:00+00:00",
+      "summary": "György Stofa has been arrested in Moscow, but will Russia hand him over to Hungary? Experts say diplomatic considerations could influence the decision: Continue reading: https://dailynewshungary.com/russia-could-decide-the-fate-of-stofa/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711396",
+      "title": "Relief for some Budapest Airbnbs: crucial deadline extended by six months",
+      "link": "https://dailynewshungary.com/budapest-airbnbs-deadline-extended/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T17:34:00+00:00",
+      "summary": "Short-term rental operators in a Budapest district have been given an additional six months to obtain the requirements for continuing operation. Continue reading: https://dailynewshungary.com/budapest-airbnbs-deadline-extended/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90608",
+      "title": "Hexed Is the Latest Major Disney Box Office Bomb",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/hexed-disney-box-office-bomb/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T17:00:00+00:00",
+      "summary": "Disney’s 2026 new IP release Hexed has grossed $86 million at the global box office since it debuted over Thanksgiving weekend. The story centres around a maternal line of witches with no mention of father figures. It is not the first major box office bomb Disney has released in…"
+    },
+    {
+      "id": "https://vsquare.org/?p=31963",
+      "title": "Allatra Leaders Obtained Romanian Documents Using Forged Papers and Live in Slovakia",
+      "link": "https://vsquare.org/allatra-leaders-obtained-romanian-documents-using-forged-papers-and-live-in-slovakia/",
+      "source": "VSquare",
+      "topic": "Investigative",
+      "published": "2026-12-09T16:24:41+00:00",
+      "summary": "People from Ukraine and Russia living in Slovakia obtained Romanian documents using forged citizenship papers, according to the Slovak authorities. The documents make it easier for them to move around the European Union and access other benefits. Romania is now prosecuting the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711388",
+      "title": "Average speed cameras could appear on Hungarian city roads as well as motorways",
+      "link": "https://dailynewshungary.com/average-speed-cameras-city-roads-motorway/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-09T16:04:00+00:00",
+      "summary": "Average speed cameras could reach Hungarian city roads, not just motorways. But when will the system be introduced – and has the government made a decision? Continue reading: https://dailynewshungary.com/average-speed-cameras-city-roads-motorway/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90605",
+      "title": "German Entrepreneur Trades EU’s Largest Economy for Bukele’s El Salvador",
+      "link": "https://www.hungarianconservative.com/articles/current/el-salvador-bukele-security-economic-growth-investment-germany/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T15:44:22+00:00",
+      "summary": "Four months after leaving Germany with his family, a German entrepreneur has become a business owner in El Salvador, with his announcement going viral and being shared by President Nayib Bukele himself. His story illustrates a remarkable reversal of fortunes for a country once…"
+    },
+    {
+      "id": "https://vsquare.org/?p=31989",
+      "title": "“MP Removes Ukrainian Flag”: How Pro-Kremlin AI “Satire” Reached Millions",
+      "link": "https://vsquare.org/mp-removes-ukrainian-flag-how-pro-kremlin-ai-satire-reached-millions/",
+      "source": "VSquare",
+      "topic": "Investigative",
+      "published": "2026-12-09T14:36:25+00:00",
+      "summary": "An anonymous TikTok account published an AI-generated video in which a member of Latvia’s parliament replaces a Ukrainian flag with a Latvian one in the chamber. Amplified by pro-Russian channels, the video gathered at least 4.5 million views across platforms and countries, with…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390865",
+      "title": "Wizz Air to Launch Seven New Routes and Expand Services in Budapest",
+      "link": "https://hungarytoday.hu/wizz-air-to-launch-seven-new-routes-and-expand-services-in-budapest/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-09T14:00:23+00:00",
+      "summary": "Beach resort in Hurghada, Egypt Wizz Air is continuing its expansion in its home market, strengthening its presence in Budapest with additional aircraft, new Mediterranean destinations, and increased flight frequencies. The Hungarian-founded airline is investing EUR 100 million…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90578",
+      "title": "Spain’s Fraught Transfer of Power Reveals True Depth of Sánchez’s State Capture",
+      "link": "https://www.hungarianconservative.com/articles/politics/spain-pedro-sanchez-psoe-state-capture-constitutional-institutions-deep-state/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T14:00:00+00:00",
+      "summary": "Defeating Sánchez and the PSOE was only the first step for PP and Vox, which now face the harder task of dismantling eight years of state capture. The first signs of that struggle are emerging within the intelligence service, whose director has extensive ties to the PSOE elite…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90549",
+      "title": "President Nawrocki and PM Tusk Clash over Vetoes in Poland",
+      "link": "https://www.hungarianconservative.com/articles/current/poland-president-nawrocki-pm-tusk-clash-vetoes/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-09T13:00:00+00:00",
+      "summary": "President Karol Nawrocki of Poland’s record-breaking use of vetoes may be backfiring, giving Prime Minister Donald Tusk an opportunity to regain political momentum ahead of next year’s election. However, coalition disputes and a fragmented right-wing opposition could make the…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390860",
+      "title": "Green Light for Testing Elon Musk’s Starlink Mobile in Hungary",
+      "link": "https://hungarytoday.hu/green-light-for-testing-elon-musks-starlink-mobile-in-hungary/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-09T12:33:28+00:00",
+      "summary": "One Hungary, the telecommunications subsidiary of the 4iG Group, has received an experimental radio license from the National Media and Infocommunications Authority (NMHH) to test SpaceX’s Starlink Mobile technology. The authorization allows the company to begin technical…"
+    },
     {
       "id": "https://hungarytoday.hu/?p=390853",
       "title": "Ski Season Kicks Off in the Mátra Mountains on Thursday",
@@ -787,19 +896,19 @@
       "summary": ""
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing Magyar announced plans to launch a development fund in 2027. Insight Hungary · politics · 2026. december 4. 17:19 ·",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
+      "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
+      "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
+      "source": "Telex English",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
-      "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
-      "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
-      "source": "Telex English",
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -1868,7 +1977,7 @@
     },
     {
       "id": "https://insighthungary.444.hu/2026/11/27/orban-starts-new-foundation-to-expand-his-influence-in-europe",
-      "title": "Orbán starts new foundation to expand his influence in Europe According to Balázs Orbán, the new organization would seek to organize and support resistance to what he called Hungary's…",
+      "title": "Orbán starts new foundation to expand his influence in Europe",
       "link": "https://insighthungary.444.hu/2026/11/27/orban-starts-new-foundation-to-expand-his-influence-in-europe",
       "source": "Insight Hungary (444)",
       "topic": "News",
@@ -2975,7 +3084,7 @@
     },
     {
       "id": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
-      "title": "Hungarian authorities discover millions in hidden cash in corruption probe 17.6 million euros hidden in forests, warehouses and residential properties was recovered during searches linked to a…",
+      "title": "Hungarian authorities discover millions in hidden cash in corruption probe",
       "link": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
       "source": "Insight Hungary (444)",
       "topic": "News",
@@ -3146,15 +3255,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms The government also plans to make emergency contraception available without a prescription, improve support for pregnant women and introduce measures to…",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
       "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
       "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
@@ -3162,6 +3262,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "title": "Hungary to introduce women's rights reforms",
+      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
