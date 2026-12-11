@@ -1,80 +1,77 @@
 {
-  "updated": "2026-12-10T23:04:27.363498+00:00",
+  "updated": "2026-12-11T15:23:10.203957+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
-      "count": 8,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
-      "count": 8,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-08T18:45:27.930755+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-10T23:04:27.363498+00:00"
+      "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +108,177 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711514",
+      "title": "Hungarian MOL-controlled INA finishes testing of new Adriatic gas well",
+      "link": "https://dailynewshungary.com/hungarian-mol-ina-new-adriatic-gas-well/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T14:24:00+00:00",
+      "summary": "Croatian oil and gas company INA – which is partially owned by Hungarian energy company MOL – and British energy group Energean have completed drilling and testing the Irena-3 gas well in the Northern Adriatic. Continue reading:…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391018",
+      "title": "TISZA’s Narrative Falls Apart: Key Witness in False Child Abuse Scandal Apologizes",
+      "link": "https://hungarytoday.hu/tiszas-narrative-falls-apart-key-witness-in-false-child-abuse-scandal-apologizes/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-11T14:00:25+00:00",
+      "summary": "The “key witness” in the child sexual abuse allegations against the former governing parties has apologized to Zsolt Semjén after linking the former chairman of the Christian Democratic People’s Party (KDNP) and then-Deputy Prime Minister to the “Uncle Zsolti affair.” The KDNP…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90670",
+      "title": "Chinese Automakers Challenge Ford and Toyota in Australia’s Pickup Market",
+      "link": "https://www.hungarianconservative.com/articles/current/chinese-carmakers-target-ford-toyota-dominated-australian-ute-market/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-11T13:30:00+00:00",
+      "summary": "Chinese carmakers are expanding into Australia's lucrative pickup market, challenging the dominance of Ford and Toyota with technology-rich vehicles and plug-in hybrid models. The post Chinese Automakers Challenge Ford and Toyota in Australia’s Pickup Market appeared first on…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711510",
+      "title": "Limp Bizkit to return to Hungary after 8 years – Legendary nu metal band announces Budapest Arena show!",
+      "link": "https://dailynewshungary.com/limp-bizkit-to-return-to-hungary-budapest/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T13:24:00+00:00",
+      "summary": "Rollin’, Break Stuff and My Generation – get ready for a major dose of 2000s nostalgia! Limp Bizkit are coming back to Budapest. Here's when tickets go on sale! Continue reading: https://dailynewshungary.com/limp-bizkit-to-return-to-hungary-budapest/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711501",
+      "title": "72-year-old Hungarian man tries to smuggle EUR 500,000 worth of cocaine, gets caught at Budapest Airport",
+      "link": "https://dailynewshungary.com/72-year-hungarian-cocaine-budapest-airport/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T12:34:00+00:00",
+      "summary": "A 72-year-old Hungarian man has been charged after allegedly attempting to smuggle more than 6.5kg of cocaine from Ecuador to Hungary. Continue reading: https://dailynewshungary.com/72-year-hungarian-cocaine-budapest-airport/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711505",
+      "title": "World-class results: Britannica students earn seven Outstanding Pearson Learner Awards",
+      "link": "https://dailynewshungary.com/britannica-outstanding-pearson-learner-awards/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T12:09:21+00:00",
+      "summary": "The Britannica International School, Budapest is proud to celebrate the exceptional achievements of its students in the Outstanding Pearson Learner Awards, earning the highest examination marks in Hungary, Europe and the world: Continue reading:…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390992",
+      "title": "Sopron to Host Grand Start of 2027 Tour de Hongrie",
+      "link": "https://hungarytoday.hu/sopron-to-host-grand-start-of-2027-tour-de-hongrie/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-11T12:00:32+00:00",
+      "summary": "Hungary’s most prestigious road cycling race, and one of the biggest sporting events in the region, will begin next year in Sopron. The Grand Start was announced at the Gate of Loyalty, beneath the city’s iconic Fire Tower, by Sopron Mayor Ciprián Farkas and Tour de Hongrie race…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90658",
+      "title": "Russian Investigative Journalist Handed Five-Year, Ten-Month Sentence",
+      "link": "https://www.hungarianconservative.com/articles/current/russian-court-jails-novaya-gazeta-reporter-personal-data-case/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-11T12:00:00+00:00",
+      "summary": "Investigative journalist Oleg Roldugin has been sentenced to five years and ten months in prison after being convicted of illegally using personal data. His newspaper, Novaya Gazeta, said he would appeal the ruling. The post Russian Investigative Journalist Handed Five-Year,…"
+    },
+    {
+      "id": "https://english.atlatszo.hu/?p=37345",
+      "title": "Hungary’s intelligence services were used for political surveillance, but key questions remain unanswered",
+      "link": "https://english.atlatszo.hu/2026/12/11/hungarys-intelligence-services-were-used-for-political-surveillance-but-key-questions-remain-unanswered/",
+      "source": "Átlátszó English",
+      "topic": "Investigative",
+      "published": "2026-12-11T11:40:07+00:00",
+      "summary": "A newly declassified national security report reveals that Hungary’s domestic intelligence service conducted unlawful surveillance and gathered information on political opponents under Viktor Orbán’s government. Source"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42588",
+      "title": "Like April in December!",
+      "link": "https://www.budapesttimes.hu/hungary/like-april-in-december/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-11T11:01:58+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42585",
+      "title": "Retail margin cap scrapped",
+      "link": "https://www.budapesttimes.hu/economy/retail-margin-cap-scrapped/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-11T11:01:18+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42582",
+      "title": "Self-driving car learns to handle trams",
+      "link": "https://www.budapesttimes.hu/economy/self-driving-car-learns-to-handle-trams/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-11T11:00:40+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391000",
+      "title": "Transylvanian Hungarian Party Launches Memorial Plaque Program Honoring Historical Figures",
+      "link": "https://hungarytoday.hu/transylvanian-hungarian-party-launches-memorial-plaque-program-honoring-historical-figures/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-11T11:00:02+00:00",
+      "summary": "The Democratic Alliance of Hungarians in Romania (RMDSZ) has launched a memorial plaque program to honor influential figures from Transylvania’s Hungarian community and preserve their cultural legacy. Through the István Bethlen Memorial Plaque Program, the RMDSZ’s Cultural…"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42577",
+      "title": "Former Index editor to head state news agency MTI",
+      "link": "https://www.budapesttimes.hu/hungary/former-index-editor-to-head-state-news-agency-mti/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-11T10:59:04+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90719",
+      "title": "The ‘Fradi Train’ Stopped in Poznań",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/fradi-stopped-lech-poznan-el-2026/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-11T10:40:09+00:00",
+      "summary": "Despite Ferencváros coming into the game with no losses and Lech Poznań with no wins in the EL league phase, it was Fradi who had to leave the pitch disappointed after the Polish hosts beat them 2–1. The Hungarian team had been outperforming expectations all season in Europe,…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90548",
+      "title": "AI: Is Humanity Creating the Instrument of Its Own Destruction?",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/ai-risks-humanity-destruction/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-11T10:30:00+00:00",
+      "summary": "‘From Bacon’s vision of science as a means of extending our power over nature to the modern day, science has always been a tool for mastery and progress. AI is different in that it is not simply another tool through which we can exert our power over the world. It is a technology…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=390988",
+      "title": "Government Accused of Putting Budapest’s Healthcare on Life Support",
+      "link": "https://hungarytoday.hu/government-accused-of-putting-budapests-healthcare-on-life-support/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-11T10:04:52+00:00",
+      "summary": "Péter Takács, a FIDESZ member of the National Assembly, considers the capital’s healthcare system to be critical and blames the government. It took the TISZA government and Health Minister Zsolt Hegedűs just seven months to bring the capital’s healthcare system—including…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/10-of-the-strangest-questions-hungarians",
+      "title": "10 of the strangest questions Hungarians asked Google in 2026 – and the answers",
+      "link": "https://hungaryinsider.substack.com/p/10-of-the-strangest-questions-hungarians",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-11T04:41:27+00:00",
+      "summary": "From church bells and egg-eating chickens to the end of the rainbow, Hungary’s Google search trends reveal a wonderfully curious nation."
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/11/magyar-compares-hungarys-surveillance-scandal-to-watergate",
+      "title": "Magyar compares Hungary's surveillance scandal to Watergate",
+      "link": "https://insighthungary.444.hu/2026/12/11/magyar-compares-hungarys-surveillance-scandal-to-watergate",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": ""
+    },
     {
       "id": "https://dailynewshungary.com/?p=711483",
       "title": "Hungary to close 15 diplomatic missions worldwide, including embassy in Chad",
@@ -245,6 +413,15 @@
       "topic": "News",
       "published": "2026-12-10T11:30:07+00:00",
       "summary": "The central bank (MNB) is revising its rules governing ATM installations following the establishment of Revolut’s Hungarian branch. The new regulation both reduces the minimum number of ATMs banks are required to operate and extends the deadlines for larger network expansions.…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/budapests-public-transport-is-cheap",
+      "title": "Budapest’s public transport is cheap – until you look at its Central European rivals",
+      "link": "https://hungaryinsider.substack.com/p/budapests-public-transport-is-cheap",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-10T05:21:05+00:00",
+      "summary": "A new global ranking places Budapest among the cheapest cities for a single public transport ticket. But day passes, airport connections and regional comparisons tell a rather different story."
     },
     {
       "id": "https://telex.hu/english/2026/12/10/arte-pedro-sanchez-elections-right-shift-eu-people-party-alberto-nunez-feijoo",
@@ -443,6 +620,15 @@
       "topic": "News",
       "published": "2026-12-09T07:14:00+00:00",
       "summary": "A 35-year-old Hungarian man has gone missing in Saint Kitts and Nevis. He left the cruise ship during a stop in on 4 December, but did not return before the vessel continued its journey. Continue reading: https://dailynewshungary.com/hungarian-man-missing-caribbean-ship/"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/hungary-overtakes-major-european",
+      "title": "Hungary overtakes major European economies in knowledge-intensive jobs",
+      "link": "https://hungaryinsider.substack.com/p/hungary-overtakes-major-european",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-09T04:23:27+00:00",
+      "summary": "Hungary matches Germany and surpasses France, Italy and Spain in knowledge-intensive jobs, with Budapest third in Europe."
     },
     {
       "id": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
