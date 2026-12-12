@@ -1,77 +1,80 @@
 {
-  "updated": "2026-12-11T15:23:10.203957+00:00",
+  "updated": "2026-12-12T09:45:38.097652+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 11,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 8,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-11T15:23:10.203957+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +111,78 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711538",
+      "title": "Huge explosions rock defence factory not far from the Hungarian border – what we know, video",
+      "link": "https://dailynewshungary.com/huge-explosions-defence-factory-border/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T08:30:04+00:00",
+      "summary": "Hundreds of people have reportedly been injured in a series of devastating explosions at a Serbian defence factory. #serbia #explosion #police Continue reading: https://dailynewshungary.com/huge-explosions-defence-factory-border/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391012",
+      "title": "Museum of Fine Arts Explores Dutch Haarlem’s Golden Age of Art",
+      "link": "https://hungarytoday.hu/museum-of-fine-arts-explores-haarlems-golden-age-of-art/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-12T07:00:34+00:00",
+      "summary": "A new exhibition at the Museum of Fine Arts showcases the works of the most important artists from Haarlem, a city in the Low Countries that was one of the most innovative European centers of printmaking in the 16th and 17th centuries. The exhibition, titled Haarlem, the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711536",
+      "title": "Chart shows property buying in Budapest is way more expensive than it should be",
+      "link": "https://dailynewshungary.com/property-buying-budapest-more-expensive/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T06:34:00+00:00",
+      "summary": "A new comparison involving 50 big cities in Europe shows how many years of salaries you would need to save to buy a property in those cities, and Budapest doesn't look good on the chart. Continue reading: https://dailynewshungary.com/property-buying-budapest-more-expensive/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90750",
+      "title": "AfD Goes All In on Remigration From Day One in Saxony-Anhalt",
+      "link": "https://www.hungarianconservative.com/articles/current/afd-remigration-saxony-anhalt-deportation-siegmund-germany/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-12T03:37:01+00:00",
+      "summary": "Less than 72 hours after becoming Germany’s first AfD minister-president, Ulrich Siegmund put remigration at the centre of his agenda, exploring deportations under the EU’s Return Regulation and pursuing cuts to NGO funding and compulsory work for asylum seekers. Under the AfD,…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711532",
+      "title": "Fidesz veteran and MEP András Gyürk dies: Viktor Orbán and colleagues say goodbye",
+      "link": "https://dailynewshungary.com/fidesz-veteran-and-mep-andras-gyurk-dies/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T20:14:00+00:00",
+      "summary": "Fidesz MEP András Gyürk has died aged 54. He was one of the party's most influential campaign strategists for over two decades: Continue reading: https://dailynewshungary.com/fidesz-veteran-and-mep-andras-gyurk-dies/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711529",
+      "title": "Orbán’s right-hand man, former minister Rogán breaks silence on explosive intelligence report, claims new government was misled",
+      "link": "https://dailynewshungary.com/rogan-on-intelligence-report-govt-misled/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-11T18:44:00+00:00",
+      "summary": "Former minister Antal Rogán has spoken out about the intelligence report, admitting he requested an investigation into a riding instructor: Continue reading: https://dailynewshungary.com/rogan-on-intelligence-report-govt-misled/"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2211",
+      "title": "Christmas in Hungary Sounds Like My Childhood",
+      "link": "https://howtohungary.com/2026/12/11/christmas-in-hungary/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-11T16:39:29+00:00",
+      "summary": "The angels rang the bell on the 24th and Santa came on the 25th. Now it's crackers and cabbage rolls at my mum's in Budapest. Why Christmas here sounds like my childhood. The post Christmas in Hungary Sounds Like My Childhood appeared first on How to Hungary ."
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90736",
+      "title": "PM Magyar Reprimanded in Budapest Nightclub Cell Phone Case",
+      "link": "https://www.hungarianconservative.com/articles/current/pm-magyar-reprimanded-budapest-nightclub-cell-phone/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-11T15:38:03+00:00",
+      "summary": "Prime Minister Péter Magyar of Hungary has received a prosecutorial reprimand after prosecutors discontinued the theft proceedings against him over a 2024 Budapest nightclub incident. The case, involving an allegedly snatched cell phone thrown into the Danube River, sparked a…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711514",
       "title": "Hungarian MOL-controlled INA finishes testing of new Adriatic gas well",
