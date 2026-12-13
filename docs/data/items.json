@@ -1,80 +1,78 @@
 {
-  "updated": "2026-12-12T09:45:38.097652+00:00",
+  "updated": "2026-12-13T04:39:58.257048+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 34,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-12T09:45:38.097652+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
-      "count": 11,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
-      "count": 8,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-11T15:23:10.203957+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-12T09:45:38.097652+00:00"
+      "last_success": "2026-12-13T04:39:58.257048+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +109,69 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711557",
+      "title": "Former PM Orbán: the neo-communists are in shock, talks about the Magyar-government’s political authoritarianism",
+      "link": "https://dailynewshungary.com/former-pm-orban-magyar-govt-neo-communists/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T19:34:00+00:00",
+      "summary": "Former PM Orbán talked about the \"servants of political authoritarianism\" today in a Facebook post. #viktororbán #orbán #magyargovernment #prosecutors Continue reading: https://dailynewshungary.com/former-pm-orban-magyar-govt-neo-communists/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711552",
+      "title": "Was the American continent named after Prince Emeric, the son of the first Hungarian king?",
+      "link": "https://dailynewshungary.com/america-named-after-hungarian-prince/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T18:34:00+00:00",
+      "summary": "What does the tragically short life of our King Stephen's son, Prince Saint Emeric, have to do with Amerigo Vespucci and America? #america #hungarianhistory #history #saintemeric #szentimre #greatdiscoveries Continue reading:…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-intelligence",
+      "title": "Hungary Weekly Briefing: Intelligence scandal, Chinese investment setback and EU deficit pressure – 12 December 2026",
+      "link": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-intelligence",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-12T17:04:16+00:00",
+      "summary": "Allegations of politically motivated surveillance under Viktor Orbán’s former government have triggered one of Hungary’s most significant political controversies since the change of government."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711549",
+      "title": "Foreign woman abducted and kept on a lead in Budapest, forced into prostitution and drug dealing",
+      "link": "https://dailynewshungary.com/foreign-woman-abducted-beaten-in-budapest/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T16:34:00+00:00",
+      "summary": "Shocking details have emerged of how a foreign woman was abducted near Budapest's international bus station and of what the gang did to her. #police #crime #budapest #hungarianpolice #kidnapping Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711462",
+      "title": "Google reveals Hungary’s biggest search trends of 2026 – and some may surprise you",
+      "link": "https://dailynewshungary.com/hungary-google-search-trends-2026/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-12T13:44:00+00:00",
+      "summary": "Football, politics, cherry preserves and church bells? Google’s 2026 search rankings reveal some unexpected things about Hungary. Continue reading: https://dailynewshungary.com/hungary-google-search-trends-2026/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90735",
+      "title": "The Democratic Party’s Long Overdue Foreign Policy Reckoning",
+      "link": "https://www.hungarianconservative.com/articles/politics/usa-democratic-party-foreign-policy/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-12T13:00:00+00:00",
+      "summary": "‘If the American right’s once-promising engagement with critical thought on grand strategy has, for the time being, devolved into chaos and failure, an opportunity waits for someone else to give it a try and move the conversation forward.’ The post The Democratic Party’s Long…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90505",
+      "title": "Theatrical Drama or a Breakup?",
+      "link": "https://www.hungarianconservative.com/articles/politics/european-council-meeting-interrupted-budget-plan/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-12T09:00:00+00:00",
+      "summary": "‘The total budget issue…has become such a deep point of contention that it was a major factor in the early conclusion of last week’s deliberations.’ The post Theatrical Drama or a Breakup? appeared first on Hungarian Conservative ."
+    },
     {
       "id": "https://dailynewshungary.com/?p=711538",
       "title": "Huge explosions rock defence factory not far from the Hungarian border – what we know, video",
@@ -155,6 +216,15 @@
       "topic": "News",
       "published": "2026-12-11T20:14:00+00:00",
       "summary": "Fidesz MEP András Gyürk has died aged 54. He was one of the party's most influential campaign strategists for over two decades: Continue reading: https://dailynewshungary.com/fidesz-veteran-and-mep-andras-gyurk-dies/"
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/how-damaging-are-ervin-nagys-botched",
+      "title": "How Damaging Are Ervin Nagy’s Botched Cultural Fund Allocations for Tisza?",
+      "link": "https://hungarianobserver.substack.com/p/how-damaging-are-ervin-nagys-botched",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-11T19:49:36+00:00",
+      "summary": "Tisza faced its first major financial backlash in government, with a lack of transparency regarding funding for cultural institutions. If it becomes a pattern, it can leave a mark on the government."
     },
     {
       "id": "https://dailynewshungary.com/?p=711529",
@@ -1300,15 +1370,6 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
       "title": "Magyar says Orbán used intelligence agency for political purposes",
       "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
@@ -1322,6 +1383,15 @@
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -3686,15 +3756,6 @@
       "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
     },
     {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
       "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
       "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
@@ -3702,6 +3763,15 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "title": "Hungary to introduce women's rights reforms",
+      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
