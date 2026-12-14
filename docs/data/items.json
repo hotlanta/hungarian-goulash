@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-13T21:55:15.613005+00:00",
+  "updated": "2026-12-14T14:28:50.884322+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-13T21:55:15.613005+00:00"
+      "last_success": "2026-12-14T14:28:50.884322+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,105 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711599",
+      "title": "Why are Hungarians flocking to China – and Chinese tourists to Hungary?",
+      "link": "https://dailynewshungary.com/hungary-china-tourism-boom-visa-free-travel/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-14T13:54:00+00:00",
+      "summary": "Why are Hungarians travelling to China in growing numbers? Discover the flights, visa changes and tourism trends bringing Hungary and China closer. Continue reading: https://dailynewshungary.com/hungary-china-tourism-boom-visa-free-travel/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391094",
+      "title": "Viktor Orbán Explains “Stasi-Watch” Website Naming Those Complicit in Political Persecution",
+      "link": "https://hungarytoday.hu/viktor-orban-explains-stasi-watch-website-naming-those-complicit-in-political-persecution/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-14T13:50:04+00:00",
+      "summary": "Róza Unger, President of the National Asset Recovery and Protection Office, an institution that many consider to be a tool of political influence According to Viktor Orbán, the launch of the ÁVH-Watch (ÁVH-figyelő) has shocked those political actors whom he describes as…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391079",
+      "title": "Budapest’s Thermal Baths Prepare for the Holiday Season",
+      "link": "https://hungarytoday.hu/budapests-thermal-baths-prepare-for-the-holiday-season/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-14T12:50:30+00:00",
+      "summary": "Traffic picks up at Budapest’s spas during the holiday season: spa visits are popular among both locals and foreigners, and visitor numbers during this time is on average 10–12 percent higher than in previous months, Turizmus.com reported. During the New Year’s Eve period, the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711609",
+      "title": "Budapest’s Grand Boulevard to get huge renovation",
+      "link": "https://dailynewshungary.com/budapests-grand-boulevard-renovation/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-14T12:34:00+00:00",
+      "summary": "Budapest’s Grand Boulevard is heading for a major makeover! Continue reading: https://dailynewshungary.com/budapests-grand-boulevard-renovation/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711617",
+      "title": "TriBu.City meets the Deputy Speaker of the Hungarian Parliament: new prospects for cooperation between Italy and Hungary",
+      "link": "https://dailynewshungary.com/tribu-city-deputy-speaker-parliament-italy/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-14T11:44:07+00:00",
+      "summary": "Hungary and Italy are looking to strengthen their ties, and a new international festival in Trieste could help bring the two countries closer. 🇭🇺🇮🇹 Find out what TriBu.City Fest 2027 has planned! Continue reading:…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90802",
+      "title": "Albanese Calls for Human Control of AI amid Wave of Australian Cyberattacks",
+      "link": "https://www.hungarianconservative.com/articles/current/albanese-ai-industry-cooperation-australian-cyberattacks/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-14T11:30:00+00:00",
+      "summary": "Australian Prime Minister Anthony Albanese has urged leading AI companies to work more closely with national intelligence and cybersecurity agencies as a series of attacks disrupts businesses across the country. The post Albanese Calls for Human Control of AI amid Wave of…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711605",
+      "title": "Foreign Minister Anita Orbán announces progress on one of Hungary’s key demands to Ukraine",
+      "link": "https://dailynewshungary.com/fm-orban-progress-hungary-demand-ukraine/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-14T11:14:00+00:00",
+      "summary": "Ukraine is speeding up measures to restore the rights of ethnic Hungarians, potentially clearing another hurdle in its EU accession process: Continue reading: https://dailynewshungary.com/fm-orban-progress-hungary-demand-ukraine/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391056",
+      "title": "Calls for Resignation as Bombshell Interview Exposes Péter Magyar’s Election Smear Campaign",
+      "link": "https://hungarytoday.hu/calls-for-resignation-as-bombshell-interview-exposes-peter-magyars-election-smear-campaign/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-14T11:10:15+00:00",
+      "summary": "PM Magyar holding a toy mole in Parliament alluding to an alleged corruption case against former FIDESZ ministers that has subsequently been proved unsubstantiated. An interview with a troubled young man aired on Sunday has exposed one of the TISZA party’s most vocal election…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391071",
+      "title": "Catholic Caritas Delivers €10,000 in Aid and Food Supplies to War-Affected Transcarpathia",
+      "link": "https://hungarytoday.hu/catholic-caritas-delivers-e10000-in-aid-and-food-supplies-to-war-affected-transcarpathia/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-14T10:39:46+00:00",
+      "summary": "As part of the Advent aid program “Tárjátok ki a szíveteket!” (Open Your Hearts!), Catholic Caritas Hungary, in collaboration with supporters from Germany, delivered relief supplies and financial aid to the Transcarpathian region in western Ukraine. As the aid organization…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90799",
+      "title": "Trump Seeks Trade Progress and Stronger Ties at Florida G20 Summit",
+      "link": "https://www.hungarianconservative.com/articles/current/trump-g20-summit-florida-trade-ukraine-xi/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-14T10:12:12+00:00",
+      "summary": "Donald Trump is hosting G20 leaders at his Florida golf resort for two days of talks focused on trade and international relations. The gathering comes amid tensions over US tariffs, disagreements over the war in Ukraine and uncertainty surrounding a planned meeting with Chinese…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90786",
+      "title": "AfD Politician Knocked Unconscious in Brutal Antifa Attack in Germany",
+      "link": "https://www.hungarianconservative.com/articles/current/afd-antifa-attack-knockout-germany/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-13T21:34:53+00:00",
+      "summary": "Sebastian Weber, a local AfD politician and right-wing streamer, was hospitalized after being knocked unconscious at an Antifa protest in Zwickau. The demonstration was registered by a lawmaker from Die Linke, a party demanding a ban on the AfD, prompting fresh criticism of…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711575",
       "title": "Our interview with Chinese ambassador Gong Tao: changing Sino-Hungarian relations, future opportunities – video",
@@ -3944,15 +4043,6 @@
       "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-11-06T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/10/30/maga-pushes-for-orban-as-un-secretary-general-magyar-says-it-would-harm-the-organization",
-      "title": "MAGA pushes for Orban as UN Secretary General, Magyar says it would harm the organization",
-      "link": "https://insighthungary.444.hu/2026/10/30/maga-pushes-for-orban-as-un-secretary-general-magyar-says-it-would-harm-the-organization",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-10-30T00:00:00+00:00",
       "summary": ""
     }
   ]
