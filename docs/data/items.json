@@ -1,77 +1,81 @@
 {
-  "updated": "2026-12-16T08:42:47.558652+00:00",
+  "updated": "2026-12-16T21:13:13.555821+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 37,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 15,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 10,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-16T08:42:47.558652+00:00"
+      "last_success": "2026-12-16T21:13:13.555821+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +112,123 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711776",
+      "title": "Hungarian businessman wanted in COVID ventilator scandal returns from Bali, is detained immediately",
+      "link": "https://dailynewshungary.com/majer-wanted-covid-ventilator-bali-detained/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T20:34:00+00:00",
+      "summary": "A key suspect in Hungary's controversial COVID-era ventilator deals has returned from Bali, and was detained at the airport. What is he accused of? Continue reading: https://dailynewshungary.com/majer-wanted-covid-ventilator-bali-detained/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711766",
+      "title": "Magyar announces major change to Hungary’s migration policy – But one thing will stay the same",
+      "link": "https://dailynewshungary.com/magyar-migration-policy-one-thing-stays/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T19:14:00+00:00",
+      "summary": "Hungary's migration policy is set for a new chapter. Péter Magyar has revealed his government's plan to resolve a costly dispute with Brussels – but what will actually change? Continue reading: https://dailynewshungary.com/magyar-migration-policy-one-thing-stays/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711760",
+      "title": "New Slovak education law puts Hungarian schools at risk: will the president veto?",
+      "link": "https://dailynewshungary.com/new-slovak-education-law-hungarian-schools/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T17:54:00+00:00",
+      "summary": "Several Hungarian-language schools in Slovakia could be at risk under new education rules: will the president veto the law? Continue reading: https://dailynewshungary.com/new-slovak-education-law-hungarian-schools/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91003",
+      "title": "EP Ties Ending Hungary’s Article 7 to Migration Pact and Further Reforms",
+      "link": "https://www.hungarianconservative.com/articles/current/ep-resolution-article-7-migration-pact-reform-hungary/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-16T17:24:00+00:00",
+      "summary": "Eight years after initiating Article 7 proceedings against Hungary, the EP has called for their closure. In a bitter historical irony, all ten Fidesz MEPs voted against it despite years of demanding closure. Yet the EPP’s resolution supported by Péter Magyar’s Tisza also demands…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711759",
+      "title": "National Bank of Hungary to lower expectations for 2027",
+      "link": "https://dailynewshungary.com/national-bank-of-hungary-expectations-2027/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T16:34:00+00:00",
+      "summary": "The National Bank of Hungary has lowered its economic growth outlook for 2027. Continue reading: https://dailynewshungary.com/national-bank-of-hungary-expectations-2027/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91001",
+      "title": "New Los Angeles Mayor Faces Backlash over All-Female Leadership Staff",
+      "link": "https://www.hungarianconservative.com/articles/current/los-angeles-mayor-backlash-female-leadership-staff/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-16T16:30:00+00:00",
+      "summary": "Newly elected Los Angeles Mayor Nithya Raman has announced the senior staff of her municipal government, all seven of whom are women, sparking online accusations of discrimination against men. The post New Los Angeles Mayor Faces Backlash over All-Female Leadership Staff…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90957",
+      "title": "Taylor Fritz Reveals How World of Warcraft Featured in His Tournament Routine",
+      "link": "https://www.hungarianconservative.com/articles/current/taylor-fritz-world-of-warcraft-stockholm-open-routine/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-16T15:30:00+00:00",
+      "summary": "American tennis player Taylor Fritz has revealed that he spent much of his downtime playing World of Warcraft Forever during the Stockholm Open, where he went on to win the singles title. The post Taylor Fritz Reveals How World of Warcraft Featured in His Tournament Routine…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391344",
+      "title": "Hévíz Launches Tourism Development Project to Revitalize Historic Districts",
+      "link": "https://hungarytoday.hu/heviz-launches-tourism-development-project-to-revitalize-historic-districts/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-16T14:50:50+00:00",
+      "summary": "With a new promenade and other infrastructure improvements, the Hungarian spa town of Hévíz is bringing its historical and culinary attractions closer together. The project is funded through the Regional Development Program. The details of the new tourism development project…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90982",
+      "title": "Bombshell Probe Flags over 700 Science Papers for Suspect Data, Rattles Academia",
+      "link": "https://www.hungarianconservative.com/articles/tech/bombshell-probe-flags-over-700-science-papers-for-suspect-data-rattles-academia/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-16T14:34:41+00:00",
+      "summary": "A bombshell investigation has flagged more than 700 scientific papers for potentially fabricated data, including publications in Nature and studies co-authored by Nobel Prize winner David Baker. Perhaps the most disturbing aspect of the scandal is that it took a single…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391329",
+      "title": "Experiment Sheds Light on Unusual Atmospheric Flows on Other Planets",
+      "link": "https://hungarytoday.hu/experiment-sheds-light-on-unusual-atmospheric-flows-on-other-planets/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-16T14:30:11+00:00",
+      "summary": "Hungarian researchers have simulated atmospheric circulation on other planets in weightlessness as part of the HUNOR Hungarian Astronaut Program. The findings by scientists from Eötvös Loránd University (ELTE) and the HUN-REN Hungarian Research Network have been published in the…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391330",
+      "title": "Medieval Crypt Discovered Beneath Church Altar in Keszthely",
+      "link": "https://hungarytoday.hu/medieval-crypt-discovered-beneath-church-altar-in-keszthely/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-16T13:47:18+00:00",
+      "summary": "In 2026, archaeologist Zoltán Orha and his research team made an extraordinary discovery in St. Nicholas Chapel in Keszthely: a previously unknown vaulted crypt was uncovered beneath the church’s altar area. The work, which began in the summer as a community excavation involving…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391315",
+      "title": "Rural Restaurants Showcase Local Flavors Through New Gastronomic Tourism Initiative",
+      "link": "https://hungarytoday.hu/rural-restaurants-showcase-local-flavors-through-new-gastronomic-tourism-initiative/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-16T12:55:22+00:00",
+      "summary": "The Stylish Rural Restaurant Association (SVÉT) presented its latest experiential gastronomic service at the Natura Northeast program’s master class. At the professional event titled “Four Regions—Four Tasting Tables: Local Flavors, Shared Experiences,” renowned restaurants and…"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2230",
+      "title": "Hungary’s Healthcare Changes, Date by Date",
+      "link": "https://howtohungary.com/2026/12/16/hungary-healthcare-changes/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-16T09:47:49+00:00",
+      "summary": "From March you can order medicine to your door, and by 2030 Budapest gets a new hospital. What Hungary's new health plan changes for you, and when it starts. The post Hungary’s Healthcare Changes, Date by Date appeared first on How to Hungary ."
+    },
     {
       "id": "https://dailynewshungary.com/?p=711743",
       "title": "Manfred Weber says Hungary has returned to Europe: “What Péter Magyar has achieved is impressive”",
@@ -1819,15 +1940,6 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
       "title": "Magyar says Orbán used intelligence agency for political purposes",
       "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
@@ -1841,6 +1953,15 @@
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
