@@ -1,80 +1,77 @@
 {
-  "updated": "2026-12-15T14:08:55.678643+00:00",
+  "updated": "2026-12-16T08:42:47.558652+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-13T04:39:58.257048+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
-      "count": 12,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-13T04:39:58.257048+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
-      "count": 9,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-13T04:39:58.257048+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-15T14:08:55.678643+00:00"
+      "last_success": "2026-12-16T08:42:47.558652+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +108,132 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711743",
+      "title": "Manfred Weber says Hungary has returned to Europe: “What Péter Magyar has achieved is impressive”",
+      "link": "https://dailynewshungary.com/manfred-weber-peter-magyar-impressive/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T08:34:00+00:00",
+      "summary": "Manfred Weber has praised Péter Magyar and Hungary. Do you agree with him? Continue reading: https://dailynewshungary.com/manfred-weber-peter-magyar-impressive/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391261",
+      "title": "Major Air Quality Project Comes to an End, Leaving Behind a Nationwide Expert Network",
+      "link": "https://hungarytoday.hu/major-air-quality-project-comes-to-an-end-leaving-behind-a-nationwide-expert-network/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-16T08:12:23+00:00",
+      "summary": "The LIFE IP HungAIRy integrated project, which aimed to improve air quality and support the implementation of air quality plans across Hungary, will officially wrap up at the end of the year. Beyond delivering tangible improvements in communities across the country, the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90915",
+      "title": "European Parliament Proposes Easing 2035 Vehicle Emissions Target to 95%",
+      "link": "https://www.hungarianconservative.com/articles/current/eu-parliament-backs-flexible-vehicle-emissions-rules/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-16T08:10:16+00:00",
+      "summary": "The European Parliament has backed a proposal to reduce the EU’s 2035 fleet-wide vehicle emissions target from 100 per cent to 95 per cent, while introducing additional flexibility and incentives for manufacturers. The post European Parliament Proposes Easing 2035 Vehicle…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711739",
+      "title": "Man chained up and locked away a labourer he hired to work around his home in Hungary",
+      "link": "https://dailynewshungary.com/man-chained-up-locked-away-labourer/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T07:14:00+00:00",
+      "summary": "A Hungarian labourer was allegedly beaten, chained up and locked inside an outbuilding by the man who hired him. Here's how he managed to escape: Continue reading: https://dailynewshungary.com/man-chained-up-locked-away-labourer/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711715",
+      "title": "Porsche for blood transport? Minister of Health Hegedűs files complaint against former Fidesz state secretary",
+      "link": "https://dailynewshungary.com/porsche-minister-of-health-hegedus-fidesz/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-16T05:34:00+00:00",
+      "summary": "Health Minister Zsolt Hegedűs has filed a complaint over the use of EUR 540,000 awarded to the Hungarian Ambulance Foundation, which apparently may have included purchasing a Porsche. Continue reading: https://dailynewshungary.com/porsche-minister-of-health-hegedus-fidesz/"
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/will-hungary-forgive-or-forget",
+      "title": "Will Hungary Forgive or Forget?",
+      "link": "https://hungarianobserver.substack.com/p/will-hungary-forgive-or-forget",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-16T05:01:28+00:00",
+      "summary": "In the aftermath of Viktor Orbán’s rule, Hungarians’ memory is put to the test. - writes Lili Rutai."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711734",
+      "title": "Huge explosion in Budapest leaves nine flats uninhabitable",
+      "link": "https://dailynewshungary.com/huge-explosion-budapest-flat/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-15T20:34:00+00:00",
+      "summary": "Firefighters were dispatched to the scene in large numbers after the explosion in a Budapest flat. Continue reading: https://dailynewshungary.com/huge-explosion-budapest-flat/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90895",
+      "title": "EPP Chief Weber Threatens to Derail Spain’s Coalition Talks over Remigration",
+      "link": "https://www.hungarianconservative.com/articles/politics/epp-manfred-weber-spain-pp-vox-coalition-remigration/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-15T16:30:00+00:00",
+      "summary": "Just as Spain’s centre-right Partido Popular and Vox are finding common ground on remigration, Manfred Weber is threatening to derail coalition negotiations by laying down conditions for their cooperation. Having renewed its alliance with the Socialists in Brussels, Weber’s…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/budapest-weekend-is-ecseri-flea-market",
+      "title": "Budapest Weekend: Is Ecseri flea market worth visiting on a weekday?",
+      "link": "https://hungaryinsider.substack.com/p/budapest-weekend-is-ecseri-flea-market",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-15T16:25:29+00:00",
+      "summary": "Budapest's largest flea market is open every day, but a Wednesday morning and a Saturday morning are two very different experiences."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391226",
+      "title": "Hungarian Charity Launches Fundraiser for Victims of Explosion in Serbia",
+      "link": "https://hungarytoday.hu/hungarian-charity-launches-fundraiser-for-victims-of-explosion-in-serbia/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-15T15:45:27+00:00",
+      "summary": "The Hungarian Charity Service of the Order of Malta (MMSZ) is launching a fundraising campaign to provide assistance to people injured or displaced by the explosion in Serbia and to support reconstruction efforts. Donations can be made through the organization’s website at…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90891",
+      "title": "Massachusetts National Guardsman Confronts Man in Boston Train Station over Racist Attack",
+      "link": "https://www.hungarianconservative.com/articles/current/massachusetts-national-guardsman-attack/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-15T15:30:00+00:00",
+      "summary": "Off-duty Massachusetts National Guardsman Chris Pak Villalta and his fiancée were confronted by a black man at a subway station in Boston, Massachusetts, in what the National Guard described as a ‘race-based’ attack. Villalta is of Korean and Cuban parentage. The post…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391207",
+      "title": "The Winter Solstice Mystery of the Zsolnay Mausoleum",
+      "link": "https://hungarytoday.hu/the-winter-solstice-mystery-of-the-zsolnay-mausoleum/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-15T15:10:50+00:00",
+      "summary": "Themed tours are held around the winter solstice at the Zsolnay family mausoleum in Pécs, where, according to legend, sunlight streaming into the richly decorated building reveals the secret of the Eosin glaze. The mystery associated with the winter solstice draws many visitors…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391201",
+      "title": "Electric Cars Lose Ground in the Used Car Market",
+      "link": "https://hungarytoday.hu/electric-cars-lose-ground-in-the-used-car-market/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-15T14:45:16+00:00",
+      "summary": "The number of diesel cars listed for sale on Használtautó.hu increased by 20% in November compared with the same month last year. Listings for hybrids rose by 34%, while gasoline-powered cars increased by 9.6%. Meanwhile, the supply of electric vehicles fell by 3.5%, the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90878",
+      "title": "Albania Could Conclude EU Accession Talks in 2027, Kos Says",
+      "link": "https://www.hungarianconservative.com/articles/current/albania-eu-accession-2027-reform-challenges/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-15T14:30:00+00:00",
+      "summary": "Albania has a historic opportunity to conclude its EU accession negotiations in 2027, but reaching that goal will require further reforms and proof that existing measures are working in practice, European Commissioner for Enlargement Marta Kos said. The post Albania Could…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711704",
       "title": "Cash still rules for some, but digital payments in Hungary continue to expand",
@@ -218,6 +341,15 @@
       "topic": "Analysis",
       "published": "2026-12-15T08:15:42+00:00",
       "summary": "EU foreign ministers have reached a political agreement on a new package of sanctions against Russia, including plans to extend the validity of economic restrictions from six months to three years. The post EU Plans Three-Year Extension of Economic Sanctions Against Russia…"
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/15/european-parliament-calls-for-terminating-rule-of-law-procedure-against-hungary",
+      "title": "European Parliament calls for terminating rule-of-law procedure against Hungary",
+      "link": "https://telex.hu/english/2026/12/15/european-parliament-calls-for-terminating-rule-of-law-procedure-against-hungary",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-15T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://telex.hu/english/2026/12/15/our-cooperation-with-european-partners-declined-as-much-as-that-of-british-universities-did-after-brexit",
@@ -328,6 +460,15 @@
       "summary": "Donald Trump is hosting G20 leaders at his Florida golf resort for two days of talks focused on trade and international relations. The gathering comes amid tensions over US tariffs, disagreements over the war in Ukraine and uncertainty surrounding a planned meeting with Chinese…"
     },
     {
+      "id": "https://hungaryinsider.substack.com/p/hungary-is-attracting-more-international",
+      "title": "Hungary is attracting more international students, but where are they supposed to live?",
+      "link": "https://hungaryinsider.substack.com/p/hungary-is-attracting-more-international",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-14T09:00:57+00:00",
+      "summary": "Rising rents and limited dormitory capacity could test Hungary's competitiveness as an international study destination."
+    },
+    {
       "id": "https://www.hungarianconservative.com/?p=90786",
       "title": "AfD Politician Knocked Unconscious in Brutal Antifa Attack in Germany",
       "link": "https://www.hungarianconservative.com/articles/current/afd-antifa-attack-knockout-germany/",
@@ -362,6 +503,15 @@
       "topic": "Analysis",
       "published": "2026-12-13T16:36:15+00:00",
       "summary": "Spain’s potential next foreign minister, Cayetana Álvarez de Toledo, has pledged to bring down Delcy Rodríguez’s regime in Venezuela, signalling a radical departure from Pedro Sánchez’s foreign policy. The shift could have implications far beyond diplomatic relations, with…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/avh-watch-why-is-fidesz-taking-such",
+      "title": "ÁVH Watch: Why is Fidesz taking such a huge legal risk for a political stunt?",
+      "link": "https://hungaryinsider.substack.com/p/avh-watch-why-is-fidesz-taking-such",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-13T15:05:19+00:00",
+      "summary": "Fidesz’s latest move has already triggered a series of legal proceedings and protests."
     },
     {
       "id": "https://dailynewshungary.com/?p=711569",
@@ -2002,18 +2152,18 @@
       "summary": "‘The only path to genuine democratic accountability is not institutional reform but the replacement of the EU’s supranational model with intergovernmental cooperation rooted in national sovereignty and democratic accountability.’ The post FSI Europe Presents: The EU Deep State…"
     },
     {
-      "id": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
-      "title": "Public funds used to have Orbán's powerful minister removed from U.S. sanctions list, Hungarian...",
-      "link": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/02/kapitany",
       "title": "Kapitány to Orbán: I understand that this hurts",
       "link": "https://telex.hu/english/2026/12/02/kapitany",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Hungary's Minister of Economy and Energy sent a message to Viktor Orbán after the former PM claimed that the government had begun selling off the country by hosting an Austrian business delegation."
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
+      "title": "Public funds used to have Orbán's powerful minister removed from U.S. sanctions list, Hungarian...",
+      "link": "https://telex.hu/english/2026/12/02/public-funds-used-to-have-orban-s-powerful-minister-removed-from-u-s-sanctions-list-hungarian-mfa-reveals",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-12-02T00:00:00+00:00",
