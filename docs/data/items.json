@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-17T13:25:52.283889+00:00",
+  "updated": "2026-12-17T22:14:20.676895+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 39,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T13:25:52.283889+00:00"
+      "last_success": "2026-12-17T22:14:20.676895+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -113,6 +112,78 @@
   ],
   "items": [
     {
+      "id": "https://dailynewshungary.com/?p=711823",
+      "title": "Hungary to receive an extra set of defence loan from the European Commission",
+      "link": "https://dailynewshungary.com/hungary-extra-defence-european-commission/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T20:34:00+00:00",
+      "summary": "The European Commission has announced a further EUR 12.7 billion in defence funding under the Security Action for Europe (SAFE) programme. Continue reading: https://dailynewshungary.com/hungary-extra-defence-european-commission/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711814",
+      "title": "After years of delays, Transylvania finally opens one of its most spectacular motorway sections – PHOTOS",
+      "link": "https://dailynewshungary.com/transylvania-opens-new-motorway-section/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T19:14:00+00:00",
+      "summary": "A long-delayed motorway section has finally opened in Transylvania, featuring one of the most spectacular structures on the route. Here's what drivers can now use: Continue reading: https://dailynewshungary.com/transylvania-opens-new-motorway-section/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711812",
+      "title": "Revolut’s arrival sent huge shockwaves through Hungary’s banking sector",
+      "link": "https://dailynewshungary.com/revolut-shockwave-hungary-banking/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T17:54:00+00:00",
+      "summary": "The arrival of Revolut as a domestic player has brought significant changes to Hungary’s banking and payments market. See what happened after Revolut made waves in the country: Continue reading: https://dailynewshungary.com/revolut-shockwave-hungary-banking/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711808",
+      "title": "Hungary approves major new EU-Mexico deal: What could it mean for Hungarian businesses?",
+      "link": "https://dailynewshungary.com/hungary-eu-mexico-new-deal/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T16:34:00+00:00",
+      "summary": "Hungary has approved a new EU-Mexico partnership deal. Could Hungarian meat, cheese and other food products soon find more opportunities in Mexico? Continue reading: https://dailynewshungary.com/hungary-eu-mexico-new-deal/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391487",
+      "title": "New Discount Chain to Open Its First Store in Nagykanizsa",
+      "link": "https://hungarytoday.hu/new-discount-chain-to-open-its-first-store-in-nagykanizsa/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T14:30:19+00:00",
+      "summary": "The Hungarian-owned discount retailer OkosÁr will open its first store in Nagykanizsa on Friday, with plans to expand into several other cities across the country in the coming months. In a statement sent to MTI, Tamás Ménes, managing director of OkosÁr Kft., said the new…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391479",
+      "title": "More Charter Flights from Hévíz–Balaton Airport Next Summer",
+      "link": "https://hungarytoday.hu/more-charter-flights-from-heviz-balaton-airport-next-summer/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T14:00:37+00:00",
+      "summary": "Tour operator ITAKA is further expanding its presence at Hévíz–Balaton Airport, adding charter destinations in three countries for the 2027 season. To better meet growing demand locally, the company is also opening three new offices in Hungary. The new offices will be located in…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91071",
+      "title": "Trans Bill in UK Would Criminalize Parents and Siblings Opposing Child’s Gender Transition",
+      "link": "https://www.hungarianconservative.com/articles/current/trans-bill-in-uk-criminalize-parents/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-17T13:44:43+00:00",
+      "summary": "The Draft Conversion Practices Bill is currently being debated in the British Parliament. Its main purpose is to ban abusive practices aimed at forcing someone to change their sexuality or gender identity. However, even its supporters concede that, in its current form, it could…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391467",
+      "title": "European Commission Opens New Infringement Proceedings Against the Government",
+      "link": "https://hungarytoday.hu/european-commission-opens-new-infringement-proceedings-against-the-government/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T13:30:39+00:00",
+      "summary": "The European Commission has launched three new infringement proceedings against Hungary and taken three existing cases to the next stage. The issues at stake include consumer protection for foreign-currency borrowers, pay transparency, the reception of asylum seekers, and the…"
+    },
+    {
       "id": "https://hungarytoday.hu/?p=391446",
       "title": "Interactive Exhibition Brings Budapest’s Golden Age to Life",
       "link": "https://hungarytoday.hu/interactive-exhibition-brings-budapests-golden-age-to-life/",
@@ -120,6 +191,15 @@
       "topic": "News",
       "published": "2026-12-17T13:05:57+00:00",
       "summary": "Vörösmarty Square (formerly Gizella Square), with the headquarters of the Hungarian Commercial Bank of Pest (now Gerbeaud House) in the background, circa 1894 An interactive exhibition showcasing the development of Budapest during the Dual Monarchy era is on display at the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91064",
+      "title": "ABC Renews Jimmy Kimmel Live! Despite Budget Cuts",
+      "link": "https://www.hungarianconservative.com/articles/current/abc-keeps-jimmy-kimmel-on-air-through-may-2028/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-17T12:53:29+00:00",
+      "summary": "Disney-owned ABC has extended Jimmy Kimmel's late-night talk show until May 2028, keeping the host on the air for much of US President Donald Trump's second term. The post ABC Renews Jimmy Kimmel Live! Despite Budget Cuts appeared first on Hungarian Conservative ."
     },
     {
       "id": "https://dailynewshungary.com/?p=711794",
@@ -255,6 +335,24 @@
       "topic": "Newsletters",
       "published": "2026-12-17T05:01:32+00:00",
       "summary": "Before booking your next European getaway, it might be worth looking beyond the ticket price."
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/17/the-first-hacker-attack-against-a-hungarian-industrial-system-with-physical-consequences",
+      "title": "The first hacker attack against a Hungarian industrial system with physical consequences",
+      "link": "https://telex.hu/english/2026/12/17/the-first-hacker-attack-against-a-hungarian-industrial-system-with-physical-consequences",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/17/magyar-hungary-to-receive-eur10-billion-in-eu-funding-on-december-23",
+      "title": "Magyar: Hungary to receive €10 billion in EU funding on December 23",
+      "link": "https://telex.hu/english/2026/12/17/magyar-hungary-to-receive-eur10-billion-in-eu-funding-on-december-23",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://www.hungarianconservative.com/?p=91037",
@@ -2111,28 +2209,28 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
-      "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
-      "title": "Magyar says Orbán used intelligence agency for political purposes",
-      "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
+      "summary": "Speaking in Brussels, the Minister of Economy and Energy said that Hungary can purchase gas from many sources and that the switch would not affect the price of natural gas."
     },
     {
       "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
       "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
       "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
       "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "title": "Magyar says Orbán used intelligence agency for political purposes",
+      "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "source": "Telex English",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -2291,6 +2389,15 @@
       "summary": "Hungary has confirmed the detailed rules for its 2027 pension rise, including extra increases for people on the lowest payments: Continue reading: https://dailynewshungary.com/detailed-rules-2027-pension-rise/"
     },
     {
+      "id": "https://telex.hu/english/2026/12/03/tiborcz",
+      "title": "What is the reopened case linked to Viktor Orbán's son-in-law about?",
+      "link": "https://telex.hu/english/2026/12/03/tiborcz",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-03T00:00:00+00:00",
+      "summary": "For years, the son-in-law of former Hungarian Prime Minister Viktor Orbán kept winning public lighting contracts without any problems, thanks to the cooperation of Fidesz-led local governments. The..."
+    },
+    {
       "id": "https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business",
       "title": "Hungarian prosecutors reopen probe into former business of Orbán’s son-in-law",
       "link": "https://telex.hu/english/2026/12/03/hungarian-prosecutors-reopen-probe-into-orban-s-son-in-law-s-former-business",
@@ -2298,15 +2405,6 @@
       "topic": "News",
       "published": "2026-12-03T00:00:00+00:00",
       "summary": "New evidence has emerged in the criminal case involving István Tiborcz’s former company."
-    },
-    {
-      "id": "https://telex.hu/english/2026/12/03/tiborcz",
-      "title": "What is the reopened case linked to Viktor Orbán's son-in-law about?",
-      "link": "https://telex.hu/english/2026/12/03/tiborcz",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-03T00:00:00+00:00",
-      "summary": ""
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90168",
@@ -4513,105 +4611,6 @@
       "topic": "News",
       "published": "2026-11-14T00:00:00+00:00",
       "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "title": "Hungary to introduce women's rights reforms",
-      "link": "https://insighthungary.444.hu/2026/11/14/hungary-to-introduce-womens-rights-reforms",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
-      "title": "Send in your Questions for our Next Q&A!",
-      "link": "https://hungarianobserver.substack.com/p/send-in-your-questions-for-our-next-746",
-      "source": "Hungarian Observer (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-13T05:00:58+00:00",
-      "summary": "Paid subscribers can send their questions for our November Q&A below:"
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/13/friends-with-benefits-szijjarto-coordinated-with-kremlin-about-russian-intelligence-agencies-discrediting-tisza-party-politicians",
-      "title": "Friends with benefits: Szijjártó coordinated with Kremlin about Russian agencies discrediting...",
-      "link": "https://telex.hu/english/2026/11/13/friends-with-benefits-szijjarto-coordinated-with-kremlin-about-russian-intelligence-agencies-discrediting-tisza-party-politicians",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-13T00:00:00+00:00",
-      "summary": "In the lead-up to this year's Hungarian elections, documents detailing the efforts of the Russian intelligence agencies to keep Fidesz in power were delivered from Moscow to the former Hungarian FM..."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/13/magyar-says-he-and-zelensky-could-meet-soon-in-transcarpathia",
-      "title": "Magyar says he and Zelensky spoke about meeting soon in Transcarpathia",
-      "link": "https://telex.hu/english/2026/11/13/magyar-says-he-and-zelensky-could-meet-soon-in-transcarpathia",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-13T00:00:00+00:00",
-      "summary": "The Hungarian Prime Minister gave a telephone interview to the public radio about the meetings he has had so far in Dublin at the EPC and EU summits, and also reflected on this week's events in..."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/13/arte-europe-s-youthquake-disillusioned-with-politics",
-      "title": "Arte: Europe's youthquake – disillusioned with politics?",
-      "link": "https://telex.hu/english/2026/11/13/arte-europe-s-youthquake-disillusioned-with-politics",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-13T00:00:00+00:00",
-      "summary": "The grievances range from education to housing to jobs, but have one common theme: aspirations for a better future."
-    },
-    {
-      "id": "https://howtohungary.com/?p=2108",
-      "title": "No Law Says Winter Tires in Hungary. Your Insurer Might.",
-      "link": "https://howtohungary.com/2026/11/12/winter-tires-hungary/",
-      "source": "How To Hungary",
-      "topic": "Expat life",
-      "published": "2026-11-12T11:55:52+00:00",
-      "summary": "Checked November 2026. Rules, dates and fines checked for the 2026/27 winter season. Every November, Andrew drives to Porsche Buda and comes home with a set of summer tires that move in with us until spring. I have opinions about this. Here is the short answer to the question…"
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/12/hungary-to-ratify-instanbul-convention-magyar-announces",
-      "title": "Hungary to ratify Istanbul Convention, Magyar announces",
-      "link": "https://telex.hu/english/2026/11/12/hungary-to-ratify-instanbul-convention-magyar-announces",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-12T00:00:00+00:00",
-      "summary": "The move is initiated by the Tisza Party and is part of a comprehensive package of measures aimed at curbing all forms of violence against women and ensuring the dignity of Hungarian women, the PM..."
-    },
-    {
-      "id": "https://english.atlatszo.hu/?p=37273",
-      "title": "Former Hungarian military intelligence chief listed as communist-era secret service informant",
-      "link": "https://english.atlatszo.hu/2026/11/11/former-hungarian-military-intelligence-chief-listed-as-communist-era-secret-service-informant/",
-      "source": "Átlátszó English",
-      "topic": "Investigative",
-      "published": "2026-11-11T12:44:42+00:00",
-      "summary": "János Béres, the former director-general of Hungary’s Military National Security Service and former ambassador to Lithuania, has confirmed to Átlátszó that he appears in the recently opened communist-era state security archives. Source"
-    },
-    {
-      "id": "https://english.atlatszo.hu/?p=37267",
-      "title": "Russia’s propaganda reaches both far-right and far-left groups in Hungary through conflicting narratives about 1956",
-      "link": "https://english.atlatszo.hu/2026/11/11/russias-propaganda-reaches-both-far-right-and-far-left-groups-in-hungary-through-conflicting-narratives-about-1956/",
-      "source": "Átlátszó English",
-      "topic": "Investigative",
-      "published": "2026-11-11T12:43:09+00:00",
-      "summary": "Russian propaganda seeks to cater to Hungarian patriotism over the 1956 Revolution, while Russian media outlets portray the historic event as a fascist uprising and a \"color revolution\". Source"
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/11/aron-orban-former-hungarian-pm-s-brother-arrested",
-      "title": "Áron Orbán, former Hungarian PM's brother arrested",
-      "link": "https://telex.hu/english/2026/11/11/aron-orban-former-hungarian-pm-s-brother-arrested",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-11T00:00:00+00:00",
-      "summary": "They are suspected of people smuggling carried out as part of a criminal conspiracy. The decision is not yet final."
-    },
-    {
-      "id": "https://hungarianobserver.substack.com/p/the-release-of-the-agent-files-and",
-      "title": "The Release of the Agent Files and the Drawback of Symbolic Spectacle Politics",
-      "link": "https://hungarianobserver.substack.com/p/the-release-of-the-agent-files-and",
-      "source": "Hungarian Observer (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-10T09:12:48+00:00",
-      "summary": "Spectacle and symbolism have been a key part of Tisza’s success. But prioritising them too much can also backfire, as last week’s events demonstrate. - writes Ábel Bede"
     }
   ]
 }
