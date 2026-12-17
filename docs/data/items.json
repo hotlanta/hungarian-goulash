@@ -1,77 +1,81 @@
 {
-  "updated": "2026-12-17T06:05:57.468152+00:00",
+  "updated": "2026-12-17T13:25:52.283889+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 39,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 16,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 10,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "last_success": "2026-12-17T13:25:52.283889+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +112,132 @@
     }
   ],
   "items": [
+    {
+      "id": "https://hungarytoday.hu/?p=391446",
+      "title": "Interactive Exhibition Brings Budapest’s Golden Age to Life",
+      "link": "https://hungarytoday.hu/interactive-exhibition-brings-budapests-golden-age-to-life/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T13:05:57+00:00",
+      "summary": "Vörösmarty Square (formerly Gizella Square), with the headquarters of the Hungarian Commercial Bank of Pest (now Gerbeaud House) in the background, circa 1894 An interactive exhibition showcasing the development of Budapest during the Dual Monarchy era is on display at the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711794",
+      "title": "European Commission launches more proceedings against Hungary",
+      "link": "https://dailynewshungary.com/european-commission-proceedings-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T12:34:00+00:00",
+      "summary": "The European Commission has opened three new infringement proceedings against Hungary. Continue reading: https://dailynewshungary.com/european-commission-proceedings-hungary/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391433",
+      "title": "FIDESZ Accuses TISZA Government of Surrendering Sovereignty to Brussels",
+      "link": "https://hungarytoday.hu/fidesz-accuses-tisza-government-of-surrendering-sovereignty-to-brussels/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T12:04:29+00:00",
+      "summary": "Prime Minister Péter Magyar (center) The FIDESZ parliamentary group stated on Wednesday that the conclusion of the proceedings under Article 7 amounts to nothing less than Prime Minister Péter Magyar’s renunciation of Hungary’s sovereignty and the country’s surrender to the…"
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42604",
+      "title": "“They are a disaster coalition”",
+      "link": "https://www.budapesttimes.hu/hungary/they-are-a-disaster-coalition/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-17T12:02:59+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42608",
+      "title": "BMW Debrecen builds its 100,000th iX3",
+      "link": "https://www.budapesttimes.hu/corporate/bmw-debrecen-builds-its-100000th-ix3/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-17T12:02:56+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42613",
+      "title": "Tragic conditions in the hospitals",
+      "link": "https://www.budapesttimes.hu/hungary/tragic-conditions-in-the-hospitals/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-17T12:02:53+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.budapesttimes.hu/?p=42597",
+      "title": "Planner sought for Budapest’s historic metro",
+      "link": "https://www.budapesttimes.hu/hungary/planner-sought-for-budapests-historic-metro/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-17T11:52:35+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711798",
+      "title": "Hungary drops its veto on Ukraine’s EU accession talks, clearing way for final negotiation clusters",
+      "link": "https://dailynewshungary.com/hungary-drops-veto-ukraine-eu-accession-talks/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T11:14:00+00:00",
+      "summary": "Hungary has dropped its veto on the final stage of Ukraine’s and Moldova’s EU accession talks. What does this breakthrough mean, and what obstacles remain? Continue reading: https://dailynewshungary.com/hungary-drops-veto-ukraine-eu-accession-talks/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391401",
+      "title": "Christmas Shopping Boosts Retail Spending",
+      "link": "https://hungarytoday.hu/christmas-shopping-boosts-retail-spending/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T10:52:47+00:00",
+      "summary": "Adjusting for price changes, Hungarian households purchase 24 percent more goods in December than in an average month; this is expected to amount to an additional HUF 325 billion this year, according to GKI Economic Research in its latest analysis based on data from the Central…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91056",
+      "title": "US Senate Backs Bill to Keep Chinese Vehicles Out of American Market until 2042",
+      "link": "https://www.hungarianconservative.com/articles/current/us-senate-advances-long-term-restrictions-on-chinese-cars/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-17T10:04:02+00:00",
+      "summary": "The US Senate has unanimously approved legislation that could effectively keep Chinese vehicles out of the American market until at least 2042, citing national security concerns. The post US Senate Backs Bill to Keep Chinese Vehicles Out of American Market until 2042 appeared…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711795",
+      "title": "PM Magyar: Hungary set to receive EUR 10 billion in EU funding just before Christmas!",
+      "link": "https://dailynewshungary.com/magyar-hungary-eur-10-billion-christmas/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T09:54:00+00:00",
+      "summary": "A EUR 10 billion Christmas gift for Hungary? Péter Magyar has announced a major breakthrough in Brussels – and more EU funding could follow! Continue reading: https://dailynewshungary.com/magyar-hungary-eur-10-billion-christmas/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391381",
+      "title": "Chinese Automaker BYD Partners with ELTE to Foster Future Professionals",
+      "link": "https://hungarytoday.hu/chinese-automaker-byd-partners-with-elte-to-foster-future-professionals/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-17T09:00:29+00:00",
+      "summary": "Automotive company BYD and Eötvös Loránd University (ELTE) have signed a cooperation agreement, the Chinese EV giant announced in a statement on Wednesday. Signed on December 9, the agreement establishes a framework for long-term cooperation, with a particular focus on…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91050",
+      "title": "EU Welcomes Prospect of Christmas Ceasefire in Ukraine, Von der Leyen Says",
+      "link": "https://www.hungarianconservative.com/articles/current/eu-leaders-pledge-continued-ukraine-support-amid-ceasefire-prospects/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-17T08:36:41+00:00",
+      "summary": "European Commission President Ursula von der Leyen has welcomed reports of a possible Christmas ceasefire in Ukraine, saying it could mark the beginning of a lasting peace process. The post EU Welcomes Prospect of Christmas Ceasefire in Ukraine, Von der Leyen Says appeared first…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711787",
+      "title": "Property prices in Hungary level off, but renting is more expensive than ever",
+      "link": "https://dailynewshungary.com/property-prices-hungary-renting-expensive/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-17T08:34:00+00:00",
+      "summary": "Hungary’s property market is showing two contrasting trends. Continue reading: https://dailynewshungary.com/property-prices-hungary-renting-expensive/"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711781",
       "title": "‘He feared the mafia: Former Hungarian tax officer fled to New Zealand using fake identity after bribery conviction",
@@ -169,7 +299,7 @@
       "source": "Hungarian Conservative",
       "topic": "Analysis",
       "published": "2026-12-16T17:24:00+00:00",
-      "summary": "Eight years after initiating Article 7 proceedings against Hungary, the EP has called for their closure. In a bitter historical irony, all ten Fidesz MEPs voted against it despite years of demanding closure. Yet the EPP’s resolution supported by Péter Magyar’s Tisza also demands…"
+      "summary": "Eight years after initiating Article 7 proceedings against Hungary, the EP has called for their closure. Ironically, all ten Fidesz MEPs voted against it, despite years of demanding closure. The EPP resolution, backed by Péter Magyar’s Tisza, also calls for further reforms,…"
     },
     {
       "id": "https://dailynewshungary.com/?p=711759",
@@ -1981,15 +2111,6 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
-      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
       "title": "Magyar says Orbán used intelligence agency for political purposes",
       "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
@@ -2003,6 +2124,15 @@
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "title": "Hungary to launch ‘New Deal’ fund for infrastructure, energy and housing",
+      "link": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": ""
@@ -4482,15 +4612,6 @@
       "topic": "Newsletters",
       "published": "2026-11-10T09:12:48+00:00",
       "summary": "Spectacle and symbolism have been a key part of Tisza’s success. But prioritising them too much can also backfire, as last week’s events demonstrate. - writes Ábel Bede"
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/11/06/orban-says-he-rejected-recruitment-during-communist-era-former-hungarian-pm-claims-he-saw-informant-reports-from-him",
-      "title": "Orban says he rejected recruitment during communist era, former Hungarian PM claims he saw informant reports from him Former Hungarian PM Viktor Orbán claims Hungary’s communist-era secret services…",
-      "link": "https://insighthungary.444.hu/2026/11/06/orban-says-he-rejected-recruitment-during-communist-era-former-hungarian-pm-claims-he-saw-informant-reports-from-him",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-06T00:00:00+00:00",
-      "summary": ""
     }
   ]
 }
