@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-17T22:14:20.676895+00:00",
+  "updated": "2026-12-18T05:36:00.233898+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -66,7 +66,7 @@
     {
       "name": "Hungarian Observer (Substack)",
       "ok": false,
-      "count": 10,
+      "count": 8,
       "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-17T22:14:20.676895+00:00"
+      "last_success": "2026-12-18T05:36:00.233898+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,24 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711821",
+      "title": "Swedish PM accuses Hungary of holding Ukraine ‘hostage’ in multi-billion loan dispute",
+      "link": "https://dailynewshungary.com/swedish-pm-hungary-ukraine-hostage-loan/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-18T05:34:00+00:00",
+      "summary": "Sweden’s prime minister accuses Hungary of holding Ukraine hostage over a proposed €45 billion EU loan. The funding dispute remains unresolved. Continue reading: https://dailynewshungary.com/swedish-pm-hungary-ukraine-hostage-loan/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91099",
+      "title": "Socialist Councilman in Burbank Refuses to Take the Pledge of Allegiance",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/pledge-of-allegiance-socialist-councilman-burbank-refuses/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-17T21:01:59+00:00",
+      "summary": "A newly elected socialist councilman in Burbank, California sparked controversy after refusing to stand for the Pledge of Allegiance during his swearing-in ceremony. Nolan Southerland has defended his decision as an act of solidarity with marginalized Americans. The post…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711823",
       "title": "Hungary to receive an extra set of defence loan from the European Commission",
@@ -4593,24 +4611,6 @@
       "topic": "Expat life",
       "published": "2026-11-15T11:13:46+00:00",
       "summary": "Posted November 2026. This post uses October 2026 data from ingatlan.com and Duna House, and covers the end of Otthon Start on 31 October. This summer, one of Andrea Kamondy’s Budapest listings drew multiple offers and a bidding war. By October, Budapest prices had stalled.…"
-    },
-    {
-      "id": "https://howtohungary.com/?p=2113",
-      "title": "Two Passports, One Lobster: Canada Comes to Budapest",
-      "link": "https://howtohungary.com/2026/11/14/canadian-lobster-dinner-budapest-2026/",
-      "source": "How To Hungary",
-      "topic": "Expat life",
-      "published": "2026-11-14T09:30:39+00:00",
-      "summary": "Last Saturday, Andrew and I joined around 200 people at the InterContinental Budapest for the 32nd Canadian Lobster Dinner, the biggest night of the year for the Canadian Chamber of Commerce in Hungary. Whole lobsters came in from Nova Scotia. The room was a proper mix of…"
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "title": "More than €17 million of cash found buried in forests, hidden in warehouses and safes in case of...",
-      "link": "https://telex.hu/english/2026/11/14/more-than-eur17-million-in-cash-found-buried-in-forests-hidden-in-warehouses-and-safes-in-case-of-former-fidesz-era-minister",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-14T00:00:00+00:00",
-      "summary": "The KDNP-delegated MP and former minister of national development is suspected of accepting bribes while in office. He was arrested in late September."
     }
   ]
 }
