@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-18T12:59:04.481498+00:00",
+  "updated": "2026-12-18T22:09:47.805205+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 35,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-18T05:36:00.233898+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -67,7 +66,7 @@
     {
       "name": "Hungarian Observer (Substack)",
       "ok": false,
-      "count": 8,
+      "count": 7,
       "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-17T06:05:57.468152+00:00"
     },
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T12:59:04.481498+00:00"
+      "last_success": "2026-12-18T22:09:47.805205+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -113,6 +112,87 @@
   ],
   "items": [
     {
+      "id": "https://dailynewshungary.com/?p=711869",
+      "title": "Budapest secures EUR 109 million credit facility to ease financial pressure",
+      "link": "https://dailynewshungary.com/budapest-eur-109-million-financial-pressure/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-18T20:34:00+00:00",
+      "summary": "Budapest’s General Assembly has approved a HUF 40 billion overdraft facility for the beginning of 2027, as the capital prepares to implement a major cost-cutting package agreed with the Hungarian government. Budapest Assembly approves credit facility Under the decision, the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711863",
+      "title": "Budapest Grand Boulevard to receive a bigger renovation than previously planned: Here’s where the money will go",
+      "link": "https://dailynewshungary.com/budapest-grand-boulevard-bigger-renovation/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-18T19:14:00+00:00",
+      "summary": "Budapest’s Grand Boulevard will receive a major makeover, with almost EUR 27.3 million in EU funding now available for more improvements. Continue reading: https://dailynewshungary.com/budapest-grand-boulevard-bigger-renovation/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711850",
+      "title": "Hungary opens investigation into public spending to take former minister off the US sanction list",
+      "link": "https://dailynewshungary.com/hungary-investigate-public-funds-us-sanction/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-18T17:54:00+00:00",
+      "summary": "Hungarian police have launched an investigation into HUF 53 million in public funds reportedly spent on taking former cabinet minister Antal Rogán off the US sanctions list. Continue reading: https://dailynewshungary.com/hungary-investigate-public-funds-us-sanction/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711857",
+      "title": "Russia may finally let Western banks leave – Could Hungary’s OTP be next?",
+      "link": "https://dailynewshungary.com/russia-may-let-otp-leave/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-18T16:34:00+00:00",
+      "summary": "Could OTP finally leave Russia? The Kremlin appears to be softening restrictions on Western banks, but Hungary's largest lender faces a complicated decision. Continue reading: https://dailynewshungary.com/russia-may-let-otp-leave/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91181",
+      "title": "Fish Demand Surges in Hungary ahead of Christmas Holiday",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/fish-demand-surges-hungary-ahead-of-christmas-holiday/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-18T15:46:36+00:00",
+      "summary": "Hungary’s largest carp producer, Hortobágyi Halgazdaság, supplies retailers across the country ahead of the Christmas season, when fish sales traditionally exceed those of the rest of the year combined. However, drought and low water levels have complicated this year's…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391618",
+      "title": "FIDESZ Accuses TISZA Government of Abandoning National Interests Over Ukraine’s EU Bid",
+      "link": "https://hungarytoday.hu/fidesz-accuses-tisza-government-of-abandoning-national-interests-over-ukraines-eu-bid/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-18T14:30:36+00:00",
+      "summary": "FIDESZ accuses the TISZA government of abandoning Hungarian national interests in connection with Ukraine’s accession to the EU. Parliamentary group leader János Bóka stated in a Facebook video that Péter Magyar had “once again deceived” the Hungarian people on this matter.…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91157",
+      "title": "The Economist Crowns Hungary ‘Country of the Year’ for Ousting Orbán",
+      "link": "https://www.hungarianconservative.com/articles/current/the-economist-hungary-country-of-the-year/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-18T14:05:45+00:00",
+      "summary": "Voting for Viktor Orbán brought years of criticism from The Economist; voting against him has earned Hungary its 2026 Country of the Year award. What makes this change of heart particularly revealing is that essentially the same electorate, voting under the same electoral…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391593",
+      "title": "U.S. Contact Lens Manufacturer CooperVision to Close Production Site",
+      "link": "https://hungarytoday.hu/u-s-contact-lens-manufacturer-coopervision-to-close-production-site/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-18T14:03:13+00:00",
+      "summary": "Cooper Companies, the U.S.-based parent company of CooperVision—one of the world’s leading contact lens manufacturers—has decided to gradually relocate its operations in Hungary, according to the company’s latest report. In practice, this means that CooperVision, one of Gyál’s…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391577",
+      "title": "First-Time Homebuyers Make Up a Growing Share of the Market",
+      "link": "https://hungarytoday.hu/first-time-homebuyers-make-up-a-growing-share-of-the-market/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-18T13:01:36+00:00",
+      "summary": "The share of buyers purchasing their first home through the Duna House real estate network rose to 38% this year, up from 31% last year, thanks in part to the Otthon Start (‘Home Start’) housing loan program, according to transaction data released by the company on Thursday. The…"
+    },
+    {
       "id": "https://dailynewshungary.com/?p=711839",
       "title": "Wizz Air opens new base in Eastern European country",
       "link": "https://dailynewshungary.com/wizz-air-open-new-base-eastern-europe/",
@@ -122,6 +202,15 @@
       "summary": "Hungarian low-cost airline Wizz Air has opened a new base. Continue reading: https://dailynewshungary.com/wizz-air-open-new-base-eastern-europe/"
     },
     {
+      "id": "https://www.hungarianconservative.com/?p=91087",
+      "title": "Hungary’s Erratic Economic Turn Risks Delivering Orbánomics Without Its Upsides",
+      "link": "https://www.hungarianconservative.com/articles/politics/hungary-battery-industry-semcorp-orbanomics-investment-economy/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-18T12:21:54+00:00",
+      "summary": "Almost six months after suspending production at Semcorp’s $190 million factory in Debrecen, Hungarian authorities have annulled the unlawful decision over fundamentally flawed environmental tests. The affair raises a broader question about Péter Magyar’s economic policy: can…"
+    },
+    {
       "id": "https://hungarytoday.hu/?p=391557",
       "title": "Household Food Waste Falls by More Than a Third",
       "link": "https://hungarytoday.hu/household-food-waste-falls-by-more-than-a-third/",
@@ -129,6 +218,15 @@
       "topic": "News",
       "published": "2026-12-18T12:00:22+00:00",
       "summary": "Thanks to targeted public awareness efforts, the amount of preventable food waste in Hungary has fallen by 37.2 percent over the past decade. The relevant authority is reporting positive results but continues to urge people to be mindful of their everyday habits. Hungarians are…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91114",
+      "title": "POLITICO Reports Trump–Zelenskyy Tensions Rising Again",
+      "link": "https://www.hungarianconservative.com/articles/current/trump-zelenskyy-tensions-rising-again-politico/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-18T11:30:00+00:00",
+      "summary": "After months of trying to win over Donald Trump, President Volodymyr Zelenskyy of Ukraine appears to have abandoned his charm offensive. POLITICO reports that President Zelenskyy is now turning more to European allies for support, while also trying to turn public sentiment…"
     },
     {
       "id": "https://dailynewshungary.com/?p=711834",
@@ -210,6 +308,33 @@
       "topic": "News",
       "published": "2026-12-18T05:34:00+00:00",
       "summary": "Sweden’s prime minister accuses Hungary of holding Ukraine hostage over a proposed €45 billion EU loan. The funding dispute remains unresolved. Continue reading: https://dailynewshungary.com/swedish-pm-hungary-ukraine-hostage-loan/"
+    },
+    {
+      "id": "https://telex.hu/direkt36/2026/12/18/the-inside-story-of-how-orban-is-restructuring-fidesz-friendly-media-outlets",
+      "title": "The inside story of how Orbán is restructuring Fidesz-friendly media outlets",
+      "link": "https://telex.hu/direkt36/2026/12/18/the-inside-story-of-how-orban-is-restructuring-fidesz-friendly-media-outlets",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "title": "Arte: Influencers in politics – Time for more regulations?",
+      "link": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "title": "The Economist names Hungary \"Country of the Year\"",
+      "link": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "source": "Insight Hungary (444)",
+      "topic": "News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "https://www.hungarianconservative.com/?p=91099",
@@ -1724,18 +1849,18 @@
       "summary": "Hungary matches Germany and surpasses France, Italy and Spain in knowledge-intensive jobs, with Budapest third in Europe."
     },
     {
-      "id": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
-      "title": "Suspect in missing Hungarian Central Bank funds captured in Moscow",
-      "link": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-09T00:00:00+00:00",
-      "summary": ""
-    },
-    {
       "id": "https://telex.hu/english/2026/12/09/eurobarometer-perception-of-eu-measures-in-hungary-significantly-improved",
       "title": "Eurobarometer: Perception of EU measures in Hungary significantly improved",
       "link": "https://telex.hu/english/2026/12/09/eurobarometer-perception-of-eu-measures-in-hungary-significantly-improved",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": "According to the EU-wide opinion poll, 61 percent of Hungarians believe it is a good thing that Hungary is a member of the European Union. Fifty-six percent approve of the EU’s measures, while a..."
+    },
+    {
+      "id": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
+      "title": "Suspect in missing Hungarian Central Bank funds captured in Moscow",
+      "link": "https://telex.hu/english/2026/12/09/suspect-in-missing-hungarian-central-bank-funds-arrested-in-moscow",
       "source": "Telex English",
       "topic": "News",
       "published": "2026-12-09T00:00:00+00:00",
@@ -2318,6 +2443,15 @@
       "summary": "Left-wing calls for greater redistribution and economic protectionism threaten the very objective of Hungary’s economic regime change: restoring a healthy market economy. - writes Egon Zsiros."
     },
     {
+      "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "title": "Magyar says Orbán used intelligence agency for political purposes",
+      "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
+      "source": "Telex English",
+      "topic": "News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Dozens of serious irregularities and suspected criminal offenses were revealed by the report on how the Constitution Protection Office operated during Viktor Orbán's time in office, according to the..."
+    },
+    {
       "id": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
       "title": "Hungary may end Russian gas imports by November 2027, Kapitány says",
       "link": "https://telex.hu/english/2026/12/04/hungary-may-end-russian-gas-imports-by-november-2027-kapitany-says",
@@ -2325,15 +2459,6 @@
       "topic": "News",
       "published": "2026-12-04T00:00:00+00:00",
       "summary": "Speaking in Brussels, the Minister of Economy and Energy said that Hungary can purchase gas from many sources and that the switch would not affect the price of natural gas."
-    },
-    {
-      "id": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
-      "title": "Magyar says Orbán used intelligence agency for political purposes",
-      "link": "https://telex.hu/english/2026/12/04/magyar-says-orban-used-intelligence-agency-for-political-purposes",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": ""
     },
     {
       "id": "https://insighthungary.444.hu/2026/12/04/hungary-to-launch-new-deal-fund-for-infrastructure-energy-and-housing",
@@ -4485,132 +4610,6 @@
       "topic": "News",
       "published": "2026-11-20T20:34:00+00:00",
       "summary": "Lake Balaton isn't just a summer destination! Discover 13 restaurants and cafés that stay open throughout winter, from Siófok to Hévíz. Continue reading: https://dailynewshungary.com/lake-balaton-in-winter-restaurant-cafe/"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89302",
-      "title": "Islam to Become World’s Largest Religion by 2035 as Christian Europe Shrinks",
-      "link": "https://www.hungarianconservative.com/articles/current/islam-christianity-pew-research-population-europe/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-20T16:00:00+00:00",
-      "summary": "Islam is projected to overtake Christianity as the world’s largest religion by 2035, ending centuries of Christian demographic dominance, according to Pew. The shift will be especially dramatic in Europe, where the Christian population is forecast to fall by 181 million by 2070…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389502",
-      "title": "Budapest Castle District to Introduce Complete Airbnb Ban",
-      "link": "https://hungarytoday.hu/budapest-castle-district-to-introduce-complete-airbnb-ban/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-20T14:30:23+00:00",
-      "summary": "The council of Budapest’s District I has adopted new regulations on short-term rentals, introducing a complete ban in the historic Castle District from January 1, 2028, while imposing additional restrictions on such accommodation elsewhere in the district. The regulation…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389493",
-      "title": "UEFA Punishes Ferencváros Over Fans’ Behaviour at AC Milan Match",
-      "link": "https://hungarytoday.hu/uefa-punishes-ferencvaros-over-fans-behaviour-at-ac-milan-match/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-20T13:30:41+00:00",
-      "summary": "Ferencváros fans during the match against AC Milan on November 5 UEFA has fined Ferencváros €35,000 after the club’s supporters set off pyrotechnics during their Europa League clash with AC Milan in Milan two weeks ago. The 36-time Hungarian champions were sanctioned after fans…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389404",
-      "title": "Sikorski’s Visit to Budapest Unwittingly Exposes Alternative Explanations to the Fall of the Orbán Government",
-      "link": "https://hungarytoday.hu/sikorskis-visit-to-budapest-unwittingly-exposes-alternative-explanations-to-the-fall-of-the-orban-government/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-20T12:30:49+00:00",
-      "summary": "Radek Sikorski with her Hungarian counterpart in Budapest. A man accused of being involved in an ongoing constitutional coup d’état in his home country, and one who has been at the forefront of attacks against political leaders advocating for the sovereignty of European…"
-    },
-    {
-      "id": "https://hungaryinsider.substack.com/p/why-do-most-hungarians-support-tiszas",
-      "title": "Why do most Hungarians support Tisza’s policies if so few expect their lives to improve?",
-      "link": "https://hungaryinsider.substack.com/p/why-do-most-hungarians-support-tiszas",
-      "source": "Hungary Insider (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-20T10:11:23+00:00",
-      "summary": "A curious new poll has revealed an apparent contradiction in Hungarian public opinion: most people consider the Tisza government’s measures fair, yet only a small minority expect them to improve their household finances."
-    },
-    {
-      "id": "https://hungarianobserver.substack.com/p/one-party-state",
-      "title": "One-Party State?",
-      "link": "https://hungarianobserver.substack.com/p/one-party-state",
-      "source": "Hungarian Observer (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-20T05:01:33+00:00",
-      "summary": "Tisza is still incredibly popular – but will it last, and what will the consequences be? -asks Iván Merker."
-    },
-    {
-      "id": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
-      "title": "Hungarian authorities discover millions in hidden cash in corruption probe",
-      "link": "https://insighthungary.444.hu/2026/11/20/hungarian-authorities-discover-millions-in-hidden-cash-in-corruption-probe",
-      "source": "Insight Hungary (444)",
-      "topic": "News",
-      "published": "2026-11-20T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "https://vsquare.org/?p=31934",
-      "title": "Goulash: Russia Colluded with Orbán’s Regime; FSB Hackers Target Kremlin Critics",
-      "link": "https://vsquare.org/goulash-kremlin-collusion-with-orbans-regime-fsb-hackers-in-email-inboxes/",
-      "source": "VSquare",
-      "topic": "Investigative",
-      "published": "2026-11-19T17:47:21+00:00",
-      "summary": "Welcome back to Goulash, and greetings from New York, where the Committee to Protect Journalists invited me to a gala celebrating press freedom. We’ve got two spicy scoops in the pot this week: Hungary’s ex-foreign minister Péter Szijjártó’s diplomatic mail from Moscow and…"
-    },
-    {
-      "id": "https://howtohungary.com/?p=2127",
-      "title": "Budavár Advent Market Brings All of Europe Up the Hill",
-      "link": "https://howtohungary.com/2026/11/19/budavar-advent-market/",
-      "source": "How To Hungary",
-      "topic": "Expat life",
-      "published": "2026-11-19T16:32:45+00:00",
-      "summary": "Checked November 2026 against the official Budavári Advent programme for the 2026/27 season. The Budavár Advent Market opens on 27 November on Szentháromság Square, right beside Matthias Church, and runs until 3 January 2027. Expect wooden stalls of handmade gifts, mulled wine,…"
-    },
-    {
-      "id": "https://hungaryinsider.substack.com/p/lake-balaton-doesnt-close-in-winter",
-      "title": "Lake Balaton doesn’t close in winter: where to eat from November to March",
-      "link": "https://hungaryinsider.substack.com/p/lake-balaton-doesnt-close-in-winter",
-      "source": "Hungary Insider (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-19T16:02:11+00:00",
-      "summary": "Discover 13 Lake Balaton restaurants and cafés open in winter, with opening hours, local specialities and practical tips."
-    },
-    {
-      "id": "https://vsquare.org/?p=31927",
-      "title": "What an Election Can Change: Hungarians Trust Their Government, Slovaks Fear for Democracy",
-      "link": "https://vsquare.org/what-an-election-can-change-hungarians-trust-their-new-government-slovaks-fear-for-democracy/",
-      "source": "VSquare",
-      "topic": "Investigative",
-      "published": "2026-11-19T14:33:48+00:00",
-      "summary": "Katarína Klingová, a research lead at the Center for Democracy & Resilience at the GLOBSEC Policy Institute, spoke to VSquare about the 2026 report, which she co-authored. Artykuł What an Election Can Change: Hungarians Trust Their Government, Slovaks Fear for Democracy pochodzi…"
-    },
-    {
-      "id": "https://vsquare.org/?p=31914",
-      "title": "FSB Hackers Impersonated Hungary’s Ex-Foreign Minister to Target Kremlin Critics",
-      "link": "https://vsquare.org/fsb-hackers-impersonated-hungarys-ex-foreign-minister-to-target-kremlin-critics/",
-      "source": "VSquare",
-      "topic": "Investigative",
-      "published": "2026-11-19T01:30:21+00:00",
-      "summary": "Hackers working for Russian intelligence tried to steal data from a former deputy director of Hungary’s foreign intelligence service, former state secretaries, and from me. Putin’s hackers used similar tactics to break into Hungary’s foreign ministry under Péter Szijjártó.…"
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/19/viktor-orban-s-younger-brother-asked-ambassador-to-iraq-for-help-in-letter-signed-aron-orban-the-prime-minister-s-brother",
-      "title": "Viktor Orbán’s younger brother asked ambassador to Iraq for help in letter signed “Áron Orbán (the...",
-      "link": "https://telex.hu/english/2026/11/19/viktor-orban-s-younger-brother-asked-ambassador-to-iraq-for-help-in-letter-signed-aron-orban-the-prime-minister-s-brother",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "The former PM's office had previously said that influencing government decisions by citing personal or family connections was not possible during the national government's time in office."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/19/erasmus-rapporteur-i-didn-t-expect-peter-magyar-to-make-such-quick-progress",
-      "title": "Erasmus+ rapporteur: I didn’t expect Péter Magyar to make such quick progress",
-      "link": "https://telex.hu/english/2026/11/19/erasmus-rapporteur-i-didn-t-expect-peter-magyar-to-make-such-quick-progress",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "MEP Bogdan Andrzej Zdrojewski spoke to Hungarian journalists in Brussels about plans for the Erasmus+ program between 2028–2034, as well as the rejoining of the Hungarian universities which have..."
     }
   ]
 }
