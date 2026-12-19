@@ -1,80 +1,77 @@
 {
-  "updated": "2026-12-18T22:09:47.805205+00:00",
+  "updated": "2026-12-19T05:26:52.017734+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
-      "count": 16,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
-      "count": 7,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-17T06:05:57.468152+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-18T22:09:47.805205+00:00"
+      "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -155,6 +152,15 @@
       "topic": "Analysis",
       "published": "2026-12-18T15:46:36+00:00",
       "summary": "Hungary’s largest carp producer, Hortobágyi Halgazdaság, supplies retailers across the country ahead of the Christmas season, when fish sales traditionally exceed those of the rest of the year combined. However, drought and low water levels have complicated this year's…"
+    },
+    {
+      "id": "https://hungarianobserver.substack.com/p/hungarian-observer-christmas-special",
+      "title": "Hungarian Observer Christmas Special Offer",
+      "link": "https://hungarianobserver.substack.com/p/hungarian-observer-christmas-special",
+      "source": "Hungarian Observer (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-18T15:18:08+00:00",
+      "summary": "As the Hungarian Observer goes on a Christmas Break, we are offering a special subscription deal."
     },
     {
       "id": "https://hungarytoday.hu/?p=391618",
@@ -245,6 +251,15 @@
       "topic": "News",
       "published": "2026-12-18T11:00:38+00:00",
       "summary": "Just before the Christmas holidays, business is booming at the Hortobágy fish farm. As the company announced on Thursday, more fish is traditionally sold in December than in the rest of the year combined. Live and processed fish are currently being delivered to retailers on a…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/what-happens-when-you-actually-need",
+      "title": "What happens when you actually need a doctor in Hungary? Inside the two-tier system",
+      "link": "https://hungaryinsider.substack.com/p/what-happens-when-you-actually-need",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-18T10:00:36+00:00",
+      "summary": "From emergency rooms to private clinics, here is how the two sides of Hungarian healthcare work, and what each one costs you in time and money."
     },
     {
       "id": "https://www.hungarianconservative.com/?p=90928",
@@ -4592,24 +4607,6 @@
       "topic": "News",
       "published": "2026-11-21T05:34:00+00:00",
       "summary": "Could the residents of Debrecen run out of water next summer? Continue reading: https://dailynewshungary.com/debrecen-water-shortage-2027-factory-demand/"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42410",
-      "title": "Odder and curiouser: a tale of two translations",
-      "link": "https://www.budapesttimes.hu/books/odder-and-curiouser-a-tale-of-two-translations/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-21T04:35:19+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710120",
-      "title": "Lake Balaton in winter? Here are 13 restaurants and cafés that stay open",
-      "link": "https://dailynewshungary.com/lake-balaton-in-winter-restaurant-cafe/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-20T20:34:00+00:00",
-      "summary": "Lake Balaton isn't just a summer destination! Discover 13 restaurants and cafés that stay open throughout winter, from Siófok to Hévíz. Continue reading: https://dailynewshungary.com/lake-balaton-in-winter-restaurant-cafe/"
     }
   ]
 }
