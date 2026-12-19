@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-19T12:29:35.259835+00:00",
+  "updated": "2026-12-19T21:28:35.826472+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 29,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T12:29:35.259835+00:00"
+      "last_success": "2026-12-19T21:28:35.826472+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,42 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711891",
+      "title": "Hungary’s water crisis: Government aims to replenish a Lake Balaton’s worth of water in 2027",
+      "link": "https://dailynewshungary.com/ungary-water-shortage-lake-water-retention/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T19:47:00+00:00",
+      "summary": "Around 20 water retention projects could be launched in Hungary in 2027, with financial incentives also planned for farmers to help combat worsening drought. Continue reading: https://dailynewshungary.com/ungary-water-shortage-lake-water-retention/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711888",
+      "title": "Hungarian peacekeepers return home as two decades of service in Lebanon come to an end",
+      "link": "https://dailynewshungary.com/hungarian-peacekeepers-from-return-lebanon/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T17:45:44+00:00",
+      "summary": "After two decades of Hungarian involvement in the UN mission in Lebanon, the last contingent returned home to a welcome in Kecskemét just days before Christmas. Continue reading: https://dailynewshungary.com/hungarian-peacekeepers-from-return-lebanon/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711883",
+      "title": "Hungary and India strengthen ties amid growing trade and diplomatic cooperation",
+      "link": "https://dailynewshungary.com/hungary-and-india-strategic-partnership/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T15:27:29+00:00",
+      "summary": "Recent high-level diplomatic meetings and the signing of the EU–India free trade agreement could give further momentum to relations between the two countries. Continue reading: https://dailynewshungary.com/hungary-and-india-strategic-partnership/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711880",
+      "title": "Hungary issues warning over dangerous Christmas gifts ordered online",
+      "link": "https://dailynewshungary.com/christmas-warning-hungary-products-online/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T12:37:00+00:00",
+      "summary": "Nearly two-thirds of the parcels inspected by Hungarian customs officers failed checks, with safety risks uncovered in everything from children’s toys to Christmas lights. Continue reading: https://dailynewshungary.com/christmas-warning-hungary-products-online/"
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=91206",
       "title": "Germany Steps Up Efforts to Ban AfD as Party Makes Historic Debut in Bundesrat",
@@ -4574,42 +4611,6 @@
       "topic": "Newsletters",
       "published": "2026-11-21T16:02:59+00:00",
       "summary": "The European Commission has moved towards releasing billions in recovery funding, while new defence financing has received approval."
-    },
-    {
-      "id": "https://english.atlatszo.hu/?p=37291",
-      "title": "Independent media outlets were reportedly blacklisted by government advertising agencies",
-      "link": "https://english.atlatszo.hu/2026/11/21/independent-media-outlets-were-reportedly-blacklisted-by-government-advertising-agencies/",
-      "source": "Átlátszó English",
-      "topic": "Investigative",
-      "published": "2026-11-21T13:11:40+00:00",
-      "summary": "Findings by Hungary's media regulator comfirms our earlier investigation into HUF 109.6 billion in government advertising expenditure, which revealed that 76 percent of the money went to government-aligned media companies. Source"
-    },
-    {
-      "id": "https://english.atlatszo.hu/?p=37286",
-      "title": "Tax authority investigates foundation linked to former Fidesz politician Sándor Lezsák",
-      "link": "https://english.atlatszo.hu/2026/11/21/tax-authority-investigates-foundation-linked-to-former-fidesz-politician-sandor-lezsak/",
-      "source": "Átlátszó English",
-      "topic": "Investigative",
-      "published": "2026-11-21T13:02:01+00:00",
-      "summary": "Authorities are conducting two investigations of the foundation that, received billions in public funding for a leisure and cultural complex. Source"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89325",
-      "title": "US Streamer Sneako Under Fire for Whitewashing Taliban During ‘Propaganda’ Visit",
-      "link": "https://www.hungarianconservative.com/articles/current/sneako-whitewashing-taliban-afghanistan-womens-right-laura-loomer/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-21T12:31:37+00:00",
-      "summary": "American streamer Sneako has sparked outrage after travelling to Afghanistan and dismissing reports of women’s repression as Western ‘propaganda’. His praise for the regime, mockery of feminists and interviews with senior Taliban figures have prompted calls from US activists for…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710163",
-      "title": "Hungary–China education cooperation strengthens as Chinese university delegation visits Budapest",
-      "link": "https://dailynewshungary.com/hungary-china-education-cooperation-budapest/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-21T11:04:00+00:00",
-      "summary": "🇭🇺🇨🇳 Could closer university ties between Hungary and China open new doors for students and researchers? Discover the latest developments in Budapest! 🎓 Continue reading: https://dailynewshungary.com/hungary-china-education-cooperation-budapest/"
     }
   ]
 }
