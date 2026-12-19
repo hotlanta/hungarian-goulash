@@ -1,77 +1,80 @@
 {
-  "updated": "2026-12-19T05:26:52.017734+00:00",
+  "updated": "2026-12-19T12:29:35.259835+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 15,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 7,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-19T05:26:52.017734+00:00"
+      "last_success": "2026-12-19T12:29:35.259835+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +111,60 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=91206",
+      "title": "Germany Steps Up Efforts to Ban AfD as Party Makes Historic Debut in Bundesrat",
+      "link": "https://www.hungarianconservative.com/articles/current/germany-afd-ban-bundesrat-ulrich-siegmund/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-19T11:26:19+00:00",
+      "summary": "Having failed to prevent the AfD from entering government in Saxony-Anhalt, Germany’s political establishment is once again exploring the possibility of banning the party altogether. The Bundesrat backed the initiative on the very day the AfD made its debut in the chamber, while…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711875",
+      "title": "Workers allegedly forced to give back part of their wages at BYD’s Hungarian construction site",
+      "link": "https://dailynewshungary.com/byd-hungary-factory-workers-labour-abuse/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T11:02:02+00:00",
+      "summary": "BYD’s factory in Szeged has yet to begin production, but a fresh report raises serious questions about the treatment and pay of Chinese workers building the facility. Continue reading: https://dailynewshungary.com/byd-hungary-factory-workers-labour-abuse/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711872",
+      "title": "Revolut ordered to install ATMs in 104 Hungarian settlements",
+      "link": "https://dailynewshungary.com/revolut-install-atm-cash-hungarian-settlement/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T09:00:29+00:00",
+      "summary": "Revolut’s expansion in Hungary is moving beyond digital banking as the fintech giant takes on a new role in the country’s ATM network. Continue reading: https://dailynewshungary.com/revolut-install-atm-cash-hungarian-settlement/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391563",
+      "title": "Budapest Plans Major Overhaul and Extension of Historic M1 Metro Line",
+      "link": "https://hungarytoday.hu/after-london-budapest-continues-to-write-the-history-of-underground-transport/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-19T07:00:16+00:00",
+      "summary": "London and Budapest are linked by a special historical connection in the field of urban transport: the world’s first underground railway was built in the British capital, while continental Europe’s first underground railway opened in Budapest. More than 130 years later, the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711862",
+      "title": "Budapest announces Christmas and New Year transport changes: here’s what commuters, tourists and drivers need to know",
+      "link": "https://dailynewshungary.com/budapest-christmas-new-year-transport-changes/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-19T06:34:00+00:00",
+      "summary": "Budapest is preparing extra public transport for New Year’s Eve, but Christmas Eve services will finish earlier. What's more, drivers face a parking surprise between the holidays. Here's what you need to know: Continue reading:…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91195",
+      "title": "Trump Admin Deploys Special Visa Units to Europe to Curb Legal Immigration",
+      "link": "https://www.hungarianconservative.com/articles/current/trump-admin-legal-immigration-foreign-workers-visa-welfare/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-19T03:46:53+00:00",
+      "summary": "America’s crackdown on immigration is being pursued from offices in Rome, Paris and London, where Stephen Miller has established special units empowered to reject previously approved immigrant visa applications from around the world. Their task includes ensuring that immigrants…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711869",
       "title": "Budapest secures EUR 109 million credit facility to ease financial pressure",
@@ -4553,60 +4610,6 @@
       "topic": "News",
       "published": "2026-11-21T11:04:00+00:00",
       "summary": "🇭🇺🇨🇳 Could closer university ties between Hungary and China open new doors for students and researchers? Discover the latest developments in Budapest! 🎓 Continue reading: https://dailynewshungary.com/hungary-china-education-cooperation-budapest/"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=88515",
-      "title": "Only Until 16 September, Then Prison — A Former Drug Dealer’s Journey from Addiction to Prevention",
-      "link": "https://www.hungarianconservative.com/articles/interview/former-drug-dealer-addiction-prevention/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-21T09:00:00+00:00",
-      "summary": "‘The general perception is still that it’s “just a joint”…It makes you feel relaxed, laugh, and relieves stress—that’s true. But afterward, you’re completely out of it for three hours. Your thoughts go all over the place, and you end up talking complete nonsense. Many regular…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389454",
-      "title": "Best Christmas Rolls and Log Cake of 2026 Revealed",
-      "link": "https://hungarytoday.hu/best-christmas-rolls-and-log-cake-of-2026-revealed/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-21T07:00:21+00:00",
-      "summary": "The winners of the “Bejgli of the Year” contest have been announced: REÖK Artisan Pastry Shop in Szeged won the Walnut Bejgli of the Year award, Major Pastry Shop in Budapest won the Poppy Seed Bejgli of the Year award, and in the gourmet category, Dinasztia Pastry Shop in…"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42457",
-      "title": "Stereotypes out, curiosity in",
-      "link": "https://www.budapesttimes.hu/what-lies-beneath/stereotypes-out-curiosity-in/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-21T06:10:09+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42455",
-      "title": "Tisza dives into Balaton rescue and pre-Christmas bill blitz",
-      "link": "https://www.budapesttimes.hu/hungary/tisza-dives-into-balaton-rescue-and-pre-christmas-bill-blitz/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-21T06:04:33+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42453",
-      "title": "Brussels unlocks billions — but one stumble puts full payout at risk",
-      "link": "https://www.budapesttimes.hu/hungary/brussels-unlocks-billions-but-one-stumble-puts-full-payout-at-risk/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-21T06:02:46+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710161",
-      "title": "Debrecen could face water shortages in summer 2027 as factories increase demand",
-      "link": "https://dailynewshungary.com/debrecen-water-shortage-2027-factory-demand/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-21T05:34:00+00:00",
-      "summary": "Could the residents of Debrecen run out of water next summer? Continue reading: https://dailynewshungary.com/debrecen-water-shortage-2027-factory-demand/"
     }
   ]
 }
