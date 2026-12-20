@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-20T05:16:39.002703+00:00",
+  "updated": "2026-12-20T12:35:25.983984+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T05:16:39.002703+00:00"
+      "last_success": "2026-12-20T12:35:25.983984+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,51 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.budapesttimes.hu/?p=42621",
+      "title": "Budapest mathematicians build self-righting Platonic solids",
+      "link": "https://www.budapesttimes.hu/science/budapest-mathematicians-build-self-righting-platonic-solids/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-20T11:19:30+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711897",
+      "title": "Meeting halfway – Budapest emerges as an ideal meeting point for friends across Europe",
+      "link": "https://dailynewshungary.com/budapest-ideal-meeting-point-european-travel/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T10:34:00+00:00",
+      "summary": "Budapest offers surprisingly balanced travel times for friends living in different parts of Europe, while Munich and Prague are the most favourable meeting destinations for those travelling from the Hungarian capital. Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711894",
+      "title": "Man sentenced to three years in prison for knife attack on police officers in Hungary",
+      "link": "https://dailynewshungary.com/man-sentenced-prison-knife-threaten-police/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T08:47:06+00:00",
+      "summary": "A 41-year-old man has been sentenced to three years in prison after threatening to kill police officers and attacking them with a knife in eastern Hungary. Continue reading: https://dailynewshungary.com/man-sentenced-prison-knife-threaten-police/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391611",
+      "title": "Nativity Scene Exhibition Opens at Budapest’s St. Stephen’s Basilica",
+      "link": "https://hungarytoday.hu/nativity-scene-exhibition-opens-at-budapests-st-stephens-basilica/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-20T07:00:12+00:00",
+      "summary": "Nativity scene in front of St. Stephen’s Basilica The 33rd Nativity Scene Exhibition, which opened Thursday at St. Stephen’s Basilica in Budapest, features handcrafted works celebrating the Advent season. The Foundation for Hungarian Craftsmanship organized an open call for…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711711",
+      "title": "Self-driving test cars complete 60-hour breakthrough trial in Debrecen ahead of Budapest pilot",
+      "link": "https://dailynewshungary.com/self-driving-cars-debrecen-budapest-pilot/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T06:34:00+00:00",
+      "summary": "Two Hungarian-developed electric self-driving cars have completed a 60-hour road trial in Debrecen, and Budapest is next for a spring pilot. Continue reading: https://dailynewshungary.com/self-driving-cars-debrecen-budapest-pilot/"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711891",
       "title": "Hungary’s water crisis: Government aims to replenish a Lake Balaton’s worth of water in 2027",
@@ -4565,51 +4610,6 @@
       "topic": "News",
       "published": "2026-11-23T05:03:52+00:00",
       "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/23/magyar-expresses-solidarity-with-ukrainian-nation-s-unprecedented-struggle-for-survival",
-      "title": "Magyar expresses solidarity with Ukrainian nation's 'unprecedented struggle for survival'",
-      "link": "https://telex.hu/english/2026/11/23/magyar-expresses-solidarity-with-ukrainian-nation-s-unprecedented-struggle-for-survival",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-23T00:00:00+00:00",
-      "summary": "During his speech in Parliament, the Hungarian PM also announced that he would soon be visiting Transcarpathia himself, but did not specify whether he would be meeting with the Ukrainian president..."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42467",
-      "title": "A reservoir unused for 17 years is finally open — the government calls it historic",
-      "link": "https://www.budapesttimes.hu/hungary/a-reservoir-unused-for-17-years-is-finally-open-the-government-calls-it-historic/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-22T05:17:19+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89300",
-      "title": "Picking up the Pieces: Searching for a New Order on Hungary’s Right",
-      "link": "https://www.hungarianconservative.com/articles/politics/new-order-hungary-politics-right-election-fidesz-tisza/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-21T17:00:00+00:00",
-      "summary": "‘After Kötcse, the uncertainty surrounding the future of the Hungarian right is no longer primarily about leadership: Orbán has returned to active politics and is trying to preserve Fidesz’s central position. The deeper uncertainty concerns the structure beneath him, as Fidesz…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710174",
-      "title": "Read the latest Hungary Insider Weekly Briefing: EU funds, economic gains and Orbán’s controversial ties",
-      "link": "https://dailynewshungary.com/hungary-insider-weekly-eu-funds-orban-economy/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-21T16:35:00+00:00",
-      "summary": "What's really happening in Hungary this week? From billions in EU funding to fresh political revelations, economic shifts and diplomatic developments, our latest briefing connects the dots. 📰 Read the full roundup and stay informed! Continue reading:…"
-    },
-    {
-      "id": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-eu-funds-6f0",
-      "title": "Hungary Weekly Briefing: EU funds, economic gains and Orbán’s controversial ties – 21 November 2026",
-      "link": "https://hungaryinsider.substack.com/p/hungary-weekly-briefing-eu-funds-6f0",
-      "source": "Hungary Insider (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-21T16:02:59+00:00",
-      "summary": "The European Commission has moved towards releasing billions in recovery funding, while new defence financing has received approval."
     }
   ]
 }
