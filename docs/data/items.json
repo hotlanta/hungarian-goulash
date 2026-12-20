@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-20T12:35:25.983984+00:00",
+  "updated": "2026-12-20T21:45:20.211807+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -59,7 +59,7 @@
     {
       "name": "Hungary Insider (Substack)",
       "ok": false,
-      "count": 15,
+      "count": 14,
       "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T12:35:25.983984+00:00"
+      "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,51 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711912",
+      "title": "Hungarians divided over the expansion of the Paks nuclear power plant, new poll reveals",
+      "link": "https://dailynewshungary.com/hungary-divided-paks-ii-nuclear-power-poll/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T19:34:00+00:00",
+      "summary": "A new opinion poll has revealed deep divisions among Hungarians over the future of Paks II, particularly Russia's involvement in the nuclear power plant expansion. Continue reading: https://dailynewshungary.com/hungary-divided-paks-ii-nuclear-power-poll/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711904",
+      "title": "Péter Magyar meets Hungarian troops and EUFOR commander on Western Balkans visit",
+      "link": "https://dailynewshungary.com/pm-peter-magyar-visits-kosovo-peacekeepers/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T17:07:41+00:00",
+      "summary": "Prime Minister Péter Magyar discussed the security situation in Bosnia and Herzegovina with the commander of the EU's peacekeeping mission on Sunday. Earlier in the day, he visited nearly 400 Hungarian soldiers serving in Kosovo ahead of Christmas. Continue reading:…"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2254",
+      "title": "Double Taxation Could End for Americans in Hungary",
+      "link": "https://howtohungary.com/2026/12/20/double-taxation-americans-hungary/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-20T17:01:03+00:00",
+      "summary": "Double Taxation Could End for Americans in Hungary Checked 20 December 2026 against the Residence-Based Taxation for Americans Abroad Act as introduced on 16 December 2026. Last Wednesday was our HOW TO HUNGARY Christmas Social. That same day, Washington finally moved on…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711899",
+      "title": "Hundreds of new electric buses could hit Budapest’s streets in the coming years",
+      "link": "https://dailynewshungary.com/electric-buses-eu-funding-budapest/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-20T13:43:48+00:00",
+      "summary": "Budapest is gradually moving towards cleaner public transport, with hundreds of electric buses expected to join the city's fleet over the coming years. According to a recent analysis, more than one in five buses in the Hungarian capital could be electric by the end of the…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91217",
+      "title": "Groypers Heckle JD Vance at AmericaFest, Rally Behind John McEntee for 2028",
+      "link": "https://www.hungarianconservative.com/articles/current/groypers-americafest-tpusa-vance-mcentee-fuentes/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-20T12:44:51+00:00",
+      "summary": "US Vice President JD Vance faced chants of ‘Never Vance’ from supporters of Nick Fuentes at Turning Point USA’s annual AmericaFest conference, almost exactly a year after receiving Erika Kirk’s presidential endorsement. The protesters repeatedly chanted the name of former Trump…"
+    },
     {
       "id": "https://www.budapesttimes.hu/?p=42621",
       "title": "Budapest mathematicians build self-righting Platonic solids",
@@ -4565,51 +4610,6 @@
       "topic": "Analysis",
       "published": "2026-11-23T12:00:00+00:00",
       "summary": "‘In response to a 2022 parliamentary question from MEP Jean-Paul Garraud on the rise of anti-Christian hate crimes, the EU Commission stated that it had no plans for a specific strategy on “Christophobia” or to appoint a dedicated coordinator on the issue.’ The post Two…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89358",
-      "title": "Europe Misses the ‘Old US’ as COP31 Collapses over EU–Saudi Arabia Deadlock",
-      "link": "https://www.hungarianconservative.com/articles/current/cop31-summit-collapse-climate-change-eu-saudi-arabia/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-23T10:43:27+00:00",
-      "summary": "European diplomats were left missing the ‘old US’ after COP31 collapsed without a political declaration, as Brussels struggled to pressure Saudi Arabia and isolate the fossil-fuel bloc without Washington’s diplomatic weight. The summit ran nearly 50 hours overtime before…"
-    },
-    {
-      "id": "https://hungaryinsider.substack.com/p/hungarys-guest-worker-u-turn-what",
-      "title": "Hungary's guest-worker U-turn: What happens next?",
-      "link": "https://hungaryinsider.substack.com/p/hungarys-guest-worker-u-turn-what",
-      "source": "Hungary Insider (Substack)",
-      "topic": "Newsletters",
-      "published": "2026-11-23T09:02:15+00:00",
-      "summary": "Nearly six months after Hungary restricted guest-worker recruitment, employers and unions remain divided over what comes next."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42474",
-      "title": "Ice ice baby: a full week of frost, snow, and bitter winds ahead",
-      "link": "https://www.budapesttimes.hu/hungary/ice-ice-baby-a-full-week-of-frost-snow-and-bitter-winds-ahead/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-23T05:06:27+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42472",
-      "title": "EU clears €3bn in energy and development funds for December disbursement",
-      "link": "https://www.budapesttimes.hu/hungary/eu-clears-e3bn-in-energy-and-development-funds-for-december-disbursement/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-23T05:04:53+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42470",
-      "title": "Government launches 120bn-forint pothole repair programme",
-      "link": "https://www.budapesttimes.hu/hungary/government-launches-120bn-forint-pothole-repair-programme/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-23T05:03:52+00:00",
-      "summary": "You must be logged into the site to view this content."
     }
   ]
 }
