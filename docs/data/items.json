@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-20T21:45:20.211807+00:00",
+  "updated": "2026-12-21T05:53:19.097747+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 28,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-20T21:45:20.211807+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -59,7 +60,7 @@
     {
       "name": "Hungary Insider (Substack)",
       "ok": false,
-      "count": 14,
+      "count": 13,
       "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-19T05:26:52.017734+00:00"
     },
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "last_success": "2026-12-21T05:53:19.097747+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,24 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711914",
+      "title": "Hungary’s drying soil threatens homes in more than 1,500 towns and villages, including parts of Budapest",
+      "link": "https://dailynewshungary.com/hungary-drought-drying-soil-damages-homes/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-21T05:34:00+00:00",
+      "summary": "Years of drought and falling groundwater levels are increasingly damaging residential buildings across Hungary. Experts warn that more than 1,500 settlements and five districts of Budapest could be at risk, with older family homes particularly vulnerable. Continue reading:…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91230",
+      "title": "Spain’s Far-Left Ex-Deputy PM Calls for Beating Up Right-Wing Journalist",
+      "link": "https://www.hungarianconservative.com/articles/current/pablo-iglesias-spain-far-left-vito-quiles-attack-crowdfund/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-20T23:23:20+00:00",
+      "summary": "Spain’s former deputy prime minister Pablo Iglesias has proposed crowdfunding the legal fees and fines of anyone willing to beat up right-wing journalist Vito Quiles for asking questions. The co-founder of the far-left Podemos party argued that ‘when judges fail to act, it’s…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711912",
       "title": "Hungarians divided over the expansion of the Paks nuclear power plant, new poll reveals",
@@ -4592,24 +4611,6 @@
       "topic": "News",
       "published": "2026-11-23T12:34:00+00:00",
       "summary": "Péter Magyar plans to visit Transcarpathia, pledging support for ethnic Hungarians and Ukraine. Continue reading: https://dailynewshungary.com/pm-magyar-to-visit-ukraine-transcarpathia/"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389534",
-      "title": "16-Meter Christmas Tree Takes Its Place in Front of Parliament",
-      "link": "https://hungarytoday.hu/16-meter-christmas-tree-takes-its-place-in-front-of-parliament/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-23T12:30:01+00:00",
-      "summary": "Budapest’s Kossuth Square will once again be home to a special Christmas tree this year, as preparations for the festive season get underway. The towering fir will stand in front of Parliament from the first Sunday of Advent until Epiphany, serving as one of the capital’s main…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89356",
-      "title": "Two Standards of Religious Freedom? — Europe’s Blind Spot on Anti-Christian Hatred",
-      "link": "https://www.hungarianconservative.com/articles/current/religious-freedom-europe-anti-christian-hatred/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-23T12:00:00+00:00",
-      "summary": "‘In response to a 2022 parliamentary question from MEP Jean-Paul Garraud on the rise of anti-Christian hate crimes, the EU Commission stated that it had no plans for a specific strategy on “Christophobia” or to appoint a dedicated coordinator on the issue.’ The post Two…"
     }
   ]
 }
