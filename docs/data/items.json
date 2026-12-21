@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-21T05:53:19.097747+00:00",
+  "updated": "2026-12-21T15:44:47.968883+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 28,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-20T21:45:20.211807+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-21T05:53:19.097747+00:00"
+      "last_success": "2026-12-21T15:44:47.968883+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +111,96 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=711935",
+      "title": "December heat records broken in Hungary: Popular ski resort forced to close",
+      "link": "https://dailynewshungary.com/december-heat-records-ski-resort-closed/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-21T15:14:00+00:00",
+      "summary": "Hungary is breaking December heat records, but the spring-like weather has brought bad news for winter sports lovers. One popular ski resort has already closed! Continue reading: https://dailynewshungary.com/december-heat-records-ski-resort-closed/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391709",
+      "title": "Folk Traditions Go on Display Across Three Continents",
+      "link": "https://hungarytoday.hu/folk-traditions-go-on-display-across-three-continents/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-21T14:30:15+00:00",
+      "summary": "The Museum of Ethnography’s collection is being showcased across three continents this year. A photo exhibition titled “Winter Holiday Traditions in Hungary” opened in Cairo on Wednesday. Organized by the Liszt Institute – Hungarian Cultural Center in Cairo, it features 45…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91263",
+      "title": "Rubio Clears Way for Deporting Thousands of Somali Refugees",
+      "link": "https://www.hungarianconservative.com/articles/current/rubio-clears-way-deporting-somali-refugees/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "US Secretary of State Marco Rubio has approved the potential removal of over 4,000 Somali nationals who have entered the United States as refugees but failed to obtain permanent residency status after a year. The post Rubio Clears Way for Deporting Thousands of Somali Refugees…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711929",
+      "title": "Hungary’s 100-metre Christmas trees are back: Megyeri Bridge lights up for the holidays! – PHOTOS",
+      "link": "https://dailynewshungary.com/100-metre-christmas-trees-megyeri-bridge/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-21T13:54:00+00:00",
+      "summary": "Hungary’s tallest Christmas trees are back: but you won't find them in a forest. These spectacular festive lights have a rather unusual location! Continue reading: https://dailynewshungary.com/100-metre-christmas-trees-megyeri-bridge/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391697",
+      "title": "Dávid Betlehem Crowned World’s Best Open Water Swimmer",
+      "link": "https://hungarytoday.hu/david-betlehem-crowned-worlds-best-open-water-swimmer/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-21T13:30:14+00:00",
+      "summary": "Dávid Betlehem has been named the Male Open Water Swimmer of the Year. The decision by World Aquatics (WA), the international governing body for aquatic sports, also took fans’ votes into account, the Hungarian Swimming Federation announced on its Facebook page on Friday.…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711927",
+      "title": "Orbán’s secretive son-in-law named in Foreign Ministry emails about new TV channel",
+      "link": "https://dailynewshungary.com/orban-son-in-law-szokira-foreign-ministry/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-21T12:34:00+00:00",
+      "summary": "A 2021 email exchange has brought Viktor Orbán’s lesser-known son-in-law into the spotlight. What exactly did the Foreign Ministry have to do with it? Continue reading: https://dailynewshungary.com/orban-son-in-law-szokira-foreign-ministry/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391672",
+      "title": "Hungarian Researchers Create Geometric Shapes Once Thought Impossible to Build",
+      "link": "https://hungarytoday.hu/hungarian-researchers-create-geometric-shapes-once-thought-impossible-to-build/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-21T12:00:14+00:00",
+      "summary": "At the Budapest University of Technology and Economics (BME), Gábor Domokos, a BME professor, and his student, Gergő Almádi, used a methodology they developed themselves to create the world’s first monostable regular polyhedra: an octahedron and an icosahedron that, regardless…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711925",
+      "title": "Hungary marks 19 years in the Schengen Area: How border-free travel changed the country",
+      "link": "https://dailynewshungary.com/hungary-marks-19-years-in-schengen-area/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-21T11:14:00+00:00",
+      "summary": "Hungary joined the Schengen Area 19 years ago today, making travel across much of Europe easier and strengthening cross-border ties: Continue reading: https://dailynewshungary.com/hungary-marks-19-years-in-schengen-area/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91236",
+      "title": "Apple Removes Chart-Topping BBC Parody Song from iTunes",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/bbc-parody-song-removed-itunes/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-21T11:08:51+00:00",
+      "summary": "A parody song about the BBC’s licence fee that climbed to number one on iTunes’ UK chart has been abruptly removed by Apple without explanation. The track, which also mocks the broadcaster over historic sexual abuse scandals, has attracted millions of views online and sparked…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391677",
+      "title": "Wizz Air Earns Prestigious International Recognition",
+      "link": "https://hungarytoday.hu/wizz-air-earns-prestigious-international-recognition/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-21T10:30:22+00:00",
+      "summary": "Wizz Air has received an “A” rating in CDP’s 2026 Climate Assessment, marking the airline’s first entry into the organization’s highest category, “Leadership”. The airline has also won the World Finance Carbon Award 2026 in the European low-cost airline category, in recognition…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=711914",
       "title": "Hungary’s drying soil threatens homes in more than 1,500 towns and villages, including parts of Budapest",
@@ -4521,96 +4610,6 @@
       "topic": "Analysis",
       "published": "2026-11-23T15:45:00+00:00",
       "summary": "Nvidia shares surged as much as 33 per cent on Monday after the company unexpectedly reinstated Jensen Huang as CEO, reversing his resignation amid a Chinese espionage controversy. The move triggered a broader AI rally across Wall Street, with Trump welcoming Huang’s return and…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89403",
-      "title": "Police Raid Lawyer Who Filed Indictment Against Tusk in Latest ‘Fake Alert’ Incident",
-      "link": "https://www.hungarianconservative.com/articles/current/poland-tusk-police-raid-fake-alert-intimidation-pis/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-23T15:30:32+00:00",
-      "summary": "Police were sent to lawyer Artur Wdowczyk’s home shortly after midnight over a suicide threat involving an 11-year-old daughter he does not have, two weeks after he filed a criminal indictment against Donald Tusk. Wdowczyk denounced it as ‘intimidation’, fitting into a string of…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389570",
-      "title": "Hungarian Children’s Author Brings Her Popular Book Series to Shanghai",
-      "link": "https://hungarytoday.hu/hungarian-childrens-author-brings-her-popular-book-series-to-shanghai/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-23T15:20:19+00:00",
-      "summary": "The Hungarian Cultural Festival opened on Friday at Shanghai’s historic Park Hotel and ran until Sunday. The program featured storytelling sessions by Hungarian children’s author Erika Bartos, as well as an evening of traditional folk music and dance with performers from…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710238",
-      "title": "Hungarian university leads regional rankings of Central and Eastern European institutes’",
-      "link": "https://dailynewshungary.com/hungarian-university-leads-regional-ranking/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-23T15:14:00+00:00",
-      "summary": "A Hungarian university has been ranked the best higher education institution in Central and Eastern Europe in a new regional comparison published by the Times Higher Education. Continue reading: https://dailynewshungary.com/hungarian-university-leads-regional-ranking/"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389563",
-      "title": "First Snow of the Season May Be Just Days Away",
-      "link": "https://hungarytoday.hu/first-snow-of-the-season-may-be-just-days-away/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-23T14:33:53+00:00",
-      "summary": "Arctic air swept south into Central Europe on Monday, bringing a sharp drop in temperatures across the region. A new cyclone could bring the first significant snowfall to Hungary from Wednesday, though forecasters remain uncertain about its path and which parts of the country…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89398",
-      "title": "Italy’s Ruling Party Proposes Paint to Identify Violent Protesters",
-      "link": "https://www.hungarianconservative.com/articles/current/italy-ruling-party-indelible-paint-violent-protesters/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-23T14:00:00+00:00",
-      "summary": "Italy’s ruling Brothers of Italy party has proposed equipping police with non-toxic, indelible marking substances to identify demonstrators who attack officers or damage property. The post Italy’s Ruling Party Proposes Paint to Identify Violent Protesters appeared first on…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710216",
-      "title": "First widespread snowfall could arrive in Hungary this week: Here’s where to expect the most",
-      "link": "https://dailynewshungary.com/first-widespread-snowfall-hungary-winter/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-23T13:54:00+00:00",
-      "summary": "Hungary could see its first more widespread snowfall of the season this week. Continue reading: https://dailynewshungary.com/first-widespread-snowfall-hungary-winter/"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389556",
-      "title": "“Dramatically Bad Decision”: Government Ends Motorway Concession Deal",
-      "link": "https://hungarytoday.hu/dramatically-bad-decision-government-ends-motorway-concession-deal/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-23T13:30:25+00:00",
-      "summary": "The secretariat of former Prime Minister Viktor Orbán has sharply criticized the termination of Hungary’s motorway concession agreement, calling it a “dramatically bad decision.” They warned that it will set back infrastructure development and undermine efforts to improve…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89383",
-      "title": "Muslim Streamer Sneako Claims FBI Interrogation, Phone Seizure after Taliban Visit",
-      "link": "https://www.hungarianconservative.com/articles/culture_society/sneako-fbi-interrogation-phone-seizure-taliban-loomer/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-23T13:00:00+00:00",
-      "summary": "American streamer Sneako complained that he was interrogated for eight hours and had his phone and other electronic devices seized while returning from his controversial Afghanistan visit. The incident came days after activist Laura Loomer reported him to US authorities over his…"
-    },
-    {
-      "id": "https://howtohungary.com/?p=2135",
-      "title": "Balaton Waterfront Property Just Got a New First Bidder",
-      "link": "https://howtohungary.com/2026/11/23/balaton-waterfront-property/",
-      "source": "How To Hungary",
-      "topic": "Expat life",
-      "published": "2026-11-23T12:41:21+00:00",
-      "summary": "Checked 23 November 2026 against the bill text. Parliament has not voted, and the details may still change. I am writing this from our winehouse in the Balaton Highlands, with a cold north-westerly coming over the hills and the lake a grey line below the vineyards. The news fits…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710212",
-      "title": "Historic: Hungarian PM Magyar to visit Ukraine’s Transcarpathia region",
-      "link": "https://dailynewshungary.com/pm-magyar-to-visit-ukraine-transcarpathia/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-23T12:34:00+00:00",
-      "summary": "Péter Magyar plans to visit Transcarpathia, pledging support for ethnic Hungarians and Ukraine. Continue reading: https://dailynewshungary.com/pm-magyar-to-visit-ukraine-transcarpathia/"
     }
   ]
 }
