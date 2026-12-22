@@ -1,54 +1,53 @@
 {
-  "updated": "2026-12-22T00:47:11.409385+00:00",
+  "updated": "2026-12-22T14:19:21.041495+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": false,
-      "count": 28,
-      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
-      "last_success": "2026-12-21T15:44:47.968883+00:00"
+      "ok": true,
+      "count": 6,
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -75,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T00:47:11.409385+00:00"
+      "last_success": "2026-12-22T14:19:21.041495+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +111,96 @@
     }
   ],
   "items": [
+    {
+      "id": "https://hungarytoday.hu/?p=391814",
+      "title": "Constitutional Court Strikes Down Parts of Sports Officials’ Conflict-of-Interest Law",
+      "link": "https://hungarytoday.hu/constitutional-court-strikes-down-parts-of-sports-officials-conflict-of-interest-law/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-22T14:02:50+00:00",
+      "summary": "At its Monday session, the Constitutional Court ruled that certain provisions of the law amending the conflict-of-interest rules for sports organizations were unconstitutional, after President András Baka requested a preliminary review of the law from the court, MTI reported.…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711975",
+      "title": "Budapest is tightening its Airbnb rules: What property owners need to know before 2027",
+      "link": "https://dailynewshungary.com/budapest-tightens-airbnb-rules-2027/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T13:54:00+00:00",
+      "summary": "Budapest is tightening its Airbnb rules, with new restrictions coming in 2027 and a major ban planned for the Buda Castle area. What should property owners do next? Continue reading: https://dailynewshungary.com/budapest-tightens-airbnb-rules-2027/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391789",
+      "title": "Education Minister Violated Constitution and University Autonomy, Says Ombudsman",
+      "link": "https://hungarytoday.hu/education-minister-violated-constitution-and-university-autonomy-says-ombudsman/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-22T13:30:48+00:00",
+      "summary": "The Minister of Education and Children’s Affairs violated the autonomy of the Ludovika University of Public Service (NKE)—which is enshrined in the Constitution—by introducing a bill to discontinue teacher training without first securing the university’s approval, according to…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391800",
+      "title": "Pausing in the final days before the Lord’s arrival",
+      "link": "https://hungarytoday.hu/pausing-in-the-final-days-before-the-lords-arrival/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-22T12:45:38+00:00",
+      "summary": "Last Sunday of Advent in Debrecen From December 17th to 23rd, the Advent season—marked by specific, significant days—leads us toward the celebration of the birth of Jesus. Below, you will find a meditation by Örs Jákó Fehérváry, a Hungarian Benedictine monk and Rector of the…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711970",
+      "title": "Covid-19 and flu are spreading widely in Hungary: Hospitals report new outbreaks",
+      "link": "https://dailynewshungary.com/covid-19-flu-spreading-widely-outbreak/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T12:34:00+00:00",
+      "summary": "Covid-19 and flu are spreading across Hungary, with hospitals reporting new outbreaks. Here's how you can take care of yourself: Continue reading: https://dailynewshungary.com/covid-19-flu-spreading-widely-outbreak/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391767",
+      "title": "Hungarian Scientists Join Landmark Survey to Explore the Universe’s Secrets",
+      "link": "https://hungarytoday.hu/hungarian-scientists-join-landmark-survey-to-explore-the-universes-secrets/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-22T12:00:04+00:00",
+      "summary": "Over the next decade, Chile’s Vera C. Rubin Observatory will collect an unprecedented volume of astronomical data as part of the most comprehensive survey of the sky ever undertaken. Hungarian researchers will also play an active role in the international project, the HUN-REN…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711969",
+      "title": "Missing Hungarian cruise passenger may have travelled using someone else’s passport",
+      "link": "https://dailynewshungary.com/missing-hungarian-cruise-passport/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T11:14:00+00:00",
+      "summary": "The mystery surrounding a Hungarian man who disappeared during a Caribbean cruise stop has deepened. Continue reading: https://dailynewshungary.com/missing-hungarian-cruise-passport/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91299",
+      "title": "The Vatican’s Dangerous Accommodation with China",
+      "link": "https://www.hungarianconservative.com/articles/current/vatican-china-catholic-faith/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-22T10:31:11+00:00",
+      "summary": "‘The Vatican maintains that the Agreement advances ecclesial unity and ensures the bishops remain in communion with Rome. Yet has clearly done little to advance the cause of religious liberty or to enhance the Church’s independence from the state.’ The post The Vatican’s…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711966",
+      "title": "Do Hungarian police officers have migrant arrest quotas? Here’s what police headquarters says",
+      "link": "https://dailynewshungary.com/do-police-have-migrant-arrest-quotas/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T09:54:00+00:00",
+      "summary": "Are Hungarian police officers under pressure to arrest illegal migrants or meet enforcement targets? The police headquarters has responded to the allegations: Continue reading: https://dailynewshungary.com/do-police-have-migrant-arrest-quotas/"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2275",
+      "title": "Medicine Delivery in Hungary Won’t Help My Mother Yet",
+      "link": "https://howtohungary.com/2026/12/22/medicine-delivery-hungary/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-22T09:43:21+00:00",
+      "summary": "A courier can bring you painkillers from March, but my mother's prescription has to wait. What's changing at Hungarian pharmacies, and what you can do for a parent now. The post Medicine Delivery in Hungary Won’t Help My Mother Yet appeared first on How to Hungary ."
+    },
     {
       "id": "https://dailynewshungary.com/?p=711948",
       "title": "Are we no longer safe? Hungarian researchers show how hackers can spy on you through your car – Video",
@@ -4521,96 +4610,6 @@
       "topic": "News",
       "published": "2026-11-24T08:34:00+00:00",
       "summary": "Hungary’s Minister of Economy and Energy, István Kapitány, has argued that removing the government’s retail price margin cap could have benefits not only for the economy, but for the people, too. Continue reading:…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89429",
-      "title": "Hungarian Court Rejects Bail Bid, Extends Matolcsy’s Detention",
-      "link": "https://www.hungarianconservative.com/articles/current/hungary-extends-detention-former-central-bank-governor-matolcsy/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-24T08:19:16+00:00",
-      "summary": "A Budapest court has extended the detention of former National Bank of Hungary governor György Matolcsy by three months as part of an investigation into suspected large-scale financial fraud. The post Hungarian Court Rejects Bail Bid, Extends Matolcsy’s Detention appeared first…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710288",
-      "title": "Péter Magyar rejects EU budget proposal, compares negotiations to a ‘Marrakesh bazaar’",
-      "link": "https://dailynewshungary.com/magyar-eu-budget-proposal/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T07:14:00+00:00",
-      "summary": "Péter Magyar has rejected the EU's proposed seven-year budget, opposing compulsory Ukrainian funding and criticising the proposal in unusually blunt terms: Continue reading: https://dailynewshungary.com/magyar-eu-budget-proposal/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710285",
-      "title": "Direct Budapest-Japan flights on the horizon? Transport minister holds discussion with airlines",
-      "link": "https://dailynewshungary.com/direct-budapest-japan-flights-discussion/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T05:34:00+00:00",
-      "summary": "Could Budapest get a direct flight to Japan? Hungary has begun preliminary talks with the country's two largest airlines: Continue reading: https://dailynewshungary.com/direct-budapest-japan-flights-discussion/"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42479",
-      "title": "PM rejects Ukraine-EU budget link ahead of Brussels summit",
-      "link": "https://www.budapesttimes.hu/world/pm-rejects-ukraine-eu-budget-link-ahead-of-brussels-summit/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-24T05:05:36+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42477",
-      "title": "Ex-minister suspected of bribe-taking loses appeal to walk free",
-      "link": "https://www.budapesttimes.hu/hungary/ex-minister-suspected-of-bribe-taking-loses-appeal-to-walk-free/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-24T05:02:59+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42481",
-      "title": "Manufacturing weighs heavily on investment as energy-sector growth provides some relief",
-      "link": "https://www.budapesttimes.hu/economy/manufacturing-weighs-heavily-on-investment-as-energy-sector-growth-provides-some-relief/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-24T05:01:47+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
-      "title": "Magyar: From a logistical standpoint, Hungary will play a key role in rebuilding Ukraine",
-      "link": "https://telex.hu/english/2026/11/24/magyar-hungary-will-play-a-key-role-in-the-rebuilding-effort-in-ukraine",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "At their first official meeting, Hungarian PM Péter Magyar and Ukrainian President Volodymyr Zelensky both spoke of the importance of rebuilding the relationship between the two countries, and they..."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/24/zelensky-and-magyar-lay-wreaths-together-in-uzhhorod-magyar-says-it-is-a-historic-day",
-      "title": "Zelensky and Magyar lay wreaths in Uzhhorod, Magyar speaks of historic day",
-      "link": "https://telex.hu/english/2026/11/24/zelensky-and-magyar-lay-wreaths-together-in-uzhhorod-magyar-says-it-is-a-historic-day",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "The Ukrainian President said that today truly marks the beginning of a new chapter in the history of the two countries."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/24/current-eu-presidency-suggests-article-7-proceedings-against-hungary-may-soon-be-terminated",
-      "title": "Current EU presidency implies Article 7 procedure against Hungary may soon be terminated",
-      "link": "https://telex.hu/english/2026/11/24/current-eu-presidency-suggests-article-7-proceedings-against-hungary-may-soon-be-terminated",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "If the European Parliament finds that terminating the Article 7 procedure is justified and withdraws its 2018 proposal initiating it, the EU Council of Ministers will, of course, “take note” of this."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/24/magyar-on-eu-budget-i-do-not-consider-this-a-basis-for-negotiation-by-any-means",
-      "title": "Magyar on EU budget proposal: I do not consider this a basis for negotiation in any way",
-      "link": "https://telex.hu/english/2026/11/24/magyar-on-eu-budget-i-do-not-consider-this-a-basis-for-negotiation-by-any-means",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Speaking after the V4 summit in Bratislava, the Hungarian PM likened the proposal to \"a bazaar scene reminiscent of Cairo, Tunis, or Marrakesh”."
     }
   ]
 }
