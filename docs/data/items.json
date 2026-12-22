@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-22T14:19:21.041495+00:00",
+  "updated": "2026-12-22T23:17:06.235286+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-22T14:19:21.041495+00:00"
+      "last_success": "2026-12-22T23:17:06.235286+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +112,51 @@
   ],
   "items": [
     {
+      "id": "https://dailynewshungary.com/?p=712007",
+      "title": "Major setback for Hungarian-language media in Transcarpathia: leading weekly suspends publication",
+      "link": "https://dailynewshungary.com/hungarian-language-media-transcarpathia/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T20:34:00+00:00",
+      "summary": "Two major Hungarian-language publications in Transcarpathia are facing an uncertain future as financial difficulties force one to suspend publication and the other to go monthly: Continue reading: https://dailynewshungary.com/hungarian-language-media-transcarpathia/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712000",
+      "title": "New survey shows what the people of Hungary worry about the most",
+      "link": "https://dailynewshungary.com/new-survey-people-hungary-worry-about/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T19:04:00+00:00",
+      "summary": "Rising living costs remain the biggest concern for people across the European Union, but a new survey reveals significant differences between what the citizens of each member states worry about the most. But what is the most concerning part of life in Hungary? Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712001",
+      "title": "BREAKING: Budapest-Belgrade railway to reopen for passengers after 4.5-year break!",
+      "link": "https://dailynewshungary.com/budapest-belgrade-railway-reopen-date/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T17:34:00+00:00",
+      "summary": "Transport Minister Dávid Vitézy has just announced the exact date: Continue reading: https://dailynewshungary.com/budapest-belgrade-railway-reopen-date/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91345",
+      "title": "Elon Musk Gives Away $1.5 Billion in SpaceX Shares to ‘Trump Accounts’ for Children",
+      "link": "https://www.hungarianconservative.com/articles/current/elon-musk-spacex-shares-trump-accounts/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-22T16:45:00+00:00",
+      "summary": "Elon Musk has gifted ten million Class A SpaceX shares to Trump Account holders, worth $1.52 billion as of the price at market close on 21 December. Parents with children under 18 can claim their Trump Accounts through the official app. Only about 13 per cent, 9.2 million out of…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711994",
+      "title": "Hungary and France have yet to sign key deal: What could it mean for Paks II?",
+      "link": "https://dailynewshungary.com/hungary-france-did-not-sign-deal-paks-ii/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-22T16:34:00+00:00",
+      "summary": "A strategic deal between Hungary and France could bring more French companies into the Paks II project. So why has the agreement still not been signed? Continue reading: https://dailynewshungary.com/hungary-france-did-not-sign-deal-paks-ii/"
+    },
+    {
       "id": "https://hungarytoday.hu/?p=391814",
       "title": "Constitutional Court Strikes Down Parts of Sports Officials’ Conflict-of-Interest Law",
       "link": "https://hungarytoday.hu/constitutional-court-strikes-down-parts-of-sports-officials-conflict-of-interest-law/",
@@ -119,6 +164,15 @@
       "topic": "News",
       "published": "2026-12-22T14:02:50+00:00",
       "summary": "At its Monday session, the Constitutional Court ruled that certain provisions of the law amending the conflict-of-interest rules for sports organizations were unconstitutional, after President András Baka requested a preliminary review of the law from the court, MTI reported.…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91336",
+      "title": "German Diocese Breaks with Tradition: No Carol Singers for AfD’s Ulrich Siegmund",
+      "link": "https://www.hungarianconservative.com/articles/current/catholic-diocese-carol-singers-christmas-magdeburg-afd-siegmund/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-22T14:00:00+00:00",
+      "summary": "No Christmas carols or New Year’s blessings for Germany’s first AfD minister-president. The Catholic Diocese of Magdeburg has announced that it will discontinue the traditional Epiphany visit to Saxony-Anhalt’s State Chancellery, arguing that public appearances alongside Ulrich…"
     },
     {
       "id": "https://dailynewshungary.com/?p=711975",
@@ -137,6 +191,15 @@
       "topic": "News",
       "published": "2026-12-22T13:30:48+00:00",
       "summary": "The Minister of Education and Children’s Affairs violated the autonomy of the Ludovika University of Public Service (NKE)—which is enshrined in the Constitution—by introducing a bill to discontinue teacher training without first securing the university’s approval, according to…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91311",
+      "title": "Can Manchester United Be Saved from Relegation?",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/manchester-united-relegation-opinion/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-22T13:00:00+00:00",
+      "summary": "‘There is a statistical correlation between annual budget and the performance of professional football clubs. Yet Manchester United are fourth in terms of player wage expenditures in the league, and…are sitting in last place, 20th, after 16 games played…Only four out of 34 teams…"
     },
     {
       "id": "https://hungarytoday.hu/?p=391800",
@@ -4547,69 +4610,6 @@
       "topic": "News",
       "published": "2026-11-24T14:30:50+00:00",
       "summary": "Nobel laureate Ferenc Krausz, Managing Director of the Center for Molecular Fingerprinting (CMF), presented the center’s research findings at the University of Hong Kong. This pioneering research focuses on measuring health changes against an individual’s own previously…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389654",
-      "title": "Defense Forces’ Leopard Tanks on Their First International Exercise",
-      "link": "https://hungarytoday.hu/defense-forces-leopard-tanks-on-their-first-international-exercise/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T13:30:03+00:00",
-      "summary": "Thirty soldiers from the Hungarian Defense Forces’ 25th ‘Klapka György’ Armored Brigade are representing Hungary at Exercise GALLANT-CHEETAH 2026 in Poland, with four Leopard 2A7HU main battle tanks and one Wisent 2 armored support vehicle. During the exercise, the armed forces…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89443",
-      "title": "Europe’s First Return Hub Must Survive Litigation. Why Risk It on Rwanda?",
-      "link": "https://www.hungarianconservative.com/articles/politics/eu-return-hub-rwanda-litigation-congo-deportation/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-24T12:52:35+00:00",
-      "summary": "Europe’s emerging return hub system needs its first facility to survive both politically and legally if the model is to expand. That makes the choice of Rwanda particularly consequential: Kigali faces two international cases over eastern Congo, while NGOs are preparing legal…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389591",
-      "title": "“Mr. Prime Minister, You Cannot Just Say Anything You Please”",
-      "link": "https://hungarytoday.hu/mr-prime-minister-you-cannot-just-say-anything-you-please/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T10:00:31+00:00",
-      "summary": "Péter Magyar had no issues with reinforcing his narrative of alleged FIDESZ corruption with a mole-toy, hinting at recently dug up cash, even though investigators have unequivocally stated that the money found underground can in no way be tied to former Orbán-government…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710296",
-      "title": "Major Japanese business delegation visits Budapest for first time in nearly 20 years",
-      "link": "https://dailynewshungary.com/japanese-delegation-visit-budapest-20-years/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T09:54:00+00:00",
-      "summary": "Mitsubishi, Toyota, Hitachi and Kawasaki executives are among 35 Japanese business leaders visiting Budapest for the first time in nearly 20 years: Continue reading: https://dailynewshungary.com/japanese-delegation-visit-budapest-20-years/"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389592",
-      "title": "V4 Summit: United in Rejecting EU Budget, Divided Over Ukraine Aid",
-      "link": "https://hungarytoday.hu/v4-summit-united-in-rejecting-eu-budget-divided-over-ukraine-aid/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T09:05:23+00:00",
-      "summary": "L-R: Polish Prime Minister Donald Tusk, Austrian Chancellor Christian Stocker, Slovak Prime Minister Robert Fico, Czech Prime Minister Andrej Babiš, and Hungarian Prime Minister Péter Magyar at the expanded meeting of the V4 prime ministers at Bratislava Castle The prime…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389593",
-      "title": "Construction of Buda Tram Network Extension to Begin",
-      "link": "https://hungarytoday.hu/construction-of-buda-tram-network-extension-to-begin/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T09:04:34+00:00",
-      "summary": "Construction of the southern extension of the Buda tram network is set to begin, the Minister of Transport and Investment announced on Facebook on Monday. Dávid Vitézy wrote that the new tram line between Szent Gellért Square and Budafoki Road will be built at a cost of more…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710292",
-      "title": "Hungary’s economy minister predicts ending price margin cap could have positive effects for shoppers",
-      "link": "https://dailynewshungary.com/hungary-minister-price-margin-cap-shop-prices/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T08:34:00+00:00",
-      "summary": "Hungary’s Minister of Economy and Energy, István Kapitány, has argued that removing the government’s retail price margin cap could have benefits not only for the economy, but for the people, too. Continue reading:…"
     }
   ]
 }
