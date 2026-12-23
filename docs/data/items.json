@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-23T06:14:34.376315+00:00",
+  "updated": "2026-12-23T14:03:19.666756+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-23T06:14:34.376315+00:00"
+      "last_success": "2026-12-23T14:03:19.666756+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,87 @@
     }
   ],
   "items": [
+    {
+      "id": "https://hungarytoday.hu/?p=391869",
+      "title": "Christmas Alone, but Without Feeling Lonely",
+      "link": "https://hungarytoday.hu/christmas-alone-but-not-lonely/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-23T14:00:22+00:00",
+      "summary": "If you are planning to spend Christmas on your own, the advise published by the Hungarian Reformed Church may come handy. Read on what the experts say about celebrating the birth of Jesus Christ on your own. As Christmas approaches, feelings of loneliness—the absence of loved…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712024",
+      "title": "BREAKING: Christmas present from Brussels? Hungary receives EUR 9 billion from European Commission",
+      "link": "https://dailynewshungary.com/hungary-eur-9-billion-european-commission/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-23T13:14:00+00:00",
+      "summary": "The European Commission has approved a EUR 9.08 billion payment to Hungary from the European Union’s post-pandemic recovery fund. Continue reading: https://dailynewshungary.com/hungary-eur-9-billion-european-commission/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391838",
+      "title": "This Is How Much Hungarians Are Spending on Christmas This Year",
+      "link": "https://hungarytoday.hu/this-is-how-much-hungarians-are-spending-on-christmas-this-year/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-23T13:00:11+00:00",
+      "summary": "Over the past ten years, the amount Hungarians spend on Christmas gifts has increased by around one-third in nominal terms, reaching an expected average of HUF 50,000 (EUR 136) this year. Clothing remains the most popular gift choice, while shopping vouchers are becoming…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712021",
+      "title": "1,500-year-old houses unearthed beneath farmland in Serbia’s Vojvodina",
+      "link": "https://dailynewshungary.com/1500-year-houses-found-serbia-vojvodina/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-23T12:34:00+00:00",
+      "summary": "Archaeologists have uncovered the remains of approximately 1,500-year-old houses near Kucura, in Serbia’s Vojvodina region. Continue reading: https://dailynewshungary.com/1500-year-houses-found-serbia-vojvodina/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91364",
+      "title": "Virgin Mary Statues Beheaded in Brussels",
+      "link": "https://www.hungarianconservative.com/articles/current/virgin-mary-statues-beheaded-brussels/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-23T11:40:36+00:00",
+      "summary": "Multiple statues of the Virgin Mary and other Christian religious figures were vandalized in Brussels, Belgium, and the surrounding area this month, in the lead-up to Christmas. Two of the Mary statues were outright beheaded. The post Virgin Mary Statues Beheaded in Brussels…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712019",
+      "title": "Budapest expands its transport network: More than 100 surrounding municipalities to join a new regional system!",
+      "link": "https://dailynewshungary.com/budapest-expands-transport-network/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-23T11:14:00+00:00",
+      "summary": "Budapest's public transport authority is expanding beyond the capital from January. What will change for commuters? Continue reading: https://dailynewshungary.com/budapest-expands-transport-network/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391822",
+      "title": "Hungarian Newspaper in Ukraine Collapses After Magyar Government Withdraws Funding",
+      "link": "https://hungarytoday.hu/hungarian-newspaper-in-ukraine-collapses-after-magyar-government-withdraws-funding/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-23T11:00:45+00:00",
+      "summary": "When the TISZA government has announced that it will withdraw its veto against Ukraine’s EU accession in return for the improvement of the rights of Hungarians in Transcarpathia, many observers have pointed out that they were offered nothing but empty promises in return. To make…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712017",
+      "title": "BYD temporarily halts production at plant in Hungary: here’s why",
+      "link": "https://dailynewshungary.com/byd-halts-production-at-szeged-plant/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-23T09:54:00+00:00",
+      "summary": "BYD's Szeged factory is reportedly halting production temporarily. Workers have raised serious concerns: here's what happened. Continue reading: https://dailynewshungary.com/byd-halts-production-at-szeged-plant/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391828",
+      "title": "Pécs Zoo Welcomes Visitors with Special Animal Feeding Sessions During the Holidays",
+      "link": "https://hungarytoday.hu/pecs-zoo-welcomes-visitors-with-special-animal-feeding-sessions-during-the-holidays/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-23T09:02:59+00:00",
+      "summary": "Pécs Zoo is offering discounted admission tickets and special animal feeding sessions for visitors during the holiday season, the institution announced on its Facebook page. Until December 31, visitors purchasing a full-price adult or senior ticket in person at the ticket office…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=712010",
       "title": "Hungary loses 2 major sporting events due to EU sanctions against Russia: here’s what happened",
@@ -4529,87 +4610,6 @@
       "topic": "Analysis",
       "published": "2026-11-24T23:03:00+00:00",
       "summary": "Spanish media are reporting serious irregularities in overseas voting following the Sánchez government’s controversial Grandchildren Law, which expanded the electorate by 375,000 and deliberately made the process chaotic. Concerns over potential electoral fraud, including…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710544",
-      "title": "Magyar and Zelensky discuss energy, trade and EU membership as Hungary and Ukraine seek closer ties",
-      "link": "https://dailynewshungary.com/magyar-zelensky-energy-trade-eu-membership/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T20:34:00+00:00",
-      "summary": "Magyar and Zelensky discussed energy, trade and EU membership as Hungary and Ukraine seek to rebuild relations: Continue reading: https://dailynewshungary.com/magyar-zelensky-energy-trade-eu-membership/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710322",
-      "title": "Young Hungarian talent Martin Molnár to race in Formula 3 from 2027",
-      "link": "https://dailynewshungary.com/hungarian-martin-molnar-race-formula-3-2027/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T19:14:00+00:00",
-      "summary": "The Formula 3 team the Hungarian talent signed for has helped develop several drivers who went on to reach Formula 1, including Charles Leclerc, Oscar Piastri, Oliver Bearman and now world champion Andrea Kimi Antonelli. Continue reading:…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710193",
-      "title": "Best Online Casinos for Real Money in the USA 2026",
-      "link": "https://dailynewshungary.com/best-online-casinos-usa/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T18:39:56+00:00",
-      "summary": "Playing at real money online casinos means your wins are paid out as cash you can withdraw. Sites differ a lot on how much of a bonus you can actually keep and how long payouts take. We compare the best options for welcome offers, payout speed and game range, so you know what to…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710220",
-      "title": "New Online Casinos: Latest Casino Sites in the US",
-      "link": "https://dailynewshungary.com/new-online-casinos-usa/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-24T18:39:46+00:00",
-      "summary": "New online casinos draw attention for three reasons: bigger launch offers, the newest games and cashiers built for quicker payments. The headline bonus is rarely the full picture, though, because the terms behind it decide what it's really worth. Only a few states license…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89484",
-      "title": "Top Marxist Thinker Slavoj Žižek Admits Admiring Bukele, Wants Leftist Version",
-      "link": "https://www.hungarianconservative.com/articles/culture_society/slavoj-zizek-marxism-bukele-popularity-left-democracy/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-24T17:00:00+00:00",
-      "summary": "Slavoj Žižek says he ‘almost admires’ Nayib Bukele despite calling his methods brutal, because the Salvadoran president has spectacularly reduced crime and restored social order. The Marxist philosopher now wants the left to find its own Bukele—while Bukele rejected the label…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89444",
-      "title": "Costa Aims to Finalize EU’s Next Seven-Year Budget by Friday",
-      "link": "https://www.hungarianconservative.com/articles/current/eu-leaders-face-deadline-for-budget-and-ukraine-funding-deal/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-24T16:00:00+00:00",
-      "summary": "European Council President António Costa has called on EU leaders to reach an agreement on the bloc’s next seven-year budget and secure funding for Ukraine in 2027. The post Costa Aims to Finalize EU’s Next Seven-Year Budget by Friday appeared first on Hungarian Conservative ."
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389693",
-      "title": "Hungarian Teenage Racing Talent to Join Formula 3",
-      "link": "https://hungarytoday.hu/hungarian-teenage-racing-talent-to-join-formula-3/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T15:30:54+00:00",
-      "summary": "Martin Molnár has reached another milestone in his career: in 2027, he will continue competing in the FIA Formula 3 Championship, driving for PREMA Racing, one of the sport’s most successful junior teams based in Italy. With this step up, the Hungarian driver will become a…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389643",
-      "title": "Eger Advent to Bring 80 Festive Programs and Spectacular Christmas Lights",
-      "link": "https://hungarytoday.hu/eger-advent-to-bring-80-festive-programs-and-spectacular-christmas-lights/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-24T15:00:41+00:00",
-      "summary": "Eighty festive events, concerts, culinary experiences, and a revamped holiday light display await visitors in Eger’s historic downtown (northern Hungary) during the Advent season. Mayor Ákos Vágner said that Eger’s Christmas tree was brought at Dobó Square from Maklár. The…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89468",
-      "title": "EU Socialists Turn on Danish PM over Immigration, Leave Door Open to Expulsion",
-      "link": "https://www.hungarianconservative.com/articles/current/frederiksen-eu-socialists-democrats-sd-immigration-population-replacement-sanctions/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-24T14:47:43+00:00",
-      "summary": "Mette Frederiksen’s migration agenda is winning allies across Europe while her own political family moves against her. The S&D will formally debate her policies and has not ruled out disciplinary action after clashes over Pedro Sánchez, Ceuta and return hubs—an awkward…"
     }
   ]
 }
