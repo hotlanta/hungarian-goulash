@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-24T18:55:53.656153+00:00",
+  "updated": "2026-12-25T06:24:43.736334+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-24T18:55:53.656153+00:00"
+      "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +108,15 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=91401",
+      "title": "Beirut Christians Relight Christmas Tree Torched by Hezbollah Supporters",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/beirut-christmas-tree-hezbollah-lebanon/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-25T00:23:18+00:00",
+      "summary": "Beirut’s Christmas tree was relit in Martyrs’ Square on Christmas Eve, just a day after it was set ablaze on Wednesday amid increasingly violent anti-government protests by supporters of the Iranian-backed terrorist organization Hezbollah. The burning of one of the Lebanese…"
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=91393",
       "title": "This Is What We Are Celebrating Tonight",
@@ -4598,15 +4607,6 @@
       "topic": "News",
       "published": "2026-11-25T18:35:58+00:00",
       "summary": "Sixteen archaeological artefacts belonging to Peru’s cultural heritage have been voluntarily returned from Hungary. A ceremony at Budapest’s Museum of Ethnography celebrated the restitution and highlighted the strong cultural ties between the two countries: Continue reading:…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710603",
-      "title": "18+: Young woman dragged along by train after her backpack stuck between the doors",
-      "link": "https://dailynewshungary.com/young-woman-dragged-by-train-stuck-doors/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-25T17:54:00+00:00",
-      "summary": "A 21-year-old woman suffered life-threatening injuries and lost both her legs after her clothing and backpack became trapped in the doors of an InterCity train which dragged her along the platform for hundreds of metres. Continue reading:…"
     }
   ]
 }
