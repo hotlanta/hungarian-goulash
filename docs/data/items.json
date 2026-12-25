@@ -1,77 +1,81 @@
 {
-  "updated": "2026-12-25T06:24:43.736334+00:00",
+  "updated": "2026-12-25T18:49:34.658558+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 23,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 0,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 17,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": true,
-      "count": 4,
+      "ok": false,
+      "count": 7,
+      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-25T06:24:43.736334+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-25T06:24:43.736334+00:00"
+      "last_success": "2026-12-25T18:49:34.658558+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -108,6 +112,51 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=712058",
+      "title": "Hungary ends Golden Visa on 1 January 2027: what happens to holders?",
+      "link": "https://dailynewshungary.com/hungary-ends-golden-visa-holders/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-25T15:34:00+00:00",
+      "summary": "Hungary’s parliament voted on 22 December to abolish the Golden Visa scheme from 1 January 2027. Existing permits remain valid until they expire without renewal, while pending applications must beat the 31 December deadline. Continue reading:…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91249",
+      "title": "Living Folklore in Transylvania — A Conversation with Cathy Lamont, Founder of the Tisza Ensemble",
+      "link": "https://www.hungarianconservative.com/articles/diaspora/folklore-transylvania-us-cathy-lamont-tisza-ensemble/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-25T13:00:00+00:00",
+      "summary": "‘In 1982, a guest teacher, Dr. Csaba Pálffy, led one of the weekly dances. He taught the Széki couple dances, and I was hooked! I loved the challenging steps and style, the communication between the partners, and the soulful music that ranged from deep sadness to joy.’ The post…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=711957",
+      "title": "MOL gets green light to map geothermal heat under Budapest",
+      "link": "https://dailynewshungary.com/mol-geothermal-heat-budapest/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-25T09:34:00+00:00",
+      "summary": "Could Budapest heat homes from deep underground by 2030? Continue reading: https://dailynewshungary.com/mol-geothermal-heat-budapest/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=90941",
+      "title": "Were Christmas Markets Already Popular as Early as 700 Years Ago?",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/christmas-markets-advent-season-middle-ages/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-25T09:00:00+00:00",
+      "summary": "In the 21st century, markets are held worldwide during the Advent season. In recent years, about 2,500 Christmas markets have been held in Germany alone, and the Budapest Advent Bazilika regularly boasts the title of ‘Europe’s most beautiful Christmas market’. But how and when…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391721",
+      "title": "Traditional Hungarian Christmas Treats That Deserve a Comeback",
+      "link": "https://hungarytoday.hu/traditional-hungarian-christmas-treats-that-deserve-a-comeback/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-25T07:00:07+00:00",
+      "summary": "In most households today, the Christmas cookie platter mainly features bejgli, zserbo, Linzer cookies, and gingerbread. Fifty or sixty years ago, however, it included quite different items—cookies that required a lot of time, dexterity, or even lard from a pig slaughter. Today,…"
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=91401",
       "title": "Beirut Christians Relight Christmas Tree Torched by Hezbollah Supporters",
@@ -1099,19 +1148,19 @@
       "summary": ""
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
-      "title": "The Economist names Hungary \"Country of the Year\"",
-      "link": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
-      "source": "Insight Hungary (444)",
+      "id": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "title": "Arte: Influencers in politics – Time for more regulations?",
+      "link": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "source": "Telex English",
       "topic": "News",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
-      "title": "Arte: Influencers in politics – Time for more regulations?",
-      "link": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
-      "source": "Telex English",
+      "id": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "title": "The Economist names Hungary \"Country of the Year\"",
+      "link": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": ""
@@ -4562,51 +4611,6 @@
       "topic": "News",
       "published": "2026-11-26T00:00:00+00:00",
       "summary": "Importing grains from Ukraine to Hungary was banned by the Fidesz government in 2023. Meanwhile, livestock farmers, feed producers, and processors are struggling with a shortage of feed and raw..."
-    },
-    {
-      "id": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
-      "title": "Arte: Gender-based violence in the military – a systemic problem?",
-      "link": "https://telex.hu/english/2026/11/26/arte-gender-based-violence-military-service",
-      "source": "Telex English",
-      "topic": "News",
-      "published": "2026-11-26T00:00:00+00:00",
-      "summary": "Recent reports suggest that female and LGBTQ+ service personnel regularly face misogyny, harassment and sexual abuse."
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89616",
-      "title": "USAID Files Reveal Biden-Era Agency Listed Hungary Among Global Threats",
-      "link": "https://www.hungarianconservative.com/articles/current/usaid-files-orban-hungary-transnational-influencer-global-threat-gdi-poland/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-25T23:12:00+00:00",
-      "summary": "The USAID Files reveal how the Biden administration sought to influence politics in Central Europe, identifying Orbán’s Hungary as a ‘transnational influencer’ seen as a threat to democracy and a potential ‘prime candidate for a democratic opening’. Officials also discussed…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710619",
-      "title": "Daily cuteness: watch how Budapest Zoo’s Persian leopard cubs take their first steps",
-      "link": "https://dailynewshungary.com/budapest-zoo-persian-leopard-cubs/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-25T20:34:00+00:00",
-      "summary": "Two Persian leopard cubs at Budapest Zoo are beginning to explore their surroundings after opening their eyes and attempting their first steps at around three weeks old. Continue reading: https://dailynewshungary.com/budapest-zoo-persian-leopard-cubs/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710604",
-      "title": "Hungary could still reach EUR 1,000 minimum wage by 2028, despite missing another target",
-      "link": "https://dailynewshungary.com/hungary-eur-1000-minimum-wage-2028/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-25T19:14:00+00:00",
-      "summary": "Hungary may miss its 2027 minimum wage target, but the promised EUR 1,000 monthly minimum wage could still be within reach by 2028: Continue reading: https://dailynewshungary.com/hungary-eur-1000-minimum-wage-2028/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710611",
-      "title": "Peru and Hungary celebrate the voluntary restitution of 16 archaeological artifacts to Peru",
-      "link": "https://dailynewshungary.com/peru-hungary-archaeological-artifacts/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-25T18:35:58+00:00",
-      "summary": "Sixteen archaeological artefacts belonging to Peru’s cultural heritage have been voluntarily returned from Hungary. A ceremony at Budapest’s Museum of Ethnography celebrated the restitution and highlighted the strong cultural ties between the two countries: Continue reading:…"
     }
   ]
 }
