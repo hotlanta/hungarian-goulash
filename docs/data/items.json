@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-27T13:36:29.161254+00:00",
+  "updated": "2026-12-27T22:27:10.688134+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T13:36:29.161254+00:00"
+      "last_success": "2026-12-27T22:27:10.688134+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,15 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=91413",
+      "title": "Bukele Leads By ‘Dictator Margin’ in Latest Poll",
+      "link": "https://www.hungarianconservative.com/articles/current/bukele-leads-by-dictator-margin-in-latest-poll/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-27T19:03:07+00:00",
+      "summary": "President Nayib Bukele of El Salvador remains immensely popular among the people of his country, with his Nuevas Ideas party leading its closest rival by 78 percentage points in the latest Datapoll survey—the exact same margin he won re-election by in 2024. The post Bukele Leads…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=712066",
       "title": "BME researchers build Platonic solids that always right themselves",
@@ -4601,15 +4610,6 @@
       "topic": "News",
       "published": "2026-11-26T08:29:21+00:00",
       "summary": "The strengthening of the forint has contributed to lower prices for certain consumer goods, creating conditions for the removal of the retail margin cap, Mihály Varga, governor of the Hungarian National Bank (MNB), said in a Facebook post. Major retailers have welcomed the…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389847",
-      "title": "Farmers Warn Against Ukrainian Corn Imports as Market Concerns Mount",
-      "link": "https://hungarytoday.hu/farmers-warn-against-ukrainian-corn-imports-as-market-concerns-mount/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-26T08:09:46+00:00",
-      "summary": "On November 24, Péter Magyar announced at a press conference in Berehove (Beregszász) with Ukrainian President Volodymyr Zelenskyy that the agriculture ministers of the two countries would continue discussions on the temporary, limited import of Ukrainian corn. The government…"
     }
   ]
 }
