@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-27T05:58:36.302769+00:00",
+  "updated": "2026-12-27T13:36:29.161254+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T05:58:36.302769+00:00"
+      "last_success": "2026-12-27T13:36:29.161254+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +112,33 @@
   ],
   "items": [
     {
+      "id": "https://dailynewshungary.com/?p=712066",
+      "title": "BME researchers build Platonic solids that always right themselves",
+      "link": "https://dailynewshungary.com/bme-self-righting-platonic-solids/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-27T13:34:00+00:00",
+      "summary": "Researchers at BME and HUN-REN have built what they believe are the first working self-righting Platonic solids: a regular octahedron and a regular icosahedron that always tip back onto the same single face, using a dense core hidden inside a lightweight carbon-fibre frame.…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=89541",
+      "title": "You Don’t Have to Change Your Body; It Is Already Worthy — Hungary’s MFM-Projekt Celebrates 20 Years",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/hungary-mfm-projekt-20-years/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-27T09:00:00+00:00",
+      "summary": "‘I am convinced that this 27-year-old program isn’t only still relevant, but more important than ever...’ The post You Don’t Have to Change Your Body; It Is Already Worthy — Hungary’s MFM-Projekt Celebrates 20 Years appeared first on Hungarian Conservative ."
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391850",
+      "title": "Ring in 2027 with an All-Night Celebration at Fonó Music House",
+      "link": "https://hungarytoday.hu/ring-in-2027-with-an-all-night-celebration-at-fono-music-house/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-27T07:00:27+00:00",
+      "summary": "Magyar Banda and their guests will send off the year with an all-night celebration at Fonó Music House on December 31. During the final four days of 2026, the cultural center will host a series of music and dance events for audiences to enjoy. From virtuosos of Hungarian folk…"
+    },
+    {
       "id": "https://dailynewshungary.com/?p=712061",
       "title": "Brussels proposes spending caps for Hungary that match Budapest’s plan",
       "link": "https://dailynewshungary.com/eu-spending-caps-for-hungary-2029/",
@@ -127,7 +154,7 @@
       "source": "How To Hungary",
       "topic": "Expat life",
       "published": "2026-12-26T10:32:00+00:00",
-      "summary": "ungary will issue at most 10,000 of these permits in 2027, down from 35,000. If you already hold one, your extension comes out of the same pot. The post Hungary’s Work Permit Quota Is 10,000, Renewals Included appeared first on How to Hungary ."
+      "summary": "Hungary will issue at most 10,000 of these permits in 2027, down from 35,000. If you already hold one, your extension comes out of the same pot. The post Hungary’s Work Permit Quota Is 10,000, Renewals Included appeared first on How to Hungary ."
     },
     {
       "id": "https://www.hungarianconservative.com/?p=89875",
@@ -4583,33 +4610,6 @@
       "topic": "News",
       "published": "2026-11-26T08:09:46+00:00",
       "summary": "On November 24, Péter Magyar announced at a press conference in Berehove (Beregszász) with Ukrainian President Volodymyr Zelenskyy that the agriculture ministers of the two countries would continue discussions on the temporary, limited import of Ukrainian corn. The government…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710623",
-      "title": "250kg WWII bomb recovered from Lake Velence with help of an amphibious icebreaker",
-      "link": "https://dailynewshungary.com/250kg-wwii-bomb-recovered-lake-velence/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-26T07:14:00+00:00",
-      "summary": "A 250kg Second World War bomb has been recovered from Lake Velence after surfers spotted it underwater: Continue reading: https://dailynewshungary.com/250kg-wwii-bomb-recovered-lake-velence/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710625",
-      "title": "Budapest mayor proposes phasing out Airbnb rentals completely from the capital",
-      "link": "https://dailynewshungary.com/budapest-mayor-airbnb-out-from-the-capital/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-26T05:34:00+00:00",
-      "summary": "Budapest Mayor Gergely Karácsony has called for the complete phase-out of Airbnb-style short-term accommodation rentals. Continue reading: https://dailynewshungary.com/budapest-mayor-airbnb-out-from-the-capital/"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42495",
-      "title": "Lost in translation: Magyar visits Ukraine but brings no answers home",
-      "link": "https://www.budapesttimes.hu/hungary/lost-in-translation-magyar-visits-ukraine-but-brings-no-answers-home/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-26T04:35:01+00:00",
-      "summary": "You must be logged into the site to view this content."
     }
   ]
 }
