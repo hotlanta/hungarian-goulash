@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-27T22:27:10.688134+00:00",
+  "updated": "2026-12-28T06:55:01.725934+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-27T22:27:10.688134+00:00"
+      "last_success": "2026-12-28T06:55:01.725934+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,33 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=712070",
+      "title": "Anti-Hungarian graffiti defaces historic castle in Transylvania – Photos",
+      "link": "https://dailynewshungary.com/anti-hungarian-graffiti-transylvania-castle/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-28T06:44:00+00:00",
+      "summary": "Anti-Hungarian graffiti appeared on a historic castle in Transylvania over Christmas: Continue reading: https://dailynewshungary.com/anti-hungarian-graffiti-transylvania-castle/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91424",
+      "title": "Milei Offers to Help ‘Free Cuba’ as Trump Weighs American Military Intervention",
+      "link": "https://www.hungarianconservative.com/articles/current/cuba-military-intervention-milei-argentina-trump/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-28T02:57:48+00:00",
+      "summary": "Washington has a chance to ‘free Cuba’, US President Donald Trump told Fox News on Sunday, reiterating his concerns over the development of Cuban missiles and drones. In a statement published on X the same day, Argentine President Javier Milei offered to help Cubans regain their…"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2290",
+      "title": "Hungary in 2027: What’s Law and What’s Still a Wish",
+      "link": "https://howtohungary.com/2026/12/28/hungary-in-2027/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-28T01:53:28+00:00",
+      "summary": "Only 72% of Hungary's trains ran on time in November. That's one of the numbers I'll be checking a year from now, along with your payslip and the surgery lists. The post Hungary in 2027: What’s Law and What’s Still a Wish appeared first on How to Hungary ."
+    },
     {
       "id": "https://www.hungarianconservative.com/?p=91413",
       "title": "Bukele Leads By ‘Dictator Margin’ in Latest Poll",
@@ -4583,33 +4610,6 @@
       "topic": "Analysis",
       "published": "2026-11-26T12:32:16+00:00",
       "summary": "The United States’ GDP grew by 4.3 per cent in the third quarter of 2026—more than the market expectations of 3.4 per cent, and the most since Q4 2021. Gas prices have also been falling sharply for the last two months in the US. The post US GDP Grew by 4.3% Last Quarter, More…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89656",
-      "title": "Sweden’s Right Bloc Gets Another Shot as Far Left Sinks Coalition Talks Again",
-      "link": "https://www.hungarianconservative.com/articles/current/sweden-coalition-talks-kristersson-centre-party-far-left-snap-election/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-26T11:31:11+00:00",
-      "summary": "Sweden’s left-wing coalition talks have collapsed again, prompting the Centre Party to reconsider backing caretaker Prime Minister Ulf Kristersson. If unsuccessful, next Monday’s third prime-ministerial vote could bring Sweden closer to a snap election, with Kristersson’s…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710628",
-      "title": "Germany’s Merz warns Russia wants more than Ukraine as he defends support for Kyiv",
-      "link": "https://dailynewshungary.com/merz-russia-wants-more-than-ukraine/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-26T08:34:00+00:00",
-      "summary": "Germany’s Friedrich Merz says Russia wants more than Ukraine as he defends military aid to Kyiv and higher defence spending: Continue reading: https://dailynewshungary.com/merz-russia-wants-more-than-ukraine/"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389859",
-      "title": "Central Bank Chief Welcomes End of Food and Drugstore Price Restrictions",
-      "link": "https://hungarytoday.hu/central-bank-chief-welcomes-end-of-food-and-drugstore-price-restrictions/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-26T08:29:21+00:00",
-      "summary": "The strengthening of the forint has contributed to lower prices for certain consumer goods, creating conditions for the removal of the retail margin cap, Mihály Varga, governor of the Hungarian National Bank (MNB), said in a Facebook post. Major retailers have welcomed the…"
     }
   ]
 }
