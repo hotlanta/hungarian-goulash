@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-30T06:47:29.096775+00:00",
+  "updated": "2026-12-30T23:30:03.216712+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-30T06:47:29.096775+00:00"
+      "last_success": "2026-12-30T23:30:03.216712+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,96 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.hungarianconservative.com/?p=91516",
+      "title": "Hands Off Our Hemisphere: The Case for Trump’s Cuba Strike",
+      "link": "https://www.hungarianconservative.com/articles/current/western-hemisphere-trump-cuba-strike/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-30T21:34:01+00:00",
+      "summary": "‘Where does the legitimate defense of our own interests end and where does interventionism begin?’ The post Hands Off Our Hemisphere: The Case for Trump’s Cuba Strike appeared first on Hungarian Conservative ."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712197",
+      "title": "Nine-year-old Roma girl shot dead with shotgun in Hungary",
+      "link": "https://dailynewshungary.com/nine-year-old-roma-girl-murdered-in-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-30T21:00:41+00:00",
+      "summary": "A nine-year-old Roma girl was shot dead on Wednesday evening in the village of Zalaszentbalázs, in Zala county - here is what we know so far about the brutal murder. #crime #racism #roma #murder #sorrow #pétermagyar Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712193",
+      "title": "Mother, 47, dies in crowded Budapest A&E: a tragic symptom of a system on the edge of collapse?",
+      "link": "https://dailynewshungary.com/mother-dies-at-budapest-hospital-christmas/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-30T20:14:00+00:00",
+      "summary": "A mother of three (47) died in the emergency department of a Budapest hospital shortly before Christmas - a tragic symptom of a failing Hungarian healthcare system? #hungarianhealthcaresystem #healthcare #hospital #budapest #hungariangovernment Continue reading:…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712189",
+      "title": "Swiss trains will carry passengers in Hungary – roadmap shared by minister",
+      "link": "https://dailynewshungary.com/swiss-trains-to-arrive-in-hungary-vitezy/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-30T19:34:00+00:00",
+      "summary": "The 41 short and 52 long Swiss trains will replace 200-250 aging carriages and 75 old locomotives, Vitézy said. #dávidvitézy #train #railway #travel #tourism Continue reading: https://dailynewshungary.com/swiss-trains-to-arrive-in-hungary-vitezy/"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712184",
+      "title": "PM Péter Magyar fumes as pro-Fidesz reporters ‘trail him’ on Austrian ski holiday",
+      "link": "https://dailynewshungary.com/pm-peter-magyar-austria-ski-holiday-tv-crew/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-30T18:34:00+00:00",
+      "summary": "PM Péter Magyar has reacted with fury to reports that journalists from pro-Fidesz broadcaster HírTV are following him. #hírtv #journalism #pétermagyar #austria #skiing #skiholiday Continue reading: https://dailynewshungary.com/pm-peter-magyar-austria-ski-holiday-tv-crew/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=392033",
+      "title": "Dubai Investor Al Habtoor Praises Budapest and Announces New Plans",
+      "link": "https://hungarytoday.hu/dubai-investor-al-habtoor-praises-budapest-and-announces-new-plans/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-30T13:45:46+00:00",
+      "summary": "Billionaire Khalaf Ahmad Al Habtoor signaled the prospect of further investments in Hungary. In several interviews, the entrepreneur from the United Arab Emirates praised the safety and hospitality in Budapest, though he left concrete details open and expressed willingness for…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=392036",
+      "title": "Brussels May Have Held Secret Talks With TISZA Representatives Before the Elections",
+      "link": "https://hungarytoday.hu/brussels-may-have-held-secret-talks-with-tisza-representatives-before-the-elections/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-30T13:00:46+00:00",
+      "summary": "An article published by Euronews on December 22, citing a source close to TISZA, states that the Commission had been holding talks with representatives of the TISZA party—which was still in the opposition at the time—long before the elections in Hungary and the change in…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=392026",
+      "title": "Stricter Building Rules Could Halt Lake Balaton Construction for Up to Three Years",
+      "link": "https://hungarytoday.hu/stricter-building-rules-could-halt-lake-balaton-construction-for-up-to-three-years/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-30T12:00:54+00:00",
+      "summary": "“We have protected 620 hectares of Lake Balaton’s shoreline. We have taken the biggest step ever toward protecting the Lake Balaton shoreline from development. We listened to the strong demands of Lake Balaton residents, held public consultations, and took action,” wrote Ágnes…"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=392016",
+      "title": "Hungarian Athletes Win 11 Medals in Olympic Sports at 2026 World Championships",
+      "link": "https://hungarytoday.hu/hungarian-athletes-win-11-medals-in-olympic-sports-at-2026-world-championships/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-30T10:51:55+00:00",
+      "summary": "Blanka Guzi Hungarian athletes won 11 medals—4 gold, 3 silver, and 4 bronze—at this year’s world championships in events that will also be part of the program at the 2028 Olympics in Los Angeles. The vast majority of podium finishes were achieved in Hungary’s traditional sports…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91301",
+      "title": "More than Just Hype: The Anatomy of GTA VI’s Record-Breaking Success",
+      "link": "https://www.hungarianconservative.com/articles/tech/gta-vi-success-analysis-game-of-the-year-2026/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-30T09:00:00+00:00",
+      "summary": "GTA VI shattered records and claimed Game of the Year, but is it truly worthy of the hype? From Rockstar's unmatched brand trust to its expansive open world, seamless gameplay, and emotionally resonant storytelling, this is a breakdown of why this long-awaited sequel became a…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=712135",
       "title": "Why investors are suddenly more optimistic about Hungary – and can the country deliver?",
@@ -4520,96 +4610,6 @@
       "topic": "Newsletters",
       "published": "2026-11-28T02:57:54+00:00",
       "summary": "After years of confrontation under Orbán, Péter Magyar’s meeting with Volodymyr Zelensky marks a significant step toward normalizing Hungarian-Ukrainian relations."
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710746",
-      "title": "Hungary’s most expensive and cheapest streets revealed — with a 210-fold price gap",
-      "link": "https://dailynewshungary.com/hungary-most-expensive-cheapest-streets/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-27T20:34:00+00:00",
-      "summary": "There's a huge gap between Hungary's priciest and cheapest streets: Continue reading: https://dailynewshungary.com/hungary-most-expensive-cheapest-streets/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710744",
-      "title": "Hungary lifts entry ban on Ukrainian drone commander Robert “Magyar” Brovdi",
-      "link": "https://dailynewshungary.com/hungary-lifts-entry-ban-magyar-brovdi/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-27T19:14:00+00:00",
-      "summary": "Hungary has lifted the entry ban on Ukrainian drone commander Robert “Magyar” Brovdi, imposed in 2025 over attacks on the Druzhba pipeline. Continue reading: https://dailynewshungary.com/hungary-lifts-entry-ban-magyar-brovdi/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710738",
-      "title": "A country came together to save her: Young woman dies after being dragged by train at station",
-      "link": "https://dailynewshungary.com/young-woman-dies-after-train-accident/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-27T17:54:00+00:00",
-      "summary": "A young woman has died after being dragged by an InterCity train at Mezőkövesd station. The circumstances are still under investigation. Continue reading: https://dailynewshungary.com/young-woman-dies-after-train-accident/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710726",
-      "title": "Budapest shopping centre passage closed overnight? Corvin Plaza says corridor remains available via security intercom",
-      "link": "https://dailynewshungary.com/budapest-shopping-centre-passage-closed/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-27T16:34:00+00:00",
-      "summary": "Corvin Plaza says its passage and underground car park remain accessible overnight – but visitors must contact the shopping centre’s security team: Continue reading: https://dailynewshungary.com/budapest-shopping-centre-passage-closed/"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89780",
-      "title": "Horror Train Accident in Hungary Kills 18-Year-Old College Girl",
-      "link": "https://www.hungarianconservative.com/articles/culture_society/hungary-horror-train-accident-18-year-old-girl/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-27T16:30:00+00:00",
-      "summary": "An 18-year-old college girl got her bag's strap caught in the door of a departing train in Mezőkövesd, Hungary. She was dragged for hundreds of metres. Sadly, after three days in the intensive care unit, she passed away despite the doctors’ best efforts. The post Horror Train…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89776",
-      "title": "Eight-Year-Old Boy among Pro-Bukele Youth Executed by Haitian Gangs",
-      "link": "https://www.hungarianconservative.com/articles/current/haiti-gangs-execution-bukele-el-salvador-military-operation-amnesty/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-27T15:31:48+00:00",
-      "summary": "An eight-year-old boy has reportedly been beheaded by Haitian gang members amid a growing campaign of reprisals against civilians supporting Salvadoran President Nayib Bukele’s military offensive. As reports emerge of young Haitians being executed for possessing images of…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=390028",
-      "title": "Free Sledding Weekend Ahead of Ski Season Opening in Eplény",
-      "link": "https://hungarytoday.hu/free-sledding-weekend-ahead-of-ski-season-opening-in-epleny/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-27T14:50:02+00:00",
-      "summary": "A sledding run awaits visitors in Eplény on the lower section of the ski slope on Saturday and Sunday. Ahead of the ski season opening next week, visitors arriving with sleds can use this section of the slope for free, the managing director of Síaréna Vibe Park informed MTI.…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=390019",
-      "title": "EUFOR Contingent Tests Crowd-Control Skills Ahead of Bosnia Mission",
-      "link": "https://hungarytoday.hu/eufor-contingent-tests-crowd-control-skills-ahead-of-bosnia-mission/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-27T14:30:50+00:00",
-      "summary": "The final exercise for the 31st rotation of the Hungarian EUFOR Contingent is currently underway, with crowd control taking center stage on the second day. The opposing force put up a determined challenge, not only hurling verbal provocations but also throwing bottles and…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389985",
-      "title": "Culture Minister Orders Review of Controversial HUF 3 Billion Grant Allocation",
-      "link": "https://hungarytoday.hu/culture-minister-orders-review-of-controversial-huf-3-billion-grant-allocation/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-27T14:00:13+00:00",
-      "summary": "In the wake of the controversy surrounding the allocation of cultural grants, Zoltán Tarr, Minister of Social Relations and Culture, has ordered a review of the entire funding process before any payments are made. Although Tarr continued to defend the allocations as…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389987",
-      "title": "Major Cannery Faces Bankruptcy as Industrial Shutdowns Mount",
-      "link": "https://hungarytoday.hu/major-cannery-faces-bankruptcy-as-industrial-shutdowns-mount/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-27T13:30:25+00:00",
-      "summary": "Bankruptcy proceedings have been launched against a major food-processing plant in eastern Hungary, which employs around 350 people. The company is seeking to reach an agreement with its creditors during a payment moratorium, while suppliers are increasingly concerned about…"
     }
   ]
 }
