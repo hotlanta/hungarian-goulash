@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-29T20:09:53.973737+00:00",
+  "updated": "2026-12-30T06:47:29.096775+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -74,7 +74,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-29T20:09:53.973737+00:00"
+      "last_success": "2026-12-30T06:47:29.096775+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +111,33 @@
     }
   ],
   "items": [
+    {
+      "id": "https://dailynewshungary.com/?p=712135",
+      "title": "Why investors are suddenly more optimistic about Hungary – and can the country deliver?",
+      "link": "https://dailynewshungary.com/investors-optimistic-about-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-30T05:34:00+00:00",
+      "summary": "Hungary has become one of Central Europe's hottest investment destinations after a dramatic shift in market confidence. But investors have one major expectation: Continue reading: https://dailynewshungary.com/investors-optimistic-about-hungary/"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91498",
+      "title": "Spain’s Drone Exports to Cuba Soared Eightfold Under Sánchez Despite US Concerns",
+      "link": "https://www.hungarianconservative.com/articles/current/cuba-drone-export-spain-sanchez-trump/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-29T23:37:00+00:00",
+      "summary": "The value of Spain’s drone exports to Cuba rose eightfold during Socialist Prime Minister Pedro Sánchez’s final year in office, Spanish newspaper The Objective revealed on Tuesday. Nearly 93 per cent of the drones were shipped by sea in August, three months after US intelligence…"
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712144",
+      "title": "Fire destroys part of mother-and-child shelter in Hungary, residents evacuated",
+      "link": "https://dailynewshungary.com/fire-mother-and-child-shelter-hungary/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-29T20:34:00+00:00",
+      "summary": "Several people, including many children, had to escape a fire at a mother-and-child shelter. The building suffered extensive damage: Continue reading: https://dailynewshungary.com/fire-mother-and-child-shelter-hungary/"
+    },
     {
       "id": "https://dailynewshungary.com/?p=712139",
       "title": "Ministry shares number of Hungarians in Cuba, EU calls for restraint after US attack",
@@ -4583,33 +4610,6 @@
       "topic": "News",
       "published": "2026-11-27T13:30:25+00:00",
       "summary": "Bankruptcy proceedings have been launched against a major food-processing plant in eastern Hungary, which employs around 350 people. The company is seeking to reach an agreement with its creditors during a payment moratorium, while suppliers are increasingly concerned about…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89754",
-      "title": "Trump’s NATO 3.0 Delayed as Expected US Troop Cuts in Europe Shrink to 5,000",
-      "link": "https://www.hungarianconservative.com/articles/current/trump-nato-us-troops-europe-overhaul/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-27T13:30:00+00:00",
-      "summary": "The Trump administration has postponed the overhaul of America’s military presence in Europe, with NATO allies now expecting troop reductions of around 5,000 rather than the 25,000 initially feared. While Washington wants Europeans to assume primary responsibility for…"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89739",
-      "title": "Reform UK Wins Four out of Four Birmingham By-Elections Amidst Burnham–EU Talks",
-      "link": "https://www.hungarianconservative.com/articles/current/reform-uk-wins-birmingham-by-elections/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-27T12:30:00+00:00",
-      "summary": "Reform UK retained all four council seats contested in two Birmingham by-elections. The seats were vacated after four of their local councillors resigned due to a racism scandal. The results came as Prime Minister Andy Burnham is pursuing closer ties with the European Union. The…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389951",
-      "title": "Economic Confidence Falls to Seven-Month Low as Businesses Prepare Job Cuts",
-      "link": "https://hungarytoday.hu/economic-confidence-falls-to-seven-month-low-as-businesses-prepare-job-cuts/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-27T08:43:26+00:00",
-      "summary": "Economic sentiment has fallen to a seven-month low. Businesses’ willingness to hire has not been this low in 16 months, and the outlook for investment next year is also less favorable than it was a year ago. Based on GKI’s November survey, more than twice as many companies are…"
     }
   ]
 }
