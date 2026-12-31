@@ -1,53 +1,54 @@
 {
-  "updated": "2026-12-31T06:46:59.056013+00:00",
+  "updated": "2026-12-31T19:58:37.842870+00:00",
   "sources": [
     {
       "name": "Telex English",
-      "ok": true,
-      "count": 6,
+      "ok": false,
+      "count": 21,
+      "error": "Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://telex.hu/english\", waiting until \"networkidle\"\n",
       "last_success": "2026-12-31T06:46:59.056013+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
@@ -66,7 +67,7 @@
     {
       "name": "Hungarian Observer (Substack)",
       "ok": false,
-      "count": 7,
+      "count": 6,
       "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
       "last_success": "2026-12-26T22:01:19.523161+00:00"
     },
@@ -74,7 +75,7 @@
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2026-12-31T06:46:59.056013+00:00"
+      "last_success": "2026-12-31T19:58:37.842870+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -111,6 +112,60 @@
     }
   ],
   "items": [
+    {
+      "id": "https://www.budapesttimes.hu/?p=42651",
+      "title": "Neighbour feud ends in fatal shooting",
+      "link": "https://www.budapesttimes.hu/hungary/neighbour-feud-ends-in-fatal-shooting/",
+      "source": "Budapest Times",
+      "topic": "News",
+      "published": "2026-12-31T15:53:10+00:00",
+      "summary": "You must be logged into the site to view this content."
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91091",
+      "title": "Putin, Russification and Ukrainian Statehood — An Interview with Csilla Fedinec",
+      "link": "https://www.hungarianconservative.com/articles/interview/putin-russification-ukrainian-statehood-fedinec-csilla/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-31T13:00:00+00:00",
+      "summary": "‘On 31 May 1991, a declaration on the protection of minorities was signed, followed on 6 December by a fundamental treaty. Guarantees for minority rights and the recognition of Ukraine’s territorial integrity formed part of the same set of provisions. Consequently, the issue was…"
+    },
+    {
+      "id": "https://www.hungarianconservative.com/?p=91062",
+      "title": "The Return of Imperial Muscle Memory",
+      "link": "https://www.hungarianconservative.com/articles/culture_society/imperial-muscle-memory-colonialism-globalization/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2026-12-31T09:00:00+00:00",
+      "summary": "‘The unilateral projection of power, and the originality, will, independence, and cosmopolitanism of the elite, were and remain the determining factors for aspirational great powers or empires...Imperialism has returned, whether we like it or not.’ The post The Return of…"
+    },
+    {
+      "id": "https://howtohungary.com/?p=2309",
+      "title": "My Year in Hungary: 10 Million Views, 0 Calendars Sold",
+      "link": "https://howtohungary.com/2026/12/31/my-year-in-hungary/",
+      "source": "How To Hungary",
+      "topic": "Expat life",
+      "published": "2026-12-31T07:28:38+00:00",
+      "summary": "I made a 2027 calendar and only my family has one. The three best things I did this year, the one I'd undo, and why I had to give myself permission to use my own website. The post My Year in Hungary: 10 Million Views, 0 Calendars Sold appeared first on How to Hungary ."
+    },
+    {
+      "id": "https://dailynewshungary.com/?p=712202",
+      "title": "Can Trump’s movement bankroll Orbán’s overseas think-tanks and keep the ‘fight’ alive?",
+      "link": "https://dailynewshungary.com/orban-trump-cooperation-maga-movement/",
+      "source": "Daily News Hungary",
+      "topic": "News",
+      "published": "2026-12-31T07:14:00+00:00",
+      "summary": "How Trump's MAGA circles could throw a lifeline to Orbán's international think tanks #viktororbán #maga #trump Continue reading: https://dailynewshungary.com/orban-trump-cooperation-maga-movement/"
+    },
+    {
+      "id": "https://hungarytoday.hu/?p=391398",
+      "title": "Nostalgic Pictures Show How Hungarians Celebrated New Year’s Eve",
+      "link": "https://hungarytoday.hu/nostalgic-pictures-show-how-hungarians-celebrated-new-years-eve/",
+      "source": "Hungary Today",
+      "topic": "News",
+      "published": "2026-12-31T07:00:23+00:00",
+      "summary": "The way Hungarians celebrate New Year’s Eve has changed considerably over the decades, but bidding farewell to the old year and welcoming the new one has always been a special occasion. From wartime festivities and elegant gatherings in the 1930s and 1940s to the lively house…"
+    },
     {
       "id": "https://dailynewshungary.com/?p=712205",
       "title": "Brueghel, Lotto and an African season: Budapest’s major museum exhibitions for 2027",
@@ -1570,19 +1625,19 @@
       "summary": ""
     },
     {
-      "id": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
-      "title": "The Economist names Hungary \"Country of the Year\"",
-      "link": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
-      "source": "Insight Hungary (444)",
+      "id": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "title": "Arte: Influencers in politics – Time for more regulations?",
+      "link": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
+      "source": "Telex English",
       "topic": "News",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": ""
     },
     {
-      "id": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
-      "title": "Arte: Influencers in politics – Time for more regulations?",
-      "link": "https://telex.hu/english/2026/12/18/arte-weekly-france-spain-political-influencer-europe-law",
-      "source": "Telex English",
+      "id": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "title": "The Economist names Hungary \"Country of the Year\"",
+      "link": "https://insighthungary.444.hu/2026/12/18/the-economist-names-hungary-country-of-the-year",
+      "source": "Insight Hungary (444)",
       "topic": "News",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": ""
@@ -4556,60 +4611,6 @@
       "topic": "Investigative",
       "published": "2026-11-28T09:28:57+00:00",
       "summary": "Adrienn Laczó publicly resigned during Viktor Orbán’s time in power over concerns about the independence and integrity of the judiciary. The former criminal court judge spoke to Átlátszó about political interference in criminal investigations. Source"
-    },
-    {
-      "id": "https://www.hungarianconservative.com/?p=89736",
-      "title": "EU Climate Policy Report: Emissions Continue to Decline",
-      "link": "https://www.hungarianconservative.com/articles/green/eu-climate-policy-report-emission-decline/",
-      "source": "Hungarian Conservative",
-      "topic": "Analysis",
-      "published": "2026-11-28T09:00:00+00:00",
-      "summary": "‘The EU is demonstrably improving in decarbonization and is increasingly linking climate policy to energy security, industrial competitiveness, and strategic autonomy. At the same time, achieving the 2030 targets depends less on developing new plans and more on scaling up…"
-    },
-    {
-      "id": "https://hungarytoday.hu/?p=389937",
-      "title": "Advent Programs and Guided Tours Await Visitors at Veszprém Castle",
-      "link": "https://hungarytoday.hu/advent-programs-and-guided-tours-await-visitors-at-veszprem-castle/",
-      "source": "Hungary Today",
-      "topic": "News",
-      "published": "2026-11-28T07:00:06+00:00",
-      "summary": "Visitors can explore three sacred spaces at Veszprém Castle during guided tours held on Advent weekends, and museum games, exhibitions, and family programs also await those preparing for the holidays. Visitors can explore the archbishop’s private chapel—which is rarely open to…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710757",
-      "title": "Hungarian MÁV launches Advent Express trains for one-day Christmas market trips to European cities",
-      "link": "https://dailynewshungary.com/mav-advent-express-trains-christmas-markets/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-28T06:34:00+00:00",
-      "summary": "Fancy visiting a European Christmas market without booking a hotel? MÁV's Advent Express trains are returning, offering one-day trips from Hungary to festive destinations: Continue reading: https://dailynewshungary.com/mav-advent-express-trains-christmas-markets/"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42519",
-      "title": "Magyar draws red lines: no cuts, no new burdens, no deal",
-      "link": "https://www.budapesttimes.hu/world/magyar-draws-red-lines-no-cuts-no-new-burdens-no-deal/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-28T04:04:06+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42517",
-      "title": "Fewer babies and weddings as population decline continues",
-      "link": "https://www.budapesttimes.hu/health/fewer-babies-and-weddings-as-population-decline-continues/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-28T04:03:21+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42497",
-      "title": "The garden ghost who still occasionally haunts me",
-      "link": "https://www.budapesttimes.hu/people/the-garden-ghost-who-still-occasionally-haunts-me/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-28T04:02:06+00:00",
-      "summary": "You must be logged into the site to view this content."
     }
   ]
 }
