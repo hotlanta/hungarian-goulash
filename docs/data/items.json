@@ -1,80 +1,77 @@
 {
-  "updated": "2027-01-01T20:00:32.307661+00:00",
+  "updated": "2027-01-02T06:44:21.192930+00:00",
   "sources": [
     {
       "name": "Telex English",
       "ok": true,
       "count": 6,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Insight Hungary (444)",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Átlátszó English",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "VSquare",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Daily News Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Hungary Today",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Hungarian Conservative",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Budapest Times",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Decoding Hungarian Politics (Substack)",
-      "ok": false,
-      "count": 0,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-26T22:01:19.523161+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Hungary Insider (Substack)",
-      "ok": false,
-      "count": 17,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-26T22:01:19.523161+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "Hungarian Observer (Substack)",
-      "ok": false,
-      "count": 6,
-      "error": "feed HTTP 403; api HTTP 403; playwright Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://hungar",
-      "last_success": "2026-12-26T22:01:19.523161+00:00"
+      "ok": true,
+      "count": 4,
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "How To Hungary",
       "ok": true,
       "count": 4,
-      "last_success": "2027-01-01T20:00:32.307661+00:00"
+      "last_success": "2027-01-02T06:44:21.192930+00:00"
     },
     {
       "name": "We Love Budapest",
@@ -112,6 +109,15 @@
   ],
   "items": [
     {
+      "id": "https://www.hungarianconservative.com/?p=91521",
+      "title": "Trump Says ‘50-50, Maybe 70-30’ Chance US Killed Iran’s Supreme Leader",
+      "link": "https://www.hungarianconservative.com/articles/current/iran-supreme-leader-mojtaba-khamenei-dead-israel-strike/",
+      "source": "Hungarian Conservative",
+      "topic": "Analysis",
+      "published": "2027-01-02T01:07:20+00:00",
+      "summary": "US President Donald Trump said there was a ‘50-50, maybe 70-30’ chance that American forces had killed Iranian Supreme Leader Ayatollah Mojtaba Khamenei and Revolutionary Guard commander General Ahmad Vahidi, The New York Times reported early on Saturday, 2 January. If…"
+    },
+    {
       "id": "https://www.hungarianconservative.com/?p=91373",
       "title": "How Consequential Was 2026 for Europe, Really?",
       "link": "https://www.hungarianconservative.com/articles/politics/europe-establishment-2026-political-shift-remigration-right/",
@@ -137,6 +143,15 @@
       "topic": "News",
       "published": "2027-01-01T08:07:00+00:00",
       "summary": "Hungarians spent the last day of the year at the horse tracks, ice skating, and celebrating in town centers. Hot food, traditional drinks, and New Year’s Eve merchandise awaited revelers across the country. Despite the unusually warm weather, ice rinks were a popular form of…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/2027-could-be-a-turning-point-for",
+      "title": "2027 could be a turning point for Hungary: Five major changes that could reshape the country",
+      "link": "https://hungaryinsider.substack.com/p/2027-could-be-a-turning-point-for",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2027-01-01T06:31:34+00:00",
+      "summary": "A new constitution, billions in EU funding, shifting political alliances and major economic challenges: is Hungary heading for an entirely new era?"
     },
     {
       "id": "https://insighthungary.444.hu/2027/01/01/nine-year-old-roma-girl-murdered-in-south-western-hungary",
@@ -175,6 +190,15 @@
       "summary": "‘The unilateral projection of power, and the originality, will, independence, and cosmopolitanism of the elite, were and remain the determining factors for aspirational great powers or empires...Imperialism has returned, whether we like it or not.’ The post The Return of…"
     },
     {
+      "id": "https://hungarianpolitics.substack.com/p/five-things-that-will-shape-hungarian-politics-2027-soos-eszter-petronella-dull-szabolcs-analysis",
+      "title": "Five things that will shape Hungarian politics in 2027",
+      "link": "https://hungarianpolitics.substack.com/p/five-things-that-will-shape-hungarian-politics-2027-soos-eszter-petronella-dull-szabolcs-analysis",
+      "source": "Decoding Hungarian Politics (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-31T08:56:01+00:00",
+      "summary": "Tisza won this year, and his popularity has soared ever since. Fidesz is on the decline. Will this trend continue in 2027?"
+    },
+    {
       "id": "https://howtohungary.com/?p=2309",
       "title": "My Year in Hungary: 10 Million Views, 0 Calendars Sold",
       "link": "https://howtohungary.com/2026/12/31/my-year-in-hungary/",
@@ -200,6 +224,15 @@
       "topic": "News",
       "published": "2026-12-31T07:00:23+00:00",
       "summary": "The way Hungarians celebrate New Year’s Eve has changed considerably over the decades, but bidding farewell to the old year and welcoming the new one has always been a special occasion. From wartime festivities and elegant gatherings in the 1930s and 1940s to the lively house…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/digital-marketing-in-hungary-ranks",
+      "title": "Hungarians are online. So why is digital marketing in Hungary almost last in Europe?",
+      "link": "https://hungaryinsider.substack.com/p/digital-marketing-in-hungary-ranks",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-31T05:45:26+00:00",
+      "summary": "Nearly four in five Hungarians use social media, yet fewer than half of businesses do. Could Hungary’s digital marketing gap be an overlooked opportunity for foreign investors?"
     },
     {
       "id": "https://dailynewshungary.com/?p=712205",
@@ -281,6 +314,15 @@
       "topic": "News",
       "published": "2026-12-30T12:00:54+00:00",
       "summary": "“We have protected 620 hectares of Lake Balaton’s shoreline. We have taken the biggest step ever toward protecting the Lake Balaton shoreline from development. We listened to the strong demands of Lake Balaton residents, held public consultations, and took action,” wrote Ágnes…"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/hungarys-golden-visa-is-set-to-end",
+      "title": "Hungary's Golden Visa is set to end – but what does that mean for foreign investors who have already put their money into the country?",
+      "link": "https://hungaryinsider.substack.com/p/hungarys-golden-visa-is-set-to-end",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-30T11:31:11+00:00",
+      "summary": "The country's Guest Investor Programme offered wealthy foreigners a route to long-term residency. As Hungary prepares to close the scheme, existing holders and prospective investors face new questions"
     },
     {
       "id": "https://hungarytoday.hu/?p=392016",
@@ -470,6 +512,15 @@
       "topic": "News",
       "published": "2026-12-28T16:34:00+00:00",
       "summary": "Austrian trains are stepping in to help maintain services between Győr and Vienna after serious problems with MÁV's fleet. Could closer cooperation offer a lasting solution? Continue reading: https://dailynewshungary.com/austria-rail-services-gyor-and-vienna/"
+    },
+    {
+      "id": "https://hungaryinsider.substack.com/p/the-green-turn-and-the-hungarian",
+      "title": "The green turn and the Hungarian premium stock. What should owners expect from 2027?",
+      "link": "https://hungaryinsider.substack.com/p/the-green-turn-and-the-hungarian",
+      "source": "Hungary Insider (Substack)",
+      "topic": "Newsletters",
+      "published": "2026-12-28T15:34:33+00:00",
+      "summary": "47% of the housing stock falls in the two worst energy categories, and the Wekerle Plus renovation package launches next year. Premium inner-city heritage apartments face a difficult dilemma."
     },
     {
       "id": "https://hungarytoday.hu/?p=391915",
@@ -4556,60 +4607,6 @@
       "topic": "News",
       "published": "2026-11-29T08:00:38+00:00",
       "summary": "Many view the Jagiellonian era in Hungary as a time of decline, disintegration, and incompetent rulers, and regard the tragedy of Mohács as an inevitable consequence of this. The Hungarian National Museum’s exhibition Light/Fracture—The Jagiellons Until Mohács seeks to challenge…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710748",
-      "title": "Michelin-recommended dining without the fuss: Zazie Bistro & Bar unveils its autumn menu – VIDEO",
-      "link": "https://dailynewshungary.com/zazie-bistro-bar-budapest-autumn-menu-video/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-29T06:29:00+00:00",
-      "summary": "Who says Michelin-recommended dining has to be reserved for special occasions? Join us as we explore the autumn flavours of one of Budapest’s exciting culinary spots! Continue reading: https://dailynewshungary.com/zazie-bistro-bar-budapest-autumn-menu-video/"
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42500",
-      "title": "Thirty-six years of glory before the fall: a Jagiellonian story",
-      "link": "https://www.budapesttimes.hu/entertainment/thirty-six-years-of-glory-before-the-fall-a-jagiellonian-story/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-29T04:11:24+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://www.budapesttimes.hu/?p=42514",
-      "title": "Mother Goddess of the World still holds her greatest secret",
-      "link": "https://www.budapesttimes.hu/books/mother-goddess-of-the-world-still-holds-her-greatest-secret/",
-      "source": "Budapest Times",
-      "topic": "News",
-      "published": "2026-11-29T04:10:29+00:00",
-      "summary": "You must be logged into the site to view this content."
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710766",
-      "title": "Hungary Weekly Briefing: EU budget showdown, Magyar’s historic Ukraine visit and sweeping tax reforms",
-      "link": "https://dailynewshungary.com/hungary-weekly-briefing-eu-budget-showdown-magyars-historic-ukraine-visit/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-28T16:30:00+00:00",
-      "summary": "Hungary is entering a new phase in its relations with Brussels and Kyiv, while major domestic reforms are reshaping the country’s economic landscape. In this week’s Hungary Weekly Briefing, our top story examines Péter Magyar’s opposition to the EU’s proposed 2028–2034 budget.…"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710633",
-      "title": "The invisible hands keeping Budapest running",
-      "link": "https://dailynewshungary.com/the-invisible-hands-keeping-budapest-running/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-28T12:34:00+00:00",
-      "summary": "Five workers in Budapest share the skills, challenges, and unexpected encounters behind their everyday professions: Continue reading: https://dailynewshungary.com/the-invisible-hands-keeping-budapest-running/"
-    },
-    {
-      "id": "https://dailynewshungary.com/?p=710727",
-      "title": "Dubai-Hungary business ties strengthen as 22 Dubai companies visit Budapest",
-      "link": "https://dailynewshungary.com/dubai-hungary-business-ties-trade-investment/",
-      "source": "Daily News Hungary",
-      "topic": "News",
-      "published": "2026-11-28T11:04:00+00:00",
-      "summary": "The number of Hungarian member companies in Dubai has surged by 720% in just five years. What new opportunities could closer economic cooperation bring? Continue reading: https://dailynewshungary.com/dubai-hungary-business-ties-trade-investment/"
     }
   ]
 }
